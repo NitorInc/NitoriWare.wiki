@@ -37,7 +37,7 @@ A: An artist, programmer, and musician are all assigned to work on a microgame a
 A: We'll be doing our best to make sure everyone gets a team and a game to work on as soon as we can, but making games takes time and their may be a shortage of one type of collaborator compared to another, so there might be a little bit of a wait. Your patience is appreciated~
 
 ### Q: I want to participate but I'm really busy right now.
-(Heeyyy, that's not a question) A:  No problemo! We ask you what your availability's like in signup so we can plan around that. This project is very long-term so we can wait a while for your schedule to free up. If you're interested, just sign up now so you don't have to wait too long when you're finally ready.
+(Heeyyy, that's not a question) A:  No problemo! We ask you what your availability's like in signup so we can plan around that. We'll be working on this game for quite a while, so we can wait for your schedule to free up. If you're interested, just sign up now so you don't have to wait too long when you're finally ready. Worst case scenario, you can drop whenever.
 
 ### Q: Do I have to go as soon as it's my turn (or if I can't agree on an idea with the rest of my team)?
 A: Not at all! If you don't prefer working now or can't get the game off the ground you can choose to hold off until next microgame or later. Or you can just drop out of the collab if you really need to.
