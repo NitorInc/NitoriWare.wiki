@@ -25,7 +25,7 @@ Whether you want to contribute or not, our [Discord server](https://discord.gg/F
 _Most of these don't apply to localizers. Read the localizer form for more details on that._
 
 ### Q: This sounds hard. Do I need to know a lot about making games?
-A: Nope, in fact it's not hard at all! These games are very simple, and our team is happy to help you figure out how you should go about your part. And you might just learn some cool things along the way if you haven't worked with games before!
+A: Nope, in fact it's not hard at all! These games are very simple, and our team is happy to help you figure out how you should go about your part. We even have people acting as consultants who are willing to give feedback for your work if you want it.
 
 ### Q: How much will I get to do?
 A: Everyone in the collab will be assigned _at least_ one microgame to work on. We're going to try to give more to those interested, but it's only fair that everyone signed up gets to work on one first. Each one is only a couple seconds long when you play it, but each one has three different variations of difficulty. What changes between those variations is up to you, so you could potentially decide to make three games worth of content.
@@ -42,7 +42,7 @@ A: We'll be doing our best to make sure everyone gets a team and a game to work 
 ### Q: Do I have to go as soon as it's my turn (or if I can't agree on an idea with the rest of my team)?
 A: Not at all! If you don't prefer working now or can't get the game off the ground you can choose to hold off until next microgame or later. Or you can just drop out of the collab if you really need to.
 
-### Q: I won't be in the discord. How do I talk to people?
+### Q: I won't be in the discord. How will I talk to people?
 A: We'll work out a way for you. The most important thing is for the programmer and artist to communicate, so at the very least you'll need to be able to have a direct line to them if you're an artist or programmer yourself.
 
 ### Q: I'm an artist. Will I be able to draw in my own style?
