@@ -25,7 +25,7 @@ Whether you want to contribute or not, our [Discord server](https://discord.gg/F
 _Most of these don't apply to localizers. Read the localizer form for more details on that._
 
 ### Q: This sounds hard. Do I need to know a lot about making games?
-A: Nope, in fact it's not hard at all! These games are very simple, and our team is happy to help you figure out how you should go about your part. We even have people acting as consultants who are willing to give feedback for your work if you want it. Don't sweat it!
+A: Nope, in fact it's not hard at all! These games are very simple and allow for a lot of creativity, and our team is happy to help you figure out how you should go about your part. We even have people acting as consultants who are willing to give feedback for your work if you want it. Don't sweat it!
 
 ### Q: How much will I get to do?
 A: Everyone in the collab will be assigned _at least_ one microgame to work on. We're going to try to give more to those interested, but it's only fair that everyone signed up gets to work on one first. Each one is only a couple seconds long when you play it, but each one has three different variations of difficulty. What changes between those variations is up to you, so you could potentially decide to make three games worth of content.
