@@ -16,7 +16,7 @@ Musician Signup: _LINK_
 
 Localization Signup: _LINK_
 
-Feel free to apply to multiple forms if you can do more than one medium! Check out the FAQ below if you want more info on how this works, or feel free to contact us on social media or at nitorincmicrogames@gmail.com
+Feel free to apply to multiple forms if you can do more than one medium. Check out the FAQ below if you want more info on how this works, or feel free to contact us on social media or at nitorincmicrogames@gmail.com
 
 Whether you want to contribute or not, our [Discord server](https://discord.gg/Fua4bgj) is public if you're interested in seeing the development first-hand or suggest things for the game. And if you have any cool ideas for microgames, suggest them [here](https://docs.google.com/forms/d/e/1FAIpQLScuBuUwSzit4u06Q7u2HGn51B7J0M6uvg7m_voEUdSTZvb6OQ/viewform) and we'll look at them!
 
