@@ -4,7 +4,7 @@ _promo pic here?_
 
 We're creating a Touhou fangame full of rapidfire fast-paced microgames in the style of WarioWare, and we're letting _you_ participate and add your own personal touch!
 
-If you like Touhou and being creative, and you want to contribute your creations to a game without the hassle of committing to a huge project, then apply here and you can do what you do best while we take care of the rest for you! No experience or crazy skills needed, just interest~
+If you like Touhou and being creative, and you want to contribute your creations to a game without the hassle of committing to a huge project, then apply here and you can do what you do best while we take care of the rest for you! No experience or crazy skills needed, just interest!
 
 ### Signup is _noncomittal_, so if you're unsure of your availability there's no harm in applying. We'll do our best to work around your schedule, but for the most part it's *first-come first-serve* so get it while it's hot!
 
@@ -34,7 +34,7 @@ A: Everyone in the collab will be assigned _at least_ one microgame to work on. 
 A: An artist, programmer, and musician are all assigned to work on a microgame at once, and they all have to agree on a premise for a microgame (mostly between the artist and programmer) and have it approved. You can either choose from this [list](https://docs.google.com/spreadsheets/d/1vkHnZLs6rY1f5YMF1qd97nF23XA4wCfg_2mmj1yf7lk/edit?usp=sharing) or submit your own idea [here](https://docs.google.com/forms/d/e/1FAIpQLScuBuUwSzit4u06Q7u2HGn51B7J0M6uvg7m_voEUdSTZvb6OQ/viewform). If your team needs any help coming up with ideas, we'd be glad to recommend some for you.
 
 ### Q: When do I get to start?
-A: We'll be doing our best to make sure everyone gets a team and a game to work on as soon as we can, but making games takes time and their may be a shortage of one type of collaborator compared to another, so there might be a little bit of a wait. Your patience is appreciated~
+A: We'll be doing our best to make sure everyone gets a team and a game to work on as soon as we can, but making games takes time and their may be a shortage of one type of collaborator compared to another, so there might be a little bit of a wait. Your patience is appreciated!
 
 ### Q: I want to participate but I'm really busy right now.
 (Heeyyy, that's not a question) A:  No problemo! We ask you what your availability's like in signup so we can plan around that. We'll be working on this game for quite a while, so we can wait for your schedule to free up. If you're interested, just sign up now so you don't have to wait too long when you're finally ready. Worst case scenario, you can drop whenever.
