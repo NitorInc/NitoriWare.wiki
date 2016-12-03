@@ -1,6 +1,12 @@
 # NitorInc.: Touhou Microgames COLLAB!
 
-_promo pic here?_
+_promo pic here_
+
+___
+[Twitter](http://twitter.com/nitorinc)<br>
+[Tumblr](http://nitorinc.tumblr.com/)<br>
+[Public Discord Server](https://discord.gg/Fua4bgj)
+___
 
 We're creating a Touhou fangame full of rapidfire fast-paced microgames in the style of WarioWare, and we're letting _you_ participate and add your own personal touch!
 
