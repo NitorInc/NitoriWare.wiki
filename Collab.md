@@ -1,8 +1,5 @@
-![logo](http://i.imgur.com/vdNWdCU.png)
-
 ___
-
-###NitorInc.: Touhou Microgames
+###NitorInc.: Touhou Microgames COLLAB!
 
 [Twitter](http://twitter.com/nitorinc)<br>
 [Tumblr](http://nitorinc.tumblr.com/)<br>
