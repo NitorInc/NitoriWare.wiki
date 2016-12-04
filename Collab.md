@@ -11,13 +11,13 @@ Contribute your creations to a game without the hassle of committing to a long-t
 
 ### Signup is _noncomittal_, so if you're unsure of your availability there's no harm in applying. We'll do our best to work around your schedule, but for the most part it's *first-come first-serve* so get it while it's hot!
 
-Programmer Signup: _LINK_
+[Programmer Signup](https://docs.google.com/forms/d/e/1FAIpQLSeb-9k77vhUym6dyBjb3wGJOVTIIgrSk6wTTGPUTTNMe_Y8Cw/viewform)
 
-Artist Signup: _LINK_
+[Artist Signup](https://docs.google.com/forms/d/e/1FAIpQLScadzYhhnKkwTPvmO2ZbUFRi75TN3T3wq1iklAQhdO9Ij6myQ/viewform)
 
-Musician Signup: _LINK_
+[Musician Signup](https://docs.google.com/forms/d/e/1FAIpQLSdB3BK1Xxg4qiRFQ_9N431xhleKveOagqmPFnDRJZgj5FkJUA/viewform)
 
-Localization Signup: _LINK_
+[Localization Signup](https://docs.google.com/forms/d/e/1FAIpQLSclbqfXt47JP-PTCkjrXdl2kKgDyQa3VkYlP5ePmpUcXCM00w/viewform)
 
 Feel free to apply to multiple forms if you can do more than one medium. Check out the FAQ below if you want more info on how this works, or feel free to contact us on social media or at nitorincmicrogames@gmail.com
 
