@@ -1,4 +1,3 @@
-___
 ###NitorInc.: Touhou Microgames COLLAB!
 
 [Twitter](http://twitter.com/nitorinc)<br>
