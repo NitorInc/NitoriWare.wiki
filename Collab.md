@@ -1,6 +1,9 @@
 ![logo](http://i.imgur.com/vdNWdCU.png)
 
 ___
+
+###NitorInc.: Touhou Microgames
+
 [Twitter](http://twitter.com/nitorinc)<br>
 [Tumblr](http://nitorinc.tumblr.com/)<br>
 [Public Discord Server](https://discord.gg/Fua4bgj)
