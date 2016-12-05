@@ -9,7 +9,7 @@ We're creating a Touhou fangame full of fast-paced microgames in the style of Wa
 
 Contribute your creations to a game without the hassle of committing to a long-term project. You can do what you do best while we take care of the rest for you! No experience or crazy skills needed, just interest!
 
-### Signup is _noncomittal_, so if you're unsure of your availability there's no harm in applying. We'll do our best to work around your schedule, but for the most part it's *first-come first-serve* so get it while it's hot!
+### Signup is _noncomittal_, so if you're unsure of your availability there's no harm in applying. Everyone who applies will get a chance to participate, but there may be a wait. We'll do our best to work around your schedule, but for the most part it's *first-come first-serve* so get it while it's hot!
 
 [Programmer Signup](https://docs.google.com/forms/d/e/1FAIpQLSeb-9k77vhUym6dyBjb3wGJOVTIIgrSk6wTTGPUTTNMe_Y8Cw/viewform)
 
