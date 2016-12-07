@@ -13,7 +13,7 @@ Contribute your creations to a game without the hassle of committing to a long-t
 
 [Programmer Signup](https://docs.google.com/forms/d/e/1FAIpQLSeb-9k77vhUym6dyBjb3wGJOVTIIgrSk6wTTGPUTTNMe_Y8Cw/viewform)
 
-[Artist Signup](https://docs.google.com/forms/d/e/1FAIpQLScadzYhhnKkwTPvmO2ZbUFRi75TN3T3wq1iklAQhdO9Ij6myQ/viewform)
+**Artist Signup Closed!** Signups _will_ reopen, so keep an eye out!
 
 [Musician Signup](https://docs.google.com/forms/d/e/1FAIpQLSdB3BK1Xxg4qiRFQ_9N431xhleKveOagqmPFnDRJZgj5FkJUA/viewform)
 
