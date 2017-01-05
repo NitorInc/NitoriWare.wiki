@@ -1,5 +1,5 @@
 # Participating in the microgame collab
-[**Collab Signup**](http://bit.do/nitorinccollab) - Sign up here if you haven't yet and you want to work on microgames!
+[**Collab Signup**](http://bit.do/nitorinccollab) - Sign up here if you haven't yet and you want to work on microgames! (Does not apply for sound effect contributions)
 
 [**Microgame Trello Board**](https://trello.com/b/5FqzvBB5/microgames) - This has all our to-do lists for all our active microgames. If you're currently in a team with an in-progress microgame, you'll find your game on one of these lists, so check here if you're wondering what to do next. If you have a Trello account, you can also contact us to request access to the board.
 
@@ -12,7 +12,7 @@
 * That being said, we're pretty flexible. If there's a schedule dilemma or some other reason why it'd be best for you to start your microgame earlier, let us know and we can work it out.
 * Each microgame team has a "manager": a core member of the NitorInc. team who will help you keep your game going and can answer your questions. Once you're part of a microgame team, you can find your manager in the Microgame List. They can help you out with whatever you need!
 * If you finished your part for one microgame and want to work on another, ask us. Rules for this aren't set in stone yet, so we'll work something out with you individually.
-* _Sound effects do NOT follow these rules and are up for grabs on all microgames._ No collab signup necessary. Check the sound effects section below for more info.
+* _These rules do NOT apply to Localization or sound effects._ Check the individual sections on them below for more info.
 
 ### Guidelines for programmers
 * All code contributions must be submitted via pull requests on [this github repo](http://github.com/nitorinc/nitoriware).
@@ -28,6 +28,13 @@
 * Every piece of microgame music must be 130 BPM.
 * Most microgames are 8 beats long, but some longer ones are 16.
 * Microgames that have different characters for each of the three difficulties may require three separate tracks to accommodate.
+
+### Localizing
+* Once you sign up for localizing in the Collab Signup, your job is basically to translate as much of the game as possible.
+* [This Google Sheet](https://docs.google.com/spreadsheets/d/1mN7SnA_Qk8O2ilwlHSSKB_-nN38OsoAUFfSUpO3C3A8/edit?usp=sharing) is what you'll use to translate the game text. Simply fill in your column at your leisure, the sheet will be updated as more content is added to the game.
+* If your language isn't on the form, contact us.
+* If someone else has translated something in your language and you don't agree with that translation, insert a comment on that cell and explain why you think it should be changed.
+* Don't translate anything that doesn't have an english string yet!
 
 ### Contributing sound effects
 * All sound effects are _up for grabs._ Lots of microgames need sound effects, so any contributions there are appreciated.
