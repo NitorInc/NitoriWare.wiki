@@ -5,7 +5,7 @@
 
 [**Microgame List**](https://docs.google.com/spreadsheets/d/1pAbRPJQfDOsKXkEJRFOXd7wY6Tizlwt5xRCTJZqj7SQ/edit#gid=0) - Cursory list of all microgames, their team members, and what state they're in
 
-[**Collab Responses**](https://drive.google.com/drive/folders/0By32dz96fuh7VXlCZUpuTktucDQ?usp=sharing) - Contains lists with all responses to the signup form, including who's currently working on games. All members signed up for the collab can be found on these lists.
+[**Collab Responses**](https://drive.google.com/drive/folders/0By32dz96fuh7VXlCZUpuTktucDQ?usp=sharing) - Contains lists with all responses to the signup forms, including who's currently working on games. All members signed up for the collab can be found on these lists.
 
 ### General guidelines for everyone
 * If you want to participate but haven't signed up [here](http://bit.do/nitorinccollab), please do (or wait if it's filled up for now, sorry).
