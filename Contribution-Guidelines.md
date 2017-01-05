@@ -8,8 +8,7 @@
 [**Collab Responses**](https://drive.google.com/drive/folders/0By32dz96fuh7VXlCZUpuTktucDQ?usp=sharing) - Contains lists with all responses to the signup forms, including who's currently working on games. All members signed up for the collab can be found on these lists.
 
 ### General guidelines for everyone
-* If you want to participate but haven't signed up [here](http://bit.do/nitorinccollab), please do (or wait if it's filled up for now, sorry).
-* If you did sign up and haven't been contacted about making a microgame yet, please be patient. We're doing all we can to keep things going and also allow everyone to have their fair share to do.
+* If you're signed up and haven't been contacted about making a microgame yet, please be patient. We're doing all we can to keep things going and also allow everyone to have their fair share to do.
 * That being said, we're pretty flexible. If there's a schedule dilemma or some other reason why it'd be best for you to start your microgame earlier, let us know and we can work it out.
 * If you finished your part for one microgame and want to work on another, ask us. Rules for this aren't set in stone yet, so we'll work something out with you individually.
 * _Sound effects do NOT follow these rules and are up for grabs on all microgames._ Check the sound effects section below for more info.
