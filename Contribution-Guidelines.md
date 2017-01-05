@@ -1,0 +1,47 @@
+# Participating in the microgame collab
+[**Collab Signup**](http://bit.do/nitorinccollab) - Sign up here if you haven't yet and you want to work on microgames!
+
+[**Microgame Trello Board**](https://trello.com/b/5FqzvBB5/microgames) - This has all our to-do lists for all our active microgames. If you're currently in a team with an in-progress microgame, you'll find your game on one of these lists, so check here if you're wondering what to do next. If you have a Trello account, you can also contact us to request access to the board.
+
+[**Microgame List**](https://docs.google.com/spreadsheets/d/1pAbRPJQfDOsKXkEJRFOXd7wY6Tizlwt5xRCTJZqj7SQ/edit#gid=0) - Cursory list of all microgames, their team members, and what state they're in
+
+[**Collab Responses**](https://drive.google.com/drive/folders/0By32dz96fuh7VXlCZUpuTktucDQ?usp=sharing) - Contains lists with all responses to the signup form, including who's currently working on games. All members signed up for the collab can be found on these lists.
+
+### General guidelines for everyone
+* If you want to participate but haven't signed up [here](http://bit.do/nitorinccollab), please do (or wait if it's filled up for now, sorry).
+* If you did sign up and haven't been contacted about making a microgame yet, please be patient. We're doing all we can to keep things going and also allow everyone to have their fair share to do.
+* That being said, we're pretty flexible. If there's a schedule dilemma or some other reason why it'd be best for you to start your microgame earlier, let us know and we can work it out.
+* If you finished your part for one microgame and want to work on another, ask us. Rules for this aren't set in stone yet, so we'll work something out with you individually.
+* _Sound effects do NOT follow these rules and are up for grabs on all microgames._ Check the sound effects section below for more info.
+
+### Guidelines for programmers
+* All code contributions must be submitted via pull requests on [this github repo](http://github.com/nitorinc/nitoriware).
+* This game uses the unity engine, so if you're not familiar with it you should spend some time brushing up before it's your turn to contribute.
+* When it's time to start programming your microgame, [this guide](https://github.com/NitorInc/NitoriWare/blob/master/CONTRIBUTING-MICROGAME.md) should have everything you need to know. It might seem pretty involved, but you don't need to understand it all at once and we're always open for questions!
+
+### Guidelines for artists
+* The whole game has a 4:3 aspect ratio, so if you're drawing backgrounds or something to fill up the whole screen keep that in mind.
+* Feel free to use any resolution for your game images, but if it's too high we may shrink them to conserve space.
+* For perspective: ideal resolution for a picture that covers up the whole screen (like a background) would be 1024x768.
+
+### Guidelines for musicians
+* Every piece of microgame music must be 130 BPM.
+* Most microgames are 8 beats long, but some longer ones are 16.
+* Microgames that have different characters for each of the three difficulties may require three separate tracks to accommodate.
+
+### Contributing sound effects
+* All sound effects are _up for grabs._ Lots of microgames need sound effects, so any contributions there are appreciated.
+* Check out the [Microgame Trello Board](https://trello.com/b/5FqzvBB5/microgames) and look at the cards labeled "Sound Effects" (The purple one).
+* Each card has a checklist with each sound needed for that microgame. Making a sound effect isn't committing to the whole microgame, so feel free to make as many or little as you'd like.
+* Alternatively, you can also find a royalty free sound that will work well in place of making one.
+
+# Contributing to the core game (outside of microgames)
+[**Core Game Trello Board**](https://trello.com/b/LOu7uRmb/core-game) - This has what needs to be done outside of microgames. Contributing to the rest of the game is looser than the collab, but there are some important things to keep in mind:
+* If you want to contribute to anything on this board, run it by us before you do to avoid any conflicts
+* If you get approval to work on something, you can also request access to the board to be added to the card.
+* If someone else is added to a card you want to work on, they'll need to be okay with you working on it too.
+* If you'd like to contribute to something _not_ on this board, run that by us as well and we'll try to work it out.
+* There may be a higher threshold for quality depending on what you take on, so if you're unsure about your ability to contribute to a game, it may be best to start with the microgame collab where we can accommodate for all skill levels.
+* Code contributions need to be submitted via pull requests just like in the collab, so be sure to fork the repo and make a branch for your contribution.
+* Simply contributing code cleanup or minor tweaks doesn't require you to ask permission, your pull request will simply be reviewed when you submit it.
+* We'll get cutscenes going pretty soon. Hopefully by the end of January. Those will have their own set of rules.
