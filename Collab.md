@@ -1,5 +1,5 @@
 ![logo](http://i.imgur.com/US3qmAz.png)
-
+___
 [Twitter](http://twitter.com/nitorinc)<br>
 [Tumblr](http://nitorinc.tumblr.com/)<br>
 [Public Discord Server](https://discord.gg/Fua4bgj)
@@ -10,15 +10,15 @@ We're creating a Touhou fangame full of fast-paced microgames in the style of Wa
 Contribute your creations to a game without the hassle of committing to a long-term project. You can do what you do best while we take care of the rest for you! No experience or crazy skills needed, just interest!
 
 ### Signup is _noncomittal_, so if you're unsure of your availability there's no harm in applying. Everyone who applies will get a chance to participate, but there may be a wait. We'll do our best to work around your schedule, but for the most part it's *first-come first-serve* so get it while it's hot!
-
+___
 [Programmer Signup](https://docs.google.com/forms/d/e/1FAIpQLSeb-9k77vhUym6dyBjb3wGJOVTIIgrSk6wTTGPUTTNMe_Y8Cw/viewform)
 
-**Artist Signup Closed!** Signups _will_ reopen, so keep an eye out!
+Artist Signup - **Closed!** Signups _will_ reopen, so keep an eye out!
 
 [Musician Signup](https://docs.google.com/forms/d/e/1FAIpQLSdB3BK1Xxg4qiRFQ_9N431xhleKveOagqmPFnDRJZgj5FkJUA/viewform)
 
 [Localization Signup](https://docs.google.com/forms/d/e/1FAIpQLSclbqfXt47JP-PTCkjrXdl2kKgDyQa3VkYlP5ePmpUcXCM00w/viewform)
-
+____
 Feel free to apply to multiple forms if you can do more than one medium. Check out the FAQ below if you want more info on how this works, or feel free to contact us on social media or at nitorincmicrogames@gmail.com
 
 Whether you want to contribute or not, our [Discord server](https://discord.gg/Fua4bgj) is public if you're interested in seeing the development first-hand or suggest things for the game. And if you have any cool ideas for microgames, suggest them [here](https://docs.google.com/forms/d/e/1FAIpQLScuBuUwSzit4u06Q7u2HGn51B7J0M6uvg7m_voEUdSTZvb6OQ/viewform) and we'll look at them!
