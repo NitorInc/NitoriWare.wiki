@@ -1,4 +1,4 @@
-**These are what I look for in each pull request to determine whether I accept it (give or take). For best chances of having yours accepted, please keep these in mind.**
+**These are what I look for in each microgame pull request to determine whether I accept it (give or take). For best chances of having yours accepted, please keep these in mind.**
 
 ### Absolute dealbreakers
 I will reject the PR if any of these problems are present.
