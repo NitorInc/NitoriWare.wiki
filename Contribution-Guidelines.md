@@ -34,7 +34,7 @@
 * [This Google Sheet](https://docs.google.com/spreadsheets/d/1mN7SnA_Qk8O2ilwlHSSKB_-nN38OsoAUFfSUpO3C3A8/edit?usp=sharing) is what you'll use to translate the game text. Simply fill in your column at your leisure, the sheet will be updated as more content is added to the game.
 * If your language isn't on the form, contact us.
 * If someone else has translated something in your language and you don't agree with that translation, insert a comment on that cell and explain why you think it should be changed.
-* Don't translate anything that doesn't have an english string yet!
+* Don't translate anything that doesn't have an english string yet! With the exception of the Microgame Names, which can be named however you like.
 
 ### Contributing sound effects
 * All sound effects are _up for grabs._ Lots of microgames need sound effects, so any contributions there are appreciated.
