@@ -1,4 +1,4 @@
-**NitorInc. is actively being localized. The microgame commands and names are automatically handled by the game code, but if you need in-game text or an extra command then follow this guide:**
+**NitorInc. will be entirely localized. The microgame commands and names are automatically handled by the game code, but if you need in-game text or an extra command, or if you're programming something outside of microgames, then follow this guide:**
 
 ### How it works
 * Localized text is gotten using keys corresponding to a text value that varies by language.
