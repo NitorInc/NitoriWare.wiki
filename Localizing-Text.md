@@ -17,5 +17,7 @@
 
 ### Localizing a second microgame command:
 * If you need to display an extra command mid-game, use MicrogameController.instance.displayLocalizedCommand(key, defaultValue). This function will also automaticaly add the "microgame.[ID]." so don't include that in your key string.
-* for any of these methods, the player will log a warning if the key isn't found, which is to be expected if the key hasn't been updated from the google sheet yet.
-* (Windows only as of right now) To update localization from the Google Sheet to test in your game, run the external program "Localization Updater/NitorIncLocalizationUpdater.exe" in the repo's base. If you're on a microgame branch, do NOT submit the updated localization strings in your PR.
+
+### Updating localization files
+* for any of the above methods, the player will log a warning if the key isn't found, which is to be expected if the key hasn't been updated from the google sheet yet.
+* (Windows only as of right now) To update localization from the Google Sheet to test in your game, run the external program "Localization Updater/NitorIncLocalizationUpdater.exe" in the repo's base. Do NOT submit the updated localization strings in your PR.
