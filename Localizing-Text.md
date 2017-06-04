@@ -15,7 +15,7 @@
 * LocalizedText will edit the text automatically and will do nothing if no string with that key is found.
 * LocalizedText.setKey() can be used to change the text from a new key value.
 
-### Localizing a second microgame command:
+### Localizing a second microgame command
 * If you need to display an extra command mid-game, use MicrogameController.instance.displayLocalizedCommand(key, defaultValue). This function will also automaticaly add the "microgame.[ID]." so don't include that in your key string.
 
 ### Updating localization files
