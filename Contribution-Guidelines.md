@@ -32,6 +32,7 @@
 ### Guidelines for Localizers
 * Once you sign up for localizing in the Collab Signup, your job is basically to translate as much of the game as possible.
 * [This Google Sheet](https://docs.google.com/spreadsheets/d/1mN7SnA_Qk8O2ilwlHSSKB_-nN38OsoAUFfSUpO3C3A8/edit?usp=sharing) is what you'll use to translate the game text. Simply fill in your column at your leisure, the sheet will be updated as more content is added to the game.
+* Note that there are multiple subsheets on the bottom of that sheet.
 * If your language isn't on the form, contact us.
 * If someone else has translated something in your language and you don't agree with that translation, insert a comment on that cell and explain why you think it should be changed.
 * Don't translate anything that doesn't have an english string yet! With the exception of the Microgame Names, which can be named however you like.
