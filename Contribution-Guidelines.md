@@ -29,7 +29,7 @@
 * Most microgames are 8 beats long, but some longer ones are 16.
 * Microgames that have different characters for each of the three difficulties may require three separate tracks to accommodate.
 
-### Localizing
+### Guidelines for Localizing
 * Once you sign up for localizing in the Collab Signup, your job is basically to translate as much of the game as possible.
 * [This Google Sheet](https://docs.google.com/spreadsheets/d/1mN7SnA_Qk8O2ilwlHSSKB_-nN38OsoAUFfSUpO3C3A8/edit?usp=sharing) is what you'll use to translate the game text. Simply fill in your column at your leisure, the sheet will be updated as more content is added to the game.
 * If your language isn't on the form, contact us.
