@@ -20,4 +20,4 @@
 
 ### Updating localization files
 * for any of the above methods, the player will log a warning if the key isn't found, which is to be expected if the key hasn't been updated from the google sheet yet.
-* (Windows only as of right now) To update localization from the Google Sheet to test in your game, run the external program "Localization Updater/NitorIncLocalizationUpdater.exe" in the repo's base. Do NOT submit the updated localization strings in your PR.
+* (Windows only as of right now) To update localization from the Google Sheet to test in your game, run the external program "Localization Updater/NitorIncLocalizationUpdater.exe" in the repo's base. If you are on a microgame branch, do NOT submit the updated localization strings in your PR.
