@@ -19,7 +19,7 @@ Artist Signup - **Closed!** Signups _will_ reopen, so keep an eye out!
 
 [Musician Signup](https://docs.google.com/forms/d/e/1FAIpQLSdB3BK1Xxg4qiRFQ_9N431xhleKveOagqmPFnDRJZgj5FkJUA/viewform)
 
-[Localization Signup](https://docs.google.com/forms/d/e/1FAIpQLSclbqfXt47JP-PTCkjrXdl2kKgDyQa3VkYlP5ePmpUcXCM00w/viewform)
+[Localizer Signup](https://docs.google.com/forms/d/e/1FAIpQLSclbqfXt47JP-PTCkjrXdl2kKgDyQa3VkYlP5ePmpUcXCM00w/viewform)
 ___
 Feel free to apply to multiple forms if you can do more than one medium. Check out the FAQ below if you want more info on how this works, or feel free to contact us on social media or at nitorincmicrogames@gmail.com
 
