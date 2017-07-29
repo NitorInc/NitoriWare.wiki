@@ -15,7 +15,7 @@ for the most part it's *first-come first-serve* so get it while it's hot!
 ## Sign up here!
 [Programmer Signup](https://docs.google.com/forms/d/e/1FAIpQLSeb-9k77vhUym6dyBjb3wGJOVTIIgrSk6wTTGPUTTNMe_Y8Cw/viewform)
 
-Artist Signup - **Closed!** Signups _will_ reopen, so keep an eye out!
+[Artist Signup](https://docs.google.com/forms/d/e/1FAIpQLScadzYhhnKkwTPvmO2ZbUFRi75TN3T3wq1iklAQhdO9Ij6myQ/viewform)
 
 [Musician Signup](https://docs.google.com/forms/d/e/1FAIpQLSdB3BK1Xxg4qiRFQ_9N431xhleKveOagqmPFnDRJZgj5FkJUA/viewform)
 
