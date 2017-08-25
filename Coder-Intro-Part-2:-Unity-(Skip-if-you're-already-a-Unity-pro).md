@@ -25,3 +25,5 @@ The Unity interface can take some getting used to, but there are lots of Unity t
 Since our game is 2D, you can ignore most of the 3D tutorials. Although, many of the ideas are the same and the most important thing is being able to use the C# scripting API.
 
 Finally, don't forget to ask questions if you get stuck. You don't need to be an expert programmer to use Unity as long as you know where to look for help.
+
+In [[part 3|Coder-Intro-Part-3:-Coding]] you'll start coding a practice microgame.
