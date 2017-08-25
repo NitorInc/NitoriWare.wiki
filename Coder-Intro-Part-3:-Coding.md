@@ -12,3 +12,5 @@ In this part, we'll be making a very simple microgame using the scene template f
 
 ### TODO
 #### mini commits
+
+The next part of the guide will be about [[submitting your code as a Pull Request|Coder-Intro-Part-4:-Submitting-a-Pull-Request]]
