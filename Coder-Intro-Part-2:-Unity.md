@@ -1,3 +1,5 @@
+_(Feel free to [[skip ahead|Coder-Intro-Part-3:-Coding]] if you've already got Unity installed and know the basics)_
+
 ## Loading up the project
 
 This part should be fairly straight-forward. If you've skipped ahead from the Git intro then here's a quick checklist of where you should be:
