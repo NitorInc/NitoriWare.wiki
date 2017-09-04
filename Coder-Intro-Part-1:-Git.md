@@ -1,3 +1,5 @@
+_(if you already know Git you can skip to the [[next part|Coder-Intro-Part-2:-Unity]])_
+
 For those unfamiliar with Git, it is a version control tool which allows groups to easily collaborate on software projects. It's essential that you get to grips with using it if you want to code a microgame.
 
 ## GitHub
@@ -53,4 +55,4 @@ That's it. Now you should be able to see your branch by going to your fork on Gi
 
 Side note: Switching between branches can be confusing. Just remember that it's generally a good idea to commit **and push** all of your current changes before moving branches.
 
-Next up, [[Unity|Coder-Intro-Part-2:-Unity-(Skip-if-you're-already-a-Unity-pro)]].
+Next up, [[Unity|Coder-Intro-Part-2:-Unity]].
