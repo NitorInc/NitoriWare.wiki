@@ -1,5 +1,6 @@
 ![logo](http://i.imgur.com/US3qmAz.png)
 ___
+_**[Play the demo!](http://bit.do/nitorincdemo)**_<br>
 [Twitter](http://twitter.com/nitorinc)<br>
 [Tumblr](http://nitorinc.tumblr.com/)<br>
 [Public Discord Server](https://discord.gg/Fua4bgj)
