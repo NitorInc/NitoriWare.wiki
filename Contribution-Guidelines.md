@@ -21,6 +21,7 @@
 
 ### Guidelines for artists
 * The whole game has a 4:3 aspect ratio, so if you're drawing backgrounds or something to fill up the whole screen keep that in mind.
+* Use layers! Many games will require different parts of your image to move around in different ways, so the more you split into layers, the easier it is to separate and adjust them.
 * Feel free to use any resolution for your game images, but if it's too high we may shrink them to conserve space.
 * For perspective: ideal resolution for a picture that covers up the whole screen (like a background) would be 1024x768.
 
