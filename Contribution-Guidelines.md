@@ -58,4 +58,4 @@
 * There may be a higher threshold for quality depending on what you take on, so if you're unsure about your ability to contribute to a game, it may be best to start with the microgame collab where we can accommodate for all skill levels.
 * Code contributions need to be submitted via pull requests just like in the collab, so be sure to fork the repo and make a branch for your contribution.
 * Simply contributing code cleanup or minor tweaks doesn't require you to ask permission, your pull request will simply be reviewed when you submit it.
-* We'll get cutscenes going pretty soon. Hopefully by the end of January. Those will have their own set of rules.
+* In-game cutscenes are planned for the future. Those will have their own set of rules in the future, but if you're interested in helping then please contact us.
