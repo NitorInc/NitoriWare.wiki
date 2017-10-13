@@ -1,23 +1,24 @@
 # Participating in the microgame collab
 [**Collab Signup**](http://bit.do/nitorinccollab) - Sign up here if you haven't yet and you want to work on microgames! (Does not apply for sound effect contributions)
 
-[**Microgame Trello Board**](https://trello.com/b/5FqzvBB5/microgames) - This has all our to-do lists for all our active microgames. If you're currently in a team with an in-progress microgame, you'll find your game on one of these lists, so check here if you're wondering what to do next. If you have a Trello account, you can also contact us to request access to the board.
-
 [**Microgame List**](https://docs.google.com/spreadsheets/d/1pAbRPJQfDOsKXkEJRFOXd7wY6Tizlwt5xRCTJZqj7SQ/edit#gid=0) - Cursory list of all microgames, their team members, and what state they're in
 
 [**Collab Responses**](https://drive.google.com/drive/folders/0By32dz96fuh7VXlCZUpuTktucDQ?usp=sharing) - Contains lists with all responses to the signup forms, including who's currently working on games. All members signed up for the collab can be found on these lists.
 
+[**Microgame Trello Board**](https://trello.com/b/5FqzvBB5/microgames) - *Defunct for now, new experimental system in place!* This has all our to-do lists for all our active microgames. If you're currently in a team with an in-progress microgame, you'll find your game on one of these lists, so check here if you're wondering what to do next. If you have a Trello account, you can also contact us to request access to the board.
+
 ### General guidelines for everyone
-* If you're signed up and haven't been contacted about making a microgame yet, please be patient. We're doing all we can to keep things going and also allow everyone to have their fair share to do.
-* That being said, we're pretty flexible. If there's a schedule dilemma or some other reason why it'd be best for you to start your microgame earlier, let us know and we can work it out.
-* Each microgame team has a "manager": a core member of the NitorInc. team who will help you keep your game going and can answer your questions. Once you're part of a microgame team, you can find your manager in the Microgame List. They can help you out with whatever you need!
+* If you've signed up and haven't been contacted about making a microgame yet but would like to, feel free to ask us. But also be patient! We're doing all we can to keep things going and also allow everyone to have their fair share to do.
+* Each microgame team will be pinged weekly (for those on the Discord server) asking for progress. While you don't need to get something done every week, please do answer them and communicate.
 * If you finished your part for one microgame and want to work on another, ask us. Rules for this aren't set in stone yet, so we'll work something out with you individually.
-* _These rules do NOT apply to Localization or sound effects._ Check the individual sections on them below for more info.
+* **Important:** Making games is *iterative*, meaning not everything will work out the first time. Don't overexert yourself while making your first draft of whatever you're submitting, as things may need to be tweaked a fair amount.
+* _Many of these rules do NOT apply to Localization or sound effects._ Check the individual sections on them below for more info.
 
 ### Guidelines for programmers
 * All code contributions must be submitted via pull requests on [this github repo](http://github.com/nitorinc/nitoriware).
 * This game uses the unity engine, so if you're not familiar with it you should spend some time brushing up before it's your turn to contribute.
 * When it's time to start programming your microgame, [this guide](https://github.com/NitorInc/NitoriWare/blob/master/CONTRIBUTING-MICROGAME.md) should have everything you need to know. It might seem pretty involved, but you don't need to understand it all at once and we're always open for questions!
+* Make pull requests and make them often, basically after any major benchmark of progress. The sooner we can check your work the better, as feedback is an important part of this process.
 
 ### Guidelines for artists
 * The whole game has a 4:3 aspect ratio, so if you're drawing backgrounds or something to fill up the whole screen keep that in mind.
@@ -29,6 +30,7 @@
 * Every piece of microgame music must be 130 BPM.
 * Most microgames are 8 beats long, but some longer ones are 16.
 * Microgames that have different characters for each of the three difficulties may require three separate tracks to accommodate.
+* Don't be afraid to add your own style to the song, but consider the gameplay, tone, and artstyle of the microgame you're composing for. Composing something like a melancholy track for a lighthearted game or an overly energetic track for a relaxing puzzle game may not blend with the gameplay or style well.
 
 ### Guidelines for Localizers
 * Once you sign up for localizing in the Collab Signup, your job is basically to translate as much of the game as possible.
