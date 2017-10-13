@@ -1,4 +1,6 @@
 # Participating in the microgame collab
+
+### Notable links
 [**Collab Signup**](http://bit.do/nitorinccollab) - Sign up here if you haven't yet and you want to work on microgames! (Does not apply for sound effect contributions)
 
 [**Microgame List**](https://docs.google.com/spreadsheets/d/1pAbRPJQfDOsKXkEJRFOXd7wY6Tizlwt5xRCTJZqj7SQ/edit#gid=0) - Cursory list of all microgames, their team members, and what state they're in
