@@ -30,7 +30,7 @@
 * Every piece of microgame music must be 130 BPM.
 * Most microgames are 8 beats long, but some longer ones are 16.
 * Microgames that have different characters for each of the three difficulties may require three separate tracks to accommodate.
-* Don't be afraid to bring your own style to your contribution, but consider the gameplay, tone, and artstyle of the microgame you're composing for. Composing something like a melancholy track for a lighthearted game or an overly energetic track for a relaxing puzzle game may not blend with the gameplay or style well.
+* Don't be afraid to bring your own style into your contribution, but consider the gameplay, tone, and artstyle of the microgame you're composing for. Composing something like a melancholy track for a lighthearted game or an overly energetic track for a relaxing puzzle game may not blend with the gameplay or style well.
 
 ### Guidelines for Localizers
 * Once you sign up for localizing in the Collab Signup, your job is basically to translate as much of the game as possible.
