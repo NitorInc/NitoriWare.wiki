@@ -18,7 +18,7 @@
 * All code contributions must be submitted via pull requests on [this github repo](http://github.com/nitorinc/nitoriware).
 * This game uses the unity engine, so if you're not familiar with it you should spend some time brushing up before it's your turn to contribute.
 * When it's time to start programming your microgame, [this guide](https://github.com/NitorInc/NitoriWare/blob/master/CONTRIBUTING-MICROGAME.md) should have everything you need to know. It might seem pretty involved, but you don't need to understand it all at once and we're always open for questions!
-* Make pull requests and make them often, basically after any major benchmark of progress. The sooner we can check your work the better, as feedback is an important part of this process.
+* **Important:** Make pull requests and make them often! Don't make one PR branch for your entire microgame, split it by major checkpoints (prototyping, difficulty, sound effects, etc.) and submit those. Deedback is an important part of this process. The sooner we can check your work the better.
 
 ### Guidelines for artists
 * The whole game has a 4:3 aspect ratio, so if you're drawing backgrounds or something to fill up the whole screen keep that in mind.
