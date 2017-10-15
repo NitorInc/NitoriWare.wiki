@@ -1,5 +1,9 @@
 Now that you've created a simple microgame, you're going to submit it to the main NitoriWare repository on GitHub using something called a Pull Request.
 
+_Pull requests are a great way for coders to submit completed code branches to the primary repository. They let other coders on the project easily review the changes and merge them in if they're suitable._
+
+_You should aim to submit pull requests of your code as often as possible!_
+
 First, lets look at checklist of things that you should have done up to this point. If something is missing, go back to a previous section and try it again.
 
 You should have
