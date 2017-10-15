@@ -1,0 +1,288 @@
+# Fleshing out the game
+
+## 1. Colliders and listeners
+
+Ok, enough messing with code. It's time to add **colliders** to our objects and get them hitting one-another. Colliders are used to define a "hitbox". What we're going to do is add colliders to the Player object and the Bullet object and then add a trigger method in a new script to do something when they both collide.
+
+### 1a. Bullet collider
+
+Start by selecting the bullet and right-clicking in the **inspector** to add a new component to the object. Find the _Physics2D_ sub-menu and select _CircleCollider_.
+
+The new collider should now be visible on the bullet as a circle:
+
+![](https://imgur.com/TP1oCTf.png)
+
+Feel free to edit the size of the collider to better match the bullet sprite. There's so need to be super exact; what matters is that it roughly fills the visible portion of the bullet. If it's too big, it might be too difficult to dodge. But, maybe that's what you want.
+
+### 1b. Player collider
+
+Next, do the same thing for the player object. This time feel free to try out a different collider shape. Having an overly complex collider shape is usually not necessary, especially for a simple game like this. A _CapsuleCollider_ or rectangular _BoxCollider_ would fit the player shape just fine.
+
+For this example, we'll stick with the Touhou classic circular hitbox with a radius of 0.6:
+
+![](https://imgur.com/99hJKVR.png)
+
+We need this collider to act as a **trigger**, so that something happens in a script when the collider gets hit. Add a _RigidBody_ component from `Components > Physics 2D > RigidBody 2D`. Set the **Body Type** to _Kinematic_.
+
+Finally, check the **Is Trigger** checkbox on the **CircleCollider**.
+
+![](https://imgur.com/X1eWxoW.png)
+
+Giving the object a **RigidBody** will enable collision detection. **Kinematic** means that physics (e.g. gravity) will be disabled. **Is Trigger** will let any scripts attached to the object listen for collisions.
+
+## 2. The player script
+
+Now, create one more script for the player object, just like we did for the bullet. We'll call this script "ReimuDodgePlayer". This time, we aren't going to need the **Start()** or **Update()** methods, so we can delete them.
+
+```c#
+using UnityEngine;
+
+public class ReimuDodgePlayer : MonoBehaviour
+{
+    
+    // This will happen when the player's hitbox collides with a bullet
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        // Test that this works
+        print("Player was hit!");
+    }
+    
+}
+```
+
+Breakdown:
+
+```c#
+void OnTriggerEnter2D(Collider2D other)
+```
+
+This method is another build-in Unity method inherited from **UnityEngine**. It will automatically be run as soon as a collider attached to the same object as this script is hit.
+
+```c#
+print("Player was hit!");
+```
+
+This will print a message to the **console window** in Unity, so we can see if it worked. Very handy when debugging.
+
+_Another way to debug scripts is to use Visual Studio's build in debugging capability. Double clicking the start of a line will put a red dot there:_
+
+![](.png)
+
+_Then, after hitting the _Attach to Unity_ button and running the game in Unity, any time that line of code is run it will stop the game and let you step through the code within Visual Studio._
+
+_The usefulness of this feature cannot be overstated._
+
+Once you've written the player script and you've attached it to the Player object go ahead and run the game to see if anything happens when the player and bullet come into contact.
+
+Remember that the script absolutely must be placed on the same scene object as your collider and rigidbody components and the collider must have the **Is Trigger** checkbox checked.
+
+## 3. Sound effects and particles
+
+Nothing currently happens when the player is hit. Lets change that by adding some cool death effects.
+
+We're going to update the player script as follow:
+
+```c#
+using UnityEngine;
+
+public class ReimuDodgePlayer : MonoBehaviour
+{
+
+    [SerializeField]
+    private AudioClip deathSound;
+
+    private bool alive = true;
+
+    // This will happen when the player's hitbox collides with a bullet
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        // Only kill Reimu if she's still alive
+        if (this.alive)
+        {
+            this.DoDeath();
+        }
+    }
+
+    void DoDeath()
+    {
+        // Kill Reimu
+        this.alive = false;
+
+        // Get a reference to the player's sprite
+        // This is a "slow" operation but we will only need to do it once
+        SpriteRenderer spriteRenderer = GetComponentInChildren<SpriteRenderer>();
+        // Make the sprite disappear by disabling the the GameObject it's attached to
+        // This will also stop the animator because they share a GameObject
+        spriteRenderer.gameObject.SetActive(false);
+
+        // Finally, disable the FollowCursor script to stop the object from moving
+        FollowCursor followCursor = GetComponent<FollowCursor>();
+        followCursor.enabled = false;
+
+        // Play the death sound effect
+        // At a custom volume
+        MicrogameController.instance.playSFX(this.deathSound, volume: 0.5F);
+
+        // Now get a reference to the death exposion and start it
+        ParticleSystem particleSystem = GetComponentInChildren<ParticleSystem>();
+        particleSystem.Play();
+    }
+
+}
+```
+
+Here we add a new **instance variable**:
+
+```c#
+private bool alive = true;
+```
+
+And an if statement so that all of our effects will only run if the player is alive:
+
+```c#
+if (this.alive)
+{
+    this.DoDeath();
+}
+```
+
+Finally, in our **DoDeath()** method, we set alive to false so that it wont run twice:
+
+```c#
+void DoDeath()
+{
+    // Kill Reimu
+    this.alive = false;
+```
+
+We can then safely handle all the death effects after this line.
+
+```c#
+SpriteRenderer spriteRenderer = GetComponentInChildren<SpriteRenderer>();
+spriteRenderer.gameObject.SetActive(false);
+```
+
+Here we make Reimu disappear by disabling her sprite renderer.
+
+_GetComponentInChildren() looks through all of the objects children until it finds a matching component. In this case, a sprite renderer._
+
+```c#
+FollowCursor followCursor = GetComponent<FollowCursor>();
+followCursor.enabled = false;
+```
+
+Then, we disable the script that makes her follow the mouse cursor.
+
+_GetComponent() does the same thing as GetComponentInChildren() but it only looks at the script's object._
+
+After this we can add some further effects to make the death more visceral!
+
+### 3a. Death sound
+
+Go back to the ZIP folder containing demo assets and find _ReimuDodge_Death.ogg_ in the _Sounds_ folder. Import this into a new folder in ReimuDodge, also called "Sounds".
+
+![](https://imgur.com/E3smWJQ.png)
+
+To make the sound play on death, we're going to add an editor variable containing an **AudioClip**.
+
+```c#
+[SerializeField]
+private AudioClip deathSound;
+```
+
+Once you've added this to your script, go ahead and drag the file from the **project window** into the **Death Sound** property of your _ReimuDodgePlayer_ script component:
+
+![](https://imgur.com/xnnCHW5.png)
+
+Then, in the script, play it on death using this shortcut method from the NitorInc MicrogameController instance, like so:
+
+```c#
+MicrogameController.instance.playSFX(this.deathSound, volume: 0.5F);
+```
+
+You can also play sounds using an **AudioSource** component on a scene object.
+
+### 3b. Death explosion
+
+Now lets add some **particle effects**.
+
+Right click the Player object in the scene and create a new child object, alongside Rig. Call it something like "Death Explosion".
+
+![](https://imgur.com/H1lIuEC.png)
+
+In the object's **inspector**, add a new Particle System component from `Effects > Particle System`. It should be visible straight away:
+
+![](https://imgur.com/jHaDOsP.png)
+
+There are a LOT of settings to mess with here. And, I encourage you to do so. For now, though, just scroll down to the _Renderer_ downdown and press the dotted circle next to _Material_. This will let you choose a new material to apply to each individual particle.
+
+We could make our own material, but to save time we will just select the _BWStar_ material (from the PaperThief boss stage) to make our particles look like stars.
+
+![](https://imgur.com/3KeNurV.png)
+
+Now, to make it work as a death explosion, here are some essential settings:
+
+* Set **Duration** to 1.00
+* Uncheck **Looping**
+* Set **Start Lifetime** to 1
+* Uncheck **Play On Awake**
+* Under **Emission**, add a new **burst** with the **+** symbol
+
+Finally, we play the animation using this bit of code:
+
+```c#
+ParticleSystem particleSystem = GetComponentInChildren<ParticleSystem>();
+particleSystem.Play();
+```
+
+Now, hit play in the scene editor and get hit by a bullet. Hopefully, all the effects will happen and you now have a very-nearly complete Microgame.
+
+## 4. Test and tweak
+
+If you're not happy with how it looks or sounds, keep adjusting until you are.
+
+For example:
+
+* Try adding a **Size Over Lifetime** curve or a **Gravity** modifier to the particle system.
+* Move the Bullet object off-screen so that it's not sitting awkwardly next to the player.
+* If you want a nicer color for the background, select the **Main Camera** object in the scene and change the background color to something else:
+
+![](https://imgur.com/V60GYAF.png)
+
+Remember, game development is iterative!
+
+ReimuDodge_Stage1.gif
+
+## 5. Winning and losing
+
+There's one last piece of code to mention. The **MicrogameController** object in our scene is capable letting us win or lose a stage.
+
+In the next part of the tutorial, we'll specify that our game should result in a victory by default. That means the only code we'll need to add is a way to lose the game.
+
+Modify the **OnTriggerEnter2D()** method in the player script like so:
+
+```c#
+// This will happen when the player's hitbox collides with a bullet
+void OnTriggerEnter2D(Collider2D other)
+{
+    // Only kill Reimu if she's still alive
+    if (this.alive)
+    {
+        this.DoDeath();
+
+        // Now tell the MicrogameController in the scene that the game is over
+        // and we've lost forever
+        MicrogameController.instance.setVictory(victory: false, final: true);
+    }
+}
+```
+
+Simple, right? The **setVictory()** method will tell the base game when the player has failed. Otherwise, we assume the player has succeeded.
+
+# Commit
+
+It's been a while since our last commit, so now is a good time to commit the sound effect, player script and scene changes.
+
+![](https://imgur.com/CinbDcH.png)
+
+## [[Part 5 >|Microgame-Coding-Tutorial-Part-5]]
