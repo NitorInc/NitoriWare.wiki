@@ -8,6 +8,6 @@ You should have
 
 ## Making a simple microgame
 
-You should now be ready to start the [[Microgame coding tutorial|ReimuDodge-Tutorial-Part-1]]. Good luck!
+You should now be ready to start the [[ReimuDodge tutorial|ReimuDodge-Tutorial-Part-1]]. Good luck!
 
 After you're done, the next part of the guide will be about [[submitting your code as a Pull Request|Coder-Intro-Part-4:-Submitting-a-Pull-Request]]
