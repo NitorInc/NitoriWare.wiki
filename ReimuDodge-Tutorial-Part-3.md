@@ -302,4 +302,4 @@ This is a good time to commit the contents of our new Scripts directory and our 
 
 ![](https://imgur.com/L2jp5NX.png)
 
-## [[Part 4 >|Microgame-Coding-Tutorial-Part-4]]
+## [[Part 4 >|ReimuDodge-Tutorial-Part-4]]
