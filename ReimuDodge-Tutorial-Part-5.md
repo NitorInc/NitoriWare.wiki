@@ -30,7 +30,7 @@ Open the _ReimuDodge2_ scene you created right at the start. If you drag in an i
 
 But, since this is difficulty level 2, you can add more bullets! Drag more bullet prefabs into the scene and modify each of them to have a slightly different delay, so that they'll fire sequentially.
 
-https://imgur.com/jh8qFjA.png)
+![](https://imgur.com/jh8qFjA.png)
 
 You can group objects under parent objects like this to stop the scene getting too hectic.
 
