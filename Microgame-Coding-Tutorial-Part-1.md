@@ -6,6 +6,10 @@ In this guide, you'll learn, step by step, how to make a simple microgame code-n
 
 The tutorial is quite detailed, so if you are not totally new to Unity it's ok to skim through bits of it. The end result is what matters. Just make sure you pay attention to what needs doing at each stage and hopefully you'll learn some useful things along the way.
 
+This tutorial also assumes you've been following the [[Coder Intro|Coder-Intro-Part-1:-Git]] up to [[part 3|Coder-Intro-Part-3:-Coding]] and that you've already got NitorInc open in Unity and created a new branch in a local fork of NitorInc called **"Microgame/ReimuDodge/basic-functionality"**.
+
+All good? OK, lets begin.
+
 # Preparation Phase
 
 ## 1. Make the microgame folder
