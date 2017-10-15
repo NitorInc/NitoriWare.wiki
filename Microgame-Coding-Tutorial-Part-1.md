@@ -1,0 +1,76 @@
+# Intro
+
+**Welcome to the NitorInc microgame coding tutorial!**
+
+In this guide, you'll learn, step by step, how to make a simple microgame code-named: **ReimuDodge**.
+
+The tutorial is quite detailed, so if you are not totally new to Unity it's ok to skim through bits of it. The end result is what matters. Just make sure you pay attention to what needs doing at each stage and hopefully you'll learn some useful things along the way.
+
+# Preparation Phase
+
+## Microgame folder
+
+To start off, find the **project window** in Unity (Window > Project if it's not already docked) and navigate to the microgame folder in `Assets > Resources > Microgames`
+
+Now, create a new microgame folder here (`Right click > Create > Folder`), call it _ReimuDodge_
+
+![](https://imgur.com/XBMgwZD.png)
+
+All of the assets and code for the microgame will be kept inside here.
+
+## Scene and traits
+
+The first thing to add is the microgame scene files and traits. Create a new folder in _ReimuDodge_ called _Scenes_:
+
+![](https://imgur.com/pZFslDw.png)
+
+Unity games are composed of scene files. To start creating a microgame, we need to first create a new scene for every difficulty level of the game. NitorInc has a microgame scene template ready to use with a bunch of things already set up, so we'll copy that.
+
+## Copy scenes
+
+Navigate to `/Assets/Resources/Microgames/_Template/` and right click on the _Template_ file. Select _Show in Explorer_.
+
+![](https://imgur.com/QvKmVNe.png)
+
+_All files imported by a Unity project automatically generate .meta files which will be visible in your OS's file explorer. They're simple YAML text files that Unity uses to store information about assets. For the most part, they can be ignored._
+
+Since Unity wont let you copy things from the project window we have to do this step ourselves. Copy _Template.unity_ (ignore the .meta file) to your new Scenes folder in _ReimuDodge_.
+
+Now rename the file to something more appropriate. Microgame scenes files should have the same name as the game itself, with a number on the end to indicate the difficulty level. So, we'll call this file _ReimuDodge1_ for difficulty level 1. We're also going to need a scene for difficulty levels 2 and 3 so copy the file twice and name the copies _ReimuDodge2_ and _ReimuDodge3_.
+
+## Copy traits
+
+Open up the __Template_ folder again and look for the .prefab files called: _Traits1_, _Traits2_ and _Traits3_. Ignoring any .meta files, copy all of these files into the root of your ReimuDodge microgame folder.
+
+Your project should now look something like this:
+
+![](https://imgur.com/SimdJI3.png)
+![](https://imgur.com/8cWKc4I.png)
+
+Open up the _ReimuDodge1_ scene in Unity. This will bring up the scene view for the scene along with a view of the object hierarchy. You'll notice in the **hierarchy window** there are two objects already in the scene (from the template we're using): _Microgame Controller_ and _Main Camera_. In Unity speak, these are **GameObjects**.
+
+![](https://imgur.com/eNhTbWb.png)
+
+We don't need to mess with those just yet. For now it's enough to know that they need to be in the scene in order for the scene to function as a microgame.
+
+## Set the game aspect ratio to 4:3
+
+Hit the play button at the top of the scene view or switch to the _Game_ tab. This is where you'll be able to test the game while developing it. However, the default aspect ratio, **Free Aspect**, is not correct. Make sure this is set to **4:3**, since this is what NitorInc is fixed at.
+
+![](https://imgur.com/MQeZq69.png)
+
+# Commit to Git
+
+It's good programming practice to do regular, small commits every time you add something new.
+
+Open up to your Git program of choice (I prefer Github desktop) and, making sure you're on your newly created **Microgame/ReimuDodge/basic-functionality** branch, add the contents of your ReimuDodge folder and commit the new files with a short message. Remember not to commit any files that are outside the ReimuDodge folder.
+
+Refer to [[part 1 of the coding intro|Coder-Intro-Part-3:-Coding]] for a git refresher if you're having any trouble.
+
+_Warning: because Unity automatically creates .meta files for anything in a resource folder, having an empty folder in your project will cause problems with the repository when switching branches (git wont commit a folder but will commit its .meta file). Make sure you only commit new folders if they have files in them._
+
+Your commit should look something like this:
+
+![](https://imgur.com/M2VQ9KE.png)
+
+## [[Part 2 >|Microgame-Coding-Tutorial-Part-2]]
