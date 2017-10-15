@@ -8,7 +8,7 @@ The tutorial is quite detailed, so if you are not totally new to Unity it's ok t
 
 # Preparation Phase
 
-## Microgame folder
+## 1. Make the microgame folder
 
 To start off, find the **project window** in Unity (Window > Project if it's not already docked) and navigate to the microgame folder in `Assets > Resources > Microgames`
 
@@ -18,7 +18,7 @@ Now, create a new microgame folder here (`Right click > Create > Folder`), call 
 
 All of the assets and code for the microgame will be kept inside here.
 
-## Scene and traits
+## 2. Copy scene and traits
 
 The first thing to add is the microgame scene files and traits. Create a new folder in _ReimuDodge_ called _Scenes_:
 
@@ -26,7 +26,7 @@ The first thing to add is the microgame scene files and traits. Create a new fol
 
 Unity games are composed of scene files. To start creating a microgame, we need to first create a new scene for every difficulty level of the game. NitorInc has a microgame scene template ready to use with a bunch of things already set up, so we'll copy that.
 
-## Copy scenes
+### 2a. Copy scenes
 
 Navigate to `/Assets/Resources/Microgames/_Template/` and right click on the _Template_ file. Select _Show in Explorer_.
 
@@ -38,7 +38,7 @@ Since Unity wont let you copy things from the project window we have to do this 
 
 Now rename the file to something more appropriate. Microgame scenes files should have the same name as the game itself, with a number on the end to indicate the difficulty level. So, we'll call this file _ReimuDodge1_ for difficulty level 1. We're also going to need a scene for difficulty levels 2 and 3 so copy the file twice and name the copies _ReimuDodge2_ and _ReimuDodge3_.
 
-## Copy traits
+### 2b. Copy traits
 
 Open up the __Template_ folder again and look for the .prefab files called: _Traits1_, _Traits2_ and _Traits3_. Ignoring any .meta files, copy all of these files into the root of your ReimuDodge microgame folder.
 
@@ -53,7 +53,7 @@ Open up the _ReimuDodge1_ scene in Unity. This will bring up the scene view for 
 
 We don't need to mess with those just yet. For now it's enough to know that they need to be in the scene in order for the scene to function as a microgame.
 
-## Set the game aspect ratio to 4:3
+## 3. Set the game aspect ratio to 4:3
 
 Hit the play button at the top of the scene view or switch to the _Game_ tab. This is where you'll be able to test the game while developing it. However, the default aspect ratio, **Free Aspect**, is not correct. Make sure this is set to **4:3**, since this is what NitorInc is fixed at.
 
