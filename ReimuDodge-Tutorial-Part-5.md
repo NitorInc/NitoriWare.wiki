@@ -34,9 +34,7 @@ But, since this is difficulty level 2, you can add more bullets! Drag more bulle
 
 You can group objects under parent objects like this to stop the scene getting too hectic.
 
-Now, do the same for ReimuDodge3, but this time add even more bullets!
-
-![](https://i.imgur.com/Y7DrAqx.png)
+Now, do the same for ReimuDodge3, but this time add [even more bullets](https://imgur.com/Y7DrAqx)!
 
 And there you have it, we're very nearly done with the tutorial.
 
