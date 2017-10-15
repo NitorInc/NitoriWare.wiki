@@ -251,7 +251,7 @@ For example:
 
 Remember, game development is iterative!
 
-ReimuDodge_Stage1.gif
+![](https://imgur.com/w7sdzVd.png)
 
 ## 5. Winning and losing
 
