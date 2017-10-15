@@ -39,7 +39,7 @@ This will send a notification to #git_updates on our Discord server and a Code K
 
 *While a PR exists for a branch, any new code or changes pushed to that branch on GitHub will be added to the PR automatically. So, it should be fairly easy to make extra changes if you need to.*
 
-### 4. Fin
+### 4. Wait
 If your PR gets accepted, you're ready to code your first microgame. Although, it might take a little while to organise your team. If any of the [microgame suggestions](https://docs.google.com/spreadsheets/d/1vkHnZLs6rY1f5YMF1qd97nF23XA4wCfg_2mmj1yf7lk/edit#gid=574764457) pique your interest, or you have your own idea of what you want to make, let one of the Great Kappa on discord know and they'll see what they can do.
 
 In the meantime, further reading material for coders can be found on our [Contributing Microgame](https://github.com/NitorInc/NitoriWare/blob/master/CONTRIBUTING-MICROGAME.md) page. Finally, keep the [Microgame PR Guidelines](https://github.com/NitorInc/NitoriWare/wiki/Microgame-PR-Guidelines) page handy for when you submit your first for-real PR.
