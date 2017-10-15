@@ -8,6 +8,8 @@ The tutorial is quite detailed, so if you are not totally new to Unity it's ok t
 
 _This tutorial also assumes you've been following the [[Coder Intro|Coder-Intro-Part-1:-Git]] up to [[part 3|Coder-Intro-Part-3:-Coding]] and that you've already got NitorInc open in Unity and created a new branch in a local fork of NitorInc called **"Microgame/ReimuDodge/basic-functionality"**._
 
+_If you aren't follow the Coder Intro and are just here for your own amusement, more power to you!_
+
 All good? OK, lets begin.
 
 # Preparation Phase
