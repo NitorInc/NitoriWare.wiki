@@ -2,7 +2,12 @@ Now that you've created a simple microgame, you're going to submit it to the mai
 
 First, lets look at checklist of things that you should have done up to this point. If something is missing, go back to a previous section and try it again.
 
-* TODO
+You should have
+- forked the https://github.com/NitorInc/NitoriWare repository.
+- made a clone of this fork somewhere easy to access on your computer.
+- created a new branch called **"Microgame/ReimuDodge/basic-functionality"** which is set up to push commits to your GitHub fork.
+- opened the project in Unity 5.6.X
+- followed the [[ReimuDodge microgame coding tutorial|ReimuDodge-Tutorial-Part-1]] and created your own microgame within your branch.
 
 ## Submitting your code as a Pull Request
 
