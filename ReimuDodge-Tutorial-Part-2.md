@@ -130,4 +130,4 @@ These are the files that should have changed:
 
 ![](https://imgur.com/kfML1ip.png)
 
-## [[Part 3 >|Microgame-Coding-Tutorial-Part-3]]
+## [[Part 3 >|ReimuDodge-Tutorial-Part-3]]
