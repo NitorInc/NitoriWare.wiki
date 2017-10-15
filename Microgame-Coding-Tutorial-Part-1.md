@@ -12,7 +12,7 @@ The tutorial is quite detailed, so if you are not totally new to Unity it's ok t
 
 To start off, find the **project window** in Unity (Window > Project if it's not already docked) and navigate to the microgame folder in `Assets > Resources > Microgames`
 
-Now, create a new microgame folder here (`Right click > Create > Folder`), call it _ReimuDodge_
+Now, create a new microgame folder here (`Right click > Create > Folder`), call it "ReimuDodge".
 
 ![](https://imgur.com/XBMgwZD.png)
 
@@ -20,7 +20,7 @@ All of the assets and code for the microgame will be kept inside here.
 
 ## 2. Copy scene and traits
 
-The first thing to add is the microgame scene files and traits. Create a new folder in _ReimuDodge_ called _Scenes_:
+The first thing to add is the microgame scene files and traits. Create a new folder in _ReimuDodge_ called "Scenes":
 
 ![](https://imgur.com/pZFslDw.png)
 
@@ -36,7 +36,7 @@ _All files imported by a Unity project automatically generate .meta files which 
 
 Since Unity wont let you copy things from the project window we have to do this step ourselves. Copy _Template.unity_ (ignore the .meta file) to your new Scenes folder in _ReimuDodge_.
 
-Now rename the file to something more appropriate. Microgame scenes files should have the same name as the game itself, with a number on the end to indicate the difficulty level. So, we'll call this file _ReimuDodge1_ for difficulty level 1. We're also going to need a scene for difficulty levels 2 and 3 so copy the file twice and name the copies _ReimuDodge2_ and _ReimuDodge3_.
+Now rename the file to something more appropriate. Microgame scenes files should have the same name as the game itself, with a number on the end to indicate the difficulty level. So, we'll call this file "ReimuDodge1" for difficulty level 1. We're also going to need a scene for difficulty levels 2 and 3 so copy the file twice and name the copies "ReimuDodge2" and "ReimuDodge3".
 
 ### 2b. Copy traits
 
