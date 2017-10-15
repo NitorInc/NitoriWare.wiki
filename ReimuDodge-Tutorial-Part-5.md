@@ -46,4 +46,4 @@ Commit your prefabs and scene changes; we wont need to change them any more.
 
 ![](https://imgur.com/0JUKIld.png)
 
-## [[Part 6 >|Microgame-Coding-Tutorial-Part-6]]
+## [[Part 6 >|ReimuDodge-Tutorial-Part-6]]
