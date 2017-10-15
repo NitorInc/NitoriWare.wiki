@@ -77,4 +77,4 @@ Your commit should look something like this:
 
 ![](https://imgur.com/M2VQ9KE.png)
 
-## [[Part 2 >|Microgame-Coding-Tutorial-Part-2]]
+## [[Part 2 >|ReimuDodge-Tutorial-Part-2]]
