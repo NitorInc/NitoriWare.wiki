@@ -7,7 +7,7 @@ This part should be fairly straight-forward. If you've skipped ahead from the Gi
 You should have
 * forked the https://github.com/NitorInc/NitoriWare repository.
 * made a clone of this fork somewhere easy to access on your computer.
-* created a new branch called "Microgame/ReimuDodge/basic-functionality" which is set up to push commits to your GitHub fork.
+* created a new branch called **"Microgame/ReimuDodge/basic-functionality"** which is set up to push commits to your GitHub fork.
 
 ### 1. Download Unity
 
