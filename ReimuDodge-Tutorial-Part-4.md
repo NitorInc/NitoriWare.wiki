@@ -285,4 +285,4 @@ It's been a while since our last commit, so now is a good time to commit the sou
 
 ![](https://imgur.com/CinbDcH.png)
 
-## [[Part 5 >|Microgame-Coding-Tutorial-Part-5]]
+## [[Part 5 >|ReimuDodge-Tutorial-Part-5]]
