@@ -21,11 +21,19 @@ Make sure all the changes on your local branch have been pushed to your reposito
 
 ### 2. Find your branch on GitHub
 
-Next, head over to your fork on GitHub and find your "basic-functionality" branch. Select it.
+Next, head over to your fork on GitHub and find your **"Microgame/ReimuDodge/basic-functionality"** branch. Select it.
 
 ### 3. Create the PR, review changes and submit
 
-With the branch selected, hit the "New pull request" button next to the branch drop-down. If everything worked, you should be able to see a list of all of the new files you've added for your microgame. Do a quick scan to make sure everything looks OK and then go ahead and submit the PR using the green button, you can also add a comment if you like.
+With the branch selected, hit the "New pull request" button next to the branch drop-down.
+
+_If you pushed the branch recently, you can also go to the main NitorInc/NitoriWare repository and create a pull request from there:_
+
+![](https://imgur.com/LxZo5fF.png)
+
+If everything worked, you should be able to see a list of all of the new files you've added for your microgame. Do a quick scan to make sure everything looks OK and then go ahead and submit the PR using the big green button, you can also add a comment if you like.
+
+![](https://imgur.com/PO5rfhR.png)
 
 This will send a notification to #git_updates on our Discord server and a Code Kappa will check over it over.
 
