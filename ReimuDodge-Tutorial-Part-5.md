@@ -36,7 +36,7 @@ You can group objects under parent objects like this to stop the scene getting t
 
 Now, do the same for ReimuDodge3, but this time add even more bullets!
 
-![](https://imgur.com/AOQHhKy.png)
+![](https://imgur.com/Y7DrAqx.gif)
 
 And there you have it, we're very nearly done with the tutorial.
 
