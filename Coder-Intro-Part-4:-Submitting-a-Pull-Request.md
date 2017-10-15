@@ -17,7 +17,9 @@ You should have
 
 ### 1. Push everything
 
-Make sure all the changes on your local branch have been pushed to your repository on GitHub
+Make sure all the changes on your local branch have been pushed to your repository on GitHub.
+
+Also, it might be a good idea to read through the [[microgame PR guidelines|Microgame-PR-Guidelines]] just in case you've missed anything
 
 ### 2. Find your branch on GitHub
 
