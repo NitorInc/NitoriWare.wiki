@@ -44,6 +44,6 @@ And there you have it, we're very nearly done with the tutorial.
 
 Commit your prefabs and scene changes; we wont need to change them any more.
 
-![](https://imgur.com/0JUKIld.png)
+![](https://imgur.com/Y7DrAqx.png)
 
 ## [[Part 6 >|ReimuDodge-Tutorial-Part-6]]
