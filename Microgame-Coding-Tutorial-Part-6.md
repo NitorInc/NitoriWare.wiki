@@ -1,0 +1,87 @@
+# Finishing touches
+
+Nearly done. Now we just need to go over some minor details and get the game fully operational.
+
+## 1. Microgame traits
+
+Remember those _Traits1_, _Traits2_ and _Traits3_ prefabs you copied at the start? Those contain meta-info about each stage of the microgame.
+
+In the project window of the ReimuDodge folder, select _Traits1_ (the 1 refers to difficulty 1) and take a look at the variables that define the stage.
+
+### 1a. Customize stage settings
+
+For this game, only a few variables need to be changed.
+
+* Set the **Control Scheme** to _Mouse_.
+* Check the **Hide Cursor** checkbox.
+* Check the **Default Victory** checkbox to indicate that the game is won as long as Reimu hasn't been hit.
+
+### 1b. Adding the Music
+
+Finally make one more new folder in ReimuDodge called Music and drag in the music file, _ReimuDodge_Eternal.ogg_, from the assets ZIP folder.
+
+Drag this file from the project window into the **Music Clip** setting in _Traits1_.
+
+### 1c. Repeat
+
+_Traits1_ should now look like this:
+
+![](https://imgur.com/yel55Ms.png)
+
+Copy these same settings for _Traits2_ and _Traits3_.
+
+## 2. Final Testing
+
+Still here? Excellent. Now, it's time to test the microgame for real.
+
+### 2a. Edit build settings
+
+This is the one and only time you're going to modify anything outside of the ReimuDodge microgame folder.
+
+In order to test your scenes you have to add them to the Unity build settings.
+
+Go to `File > Build Settings` to open the **build settings window**. With the _ReimuDodge1_ scene open, click _Add Open Scenes_ to add it to the end of the scenes list:
+
+![](https://imgur.com/Ro24qgc.png)
+
+Repeat this for ReimuDodge2 and ReimuDodge3.
+
+### 2b. Shortcuts
+
+Once you've updated the build path, you'll be able to use the following handy shortcuts while the game is running in the editor:
+
+* **R** will reload the game from the beginning.
+* **F** will reload the game at a faster speed. Make sure your game isn't impossible once it's sped up!
+* **N** will load the next difficulty up. So, if you're testing ReimuDodge1, it will instantly load and play ReimuDodge2.
+
+### 2c. Microgame practice
+
+And lastly, it's possible to experience the game exactly as it would be played in-game using the _MicrogamePractice_ scene. Although, none of this will be committed to Git so you are welcome to skip this part if you'd like.
+
+Go to `Assets > Resources > Stages > Nitori > Variations` in the **project window** and open the _MicrogamePractice_ scene.
+
+Select the _Microgame Collection_ object under _Game Controller_ and modify _Unfinished Microgames_ in the **inspector** as follows, adding the 3 Traits files from the ReimuDodge folder into their appropriate slots:
+
+![](https://imgur.com/5y8OvqM.png)
+
+Then, select the _Microgame Stage_ object and write "ReimuDodge" in _Force Microgame_:
+
+![](https://imgur.com/muxBRpl.png)
+
+Now, hit play and enjoy your game. With music!
+
+When you're done, exit the scene and remember not to save it.
+
+# Commit
+
+Make one last commit adding your trait changes, your music and your changes to EditorBuildSettings.
+
+![](https://imgur.com/rzRM0ss.png)
+
+# Fin
+
+OK, you're done. That's it for the tutorial!
+
+I hope you learned a few useful things along the way.
+
+If you still want to try your hand at coding for NitorInc, all that's left is to submit your microgame to the main [[NitorInc repository using a Pull Request|Coder-Intro-Part-4:-Submitting-a-Pull-Request]].
