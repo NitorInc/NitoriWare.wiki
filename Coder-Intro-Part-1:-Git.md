@@ -1,6 +1,10 @@
-_(if you already know Git you can skip to the [[next part|Coder-Intro-Part-2:-Unity]])_
+# Coder Intro
+
+This Microgame coding intro is designed to give new coders a change to learn everything they'd need to know about making microgames. There are 3 parts, including an in-depth tutorial where you'll make a simple microgame called ReimuDodge.
 
 _If you think there's anything in this guide we could explain better or add, tell us on Discord!_
+
+_(if you already know Git you can skip to the [[next part|Coder-Intro-Part-2:-Unity]])_
 
 For those unfamiliar with Git, it is a version control tool which allows groups to easily collaborate on software projects. It's essential that you get to grips with using it if you want to code a microgame.
 
