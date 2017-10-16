@@ -1,6 +1,6 @@
 # Preamble
 
-This Microgame coder intro is designed to give new coders a chance to learn everything they'd need to know about making microgames. There are 3 parts, including an in-depth tutorial where you'll make a simple microgame called ReimuDodge.
+This Microgame coder intro is designed to give new coders a chance to learn everything they'll need to know about making microgames. There are 3 parts, including an in-depth tutorial where you'll make a simple microgame called ReimuDodge.
 
 _If you think there's anything in this guide we could explain better or add, tell us on Discord!_
 
