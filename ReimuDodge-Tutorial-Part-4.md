@@ -74,7 +74,13 @@ _The usefulness of this feature cannot be overstated._
 
 Once you've written the player script and you've attached it to the Player object go ahead and run the game to see if anything happens when the player and bullet come into contact.
 
-Remember that the script absolutely must be placed on the same scene object as your collider and rigidbody components and the collider must have the **Is Trigger** checkbox checked.
+Since this bit so often goes wrong and can be very frustrating, here is a checklist of things that absolutely must be done for this to work:
+
+* The script needs to be placed on a scene object that also has a **collider** component
+* This collider must have **Is Trigger** checked
+* The object also has to have a **rigidbody** component which is set to **Kinematic**
+
+The Bullet object can just have any basic collider.
 
 ## 3. Sound effects and particles
 
