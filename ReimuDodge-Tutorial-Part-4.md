@@ -76,9 +76,9 @@ Once you've written the player script and you've attached it to the Player objec
 
 Since this bit so often goes wrong and can be very frustrating, here is a checklist of things that absolutely must be true for this to work:
 
-* The script needs to be placed on a scene object that also has a **collider** component
+* The **script** needs to be placed on a scene object that _also_ has a **collider** component
 * This collider must have **Is Trigger** checked
-* The object also has to have a **rigidbody** component which is set to **Kinematic**
+* The object must also have a **rigidbody** component which is set to **Kinematic**
 
 The Bullet object can just have any basic collider.
 
