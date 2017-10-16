@@ -29,6 +29,6 @@ _Speaking of guides..._
 
 # Microgame tutorial
 
-You should now be ready to start the **[[ReimuDodge tutorial|ReimuDodge-Tutorial-Part-1]]**. Good luck!
+**You should now be ready to start the **[[ReimuDodge tutorial|ReimuDodge-Tutorial-Part-1]]**. Good luck!**
 
-After you're done, the final part of the intro will be about [[submitting your code as a Pull Request|Coder-Intro-Part-3:-Submitting-a-Pull-Request]]
+_After you're done, the final part of the intro will be about [[submitting your code as a Pull Request|Coder-Intro-Part-3:-Submitting-a-Pull-Request]]_
