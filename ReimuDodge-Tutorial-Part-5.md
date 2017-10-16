@@ -24,11 +24,17 @@ You can utilise this to have different prefabs with different values. For instan
 
 ## 2. Difficulty Levels
 
-Now that we understand how prefabs work, we can use them to quickly recreate our microgame and change the difficulty.
+Now that we understand how prefabs work, we can use them make the harder difficulty stages.
 
-Open the _ReimuDodge2_ scene you created right at the start. If you drag in an instance of the _Player_ prefab and an instance of the _Bullet_ prefab and hit play, the game should still work just like it did before.
+### 2a. Create extra scene files
 
-But, since this is difficulty level 2, you can add more bullets! Drag more bullet prefabs into the scene and modify each of them to have a slightly different delay, so that they'll fire sequentially.
+Save the ReimuDodge1 scene and open your Scenes folder in a file browser using _Show in Explorer_. Make two copies of the ReimuDodge1 scene file named "ReimuDodge2" and "ReimuDodge3".
+
+If you open these up in Unity, they should be identical copies of your first scene.
+
+### 2b. Increase difficulty
+
+Start with ReimuDodge2 and increase the difficulty by drag more bullet prefabs into the scene. Modify each of them to have a slightly different delay so that they don't all fire at the same time.
 
 ![](https://imgur.com/jh8qFjA.png)
 
@@ -36,11 +42,11 @@ You can group objects under parent objects like this to stop the scene getting t
 
 Now, do the same for ReimuDodge3, but this time add [even more bullets](https://imgur.com/Y7DrAqx.mp4)!
 
-And there you have it, we're very nearly done with the tutorial.
+Remember to save your new scenes. We're now very nearly done with the tutorial.
 
 # Commit
 
-Commit your prefabs and scene changes; we wont need to change them any more.
+Commit your prefabs and scene changes; we wont need to edit them any more.
 
 ![](https://imgur.com/0JUKIld.png)
 
