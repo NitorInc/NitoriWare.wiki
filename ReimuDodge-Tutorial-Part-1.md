@@ -38,7 +38,7 @@ Navigate to `/Assets/Resources/Microgames/_Template/` and right click on the _Te
 
 ![](https://imgur.com/QvKmVNe.png)
 
-_All files imported by a Unity project automatically generate .meta files which will be visible in your OS's file explorer. They're simple YAML text files that Unity uses to store information about assets. For the most part, they can be ignored._
+_All files imported by a Unity project automatically generate .meta files which will be visible in your OS's file explorer. They're simple YAML text files that Unity uses to store information about assets. For the most part, they can be ignored. Do commit them however._
 
 Since Unity wont let you copy things from the project window we have to do this step ourselves. Copy _Template.unity_ (ignore the .meta file) to your new Scenes folder in _ReimuDodge_.
 
