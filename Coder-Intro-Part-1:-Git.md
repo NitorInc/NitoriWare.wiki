@@ -1,8 +1,10 @@
-# Coder Intro
+# Preamble
 
 This Microgame coding intro is designed to give new coders a change to learn everything they'd need to know about making microgames. There are 3 parts, including an in-depth tutorial where you'll make a simple microgame called ReimuDodge.
 
 _If you think there's anything in this guide we could explain better or add, tell us on Discord!_
+
+# Git
 
 _(if you already know Git you can skip to the [[next part|Coder-Intro-Part-2:-Unity]])_
 
@@ -12,7 +14,7 @@ For those unfamiliar with Git, it is a version control tool which allows groups 
 
 GitHub is a handy site for storing Git repositories. It's what we use to keep NitoriWare secure and public. If you don't already have one, make a GitHub account [here](https://github.com/join?source=header-home).
 
-## Git
+## Getting Git
 
 Git itself needs to be installed in some form on your computer. You have a couple of options here:
 
