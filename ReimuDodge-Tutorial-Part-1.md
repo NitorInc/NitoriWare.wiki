@@ -73,7 +73,7 @@ It's good programming practice to do regular, small commits every time you add s
 
 Open up to your Git program of choice (I prefer Github desktop) and, making sure you're on your newly created **Microgame/ReimuDodge/basic-functionality** branch, add the contents of your ReimuDodge folder and commit the new files with a short message. Remember not to commit any files that are outside the ReimuDodge folder.
 
-Refer to [[part 1 of the coding intro|Coder-Intro-Part-3:-Coding]] for a git refresher if you're having any trouble.
+Refer to [[part 1 of the coding intro|Coder-Intro-Part-1:-Git]] for a git refresher if you're having any trouble.
 
 _Warning: because Unity automatically creates .meta files for anything in a resource folder, having an empty folder in your project will cause problems with the repository when switching branches (git wont commit a folder but will commit its .meta file). Make sure you only commit new folders if they have files in them._
 
@@ -81,4 +81,4 @@ Your commit should look something like this:
 
 ![](https://imgur.com/M2VQ9KE.png)
 
-## [[Part 2 >|ReimuDodge-Tutorial-Part-2]]
+**[[Part 2 >|ReimuDodge-Tutorial-Part-2]]**
