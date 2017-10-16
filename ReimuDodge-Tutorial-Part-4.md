@@ -74,7 +74,7 @@ _The usefulness of this feature cannot be overstated._
 
 Once you've written the player script and you've attached it to the Player object go ahead and run the game to see if anything happens when the player and bullet come into contact.
 
-Since this bit so often goes wrong and can be very frustrating, here is a checklist of things that absolutely must be done for this to work:
+Since this bit so often goes wrong and can be very frustrating, here is a checklist of things that absolutely must be true for this to work:
 
 * The script needs to be placed on a scene object that also has a **collider** component
 * This collider must have **Is Trigger** checked
