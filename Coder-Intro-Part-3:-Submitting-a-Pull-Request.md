@@ -46,4 +46,4 @@ If your PR gets accepted, you're ready to code your first microgame. Although, i
 
 In the meantime, further reading material for coders can be found on our [Contributing Microgame](https://github.com/NitorInc/NitoriWare/blob/master/CONTRIBUTING-MICROGAME.md) page. Finally, keep the [Microgame PR Guidelines](https://github.com/NitorInc/NitoriWare/wiki/Microgame-PR-Guidelines) page handy for when you submit your first for-real PR.
 
-[[Part 5|Coder-Intro-Extra:-Useful-stuff]] of this guide will contain additional, useful information that might help you if you get stuck later on.
+[[The bonus section|Coder-Intro-Extra:-Useful-stuff]] of this guide will contain additional, useful information that might help you if you get stuck later on.
