@@ -1,6 +1,6 @@
 # Unity
 
-_(Feel free to [[skip ahead to the ReimuDodge tutorial|ReimuDodge-Tutorial-Part-1]] if you've already got Unity installed and know the basics)_
+_(Feel free to [[skip ahead to the ReimuDodge tutorial|ReimuDodge-Tutorial-Part-1]] if you've already got the correct version of Unity installed and know the basics)_
 
 ## Loading the project
 
