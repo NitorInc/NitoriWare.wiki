@@ -1,3 +1,5 @@
+# Unity
+
 _(Feel free to [[skip ahead to the ReimuDodge tutorial|ReimuDodge-Tutorial-Part-1]] if you've already got Unity installed and know the basics)_
 
 ## Loading the project
@@ -25,7 +27,7 @@ _The Unity interface can take some getting used to, but there are lots of online
 
 _Speaking of guides..._
 
-## Microgame tutorial
+# Microgame tutorial
 
 You should now be ready to start the **[[ReimuDodge tutorial|ReimuDodge-Tutorial-Part-1]]**. Good luck!
 
