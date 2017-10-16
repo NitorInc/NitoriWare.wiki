@@ -1,4 +1,4 @@
-_(Feel free to [[skip ahead to the ReimuDodge tutorial|Coder-Intro-Part-3:-Coding]] if you've already got Unity installed and know the basics)_
+_(Feel free to [[skip ahead to the ReimuDodge tutorial|ReimuDodge-Tutorial-Part-1]] if you've already got Unity installed and know the basics)_
 
 ## Loading the project
 
