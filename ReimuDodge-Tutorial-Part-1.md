@@ -42,7 +42,9 @@ _All files imported by a Unity project automatically generate .meta files which 
 
 Since Unity wont let you copy things from the project window we have to do this step ourselves. Copy _Template.unity_ (ignore the .meta file) to your new Scenes folder in _ReimuDodge_.
 
-Now rename the file to something more appropriate. Microgame scenes files should have the same name as the game itself, with a number on the end to indicate the difficulty level. So, we'll call this file "ReimuDodge1" for difficulty level 1. We're also going to need a scene for difficulty levels 2 and 3 so copy the file twice and name the copies "ReimuDodge2" and "ReimuDodge3".
+Now rename the file to something more appropriate. Microgame scenes files should have the same name as the game itself, with a number on the end to indicate the difficulty level. So, we'll call this file "ReimuDodge1" for difficulty level 1.
+
+_We're also going to need scenes for difficulty levels 2 and 3 but it's simpler to create those later after the first difficulty is complete._
 
 ### 2b. Copy traits
 
@@ -51,7 +53,7 @@ Open up the __Template_ folder again and look for the .prefab files called: _Tra
 Your project should now look something like this:
 
 ![](https://imgur.com/SimdJI3.png)
-![](https://imgur.com/8cWKc4I.png)
+![](https://imgur.com/quMlEAq.png)
 
 Open up the _ReimuDodge1_ scene in Unity. This will bring up the scene view for the scene along with a view of the object hierarchy. You'll notice in the **hierarchy window** there are two objects already in the scene (from the template we're using): _Microgame Controller_ and _Main Camera_. In Unity speak, these are **GameObjects**.
 
