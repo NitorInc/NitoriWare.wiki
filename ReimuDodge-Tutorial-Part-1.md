@@ -14,6 +14,8 @@ All good? OK, lets begin.
 
 # Preparation Phase
 
+The helpful folks at NitorInc have kindly provided some art and music to go with this tutorial. Before you start, [download the ReimuDodge assets ZIP file](). You'll need it shortly.
+
 ## 1. Make the microgame folder
 
 To start off, find the **project window** in Unity (Window > Project if it's not already docked) and navigate to the microgame folder in `Assets > Resources > Microgames`
