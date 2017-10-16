@@ -1,5 +1,7 @@
 _(if you already know Git you can skip to the [[next part|Coder-Intro-Part-2:-Unity]])_
 
+_If you think there's anything in this guide we could explain better or add, tell us on Discord!_
+
 For those unfamiliar with Git, it is a version control tool which allows groups to easily collaborate on software projects. It's essential that you get to grips with using it if you want to code a microgame.
 
 ## GitHub
