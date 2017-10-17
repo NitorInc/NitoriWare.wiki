@@ -4,7 +4,7 @@ Alright, now it's time to actualy make our microgame. We'll start by adding some
 
 ## 1. Creating scene objects
 
-A scene can be thought of as a hierarchy of **GameObjects** which contain all of the logic and components that will make the game run.
+A scene can be thought of as a hierarchy of **GameObjects** which contain all of the logic and components that will make the game run. If you're familiar with object-oriented programming, this is a similar concept, but plays out more like setting up a stage or diorama than just writing code (the code comes later). A GameObject can be visible, invisible, moving, still, or can even be disabled entirely when not currently needed. What they do depends entirely on what you add to them.
 
 In the scene **hierarchy window**, create a new GameObject with Right Click > Create Empty. This will be our player object. Give it a descriptive name so we don't get confused about its purpose later; "Player" should work fine.
 
