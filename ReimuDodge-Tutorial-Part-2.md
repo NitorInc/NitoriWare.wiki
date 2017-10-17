@@ -140,4 +140,6 @@ Animation in Unity goes much deeper and more extensive than we've shown here. Th
 
 [Animation 102 (Animating 2D characters)](http://youtu.be/QN3joSQyzQQ)
 
+But for now, let's press on!
+
 ## [[Part 3 >|ReimuDodge-Tutorial-Part-3]]
