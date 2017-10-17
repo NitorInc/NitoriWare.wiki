@@ -62,7 +62,7 @@ Change the **Sprite Mode** of the file to _Multiple_ to tell Unity that this ima
 
 ![](https://imgur.com/clvNaq0.png)
 
-After that, click on _Sprite Editor_ to bring up the **sprite editor window**.
+After that, hit _Apply_ in the bottom right corner, and then click on _Sprite Editor_ to bring up the **sprite editor window**.
 
 Unity offers a few different ways to automatically slice up sprite sheets. For this sheet, we'll use **Grid By Cell Count** since this image is exactly two Reimu's in width. Select that option from the menu and then change the **C**, for column, value to 2 and hit _Slice_.
 
