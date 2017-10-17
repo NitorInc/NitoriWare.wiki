@@ -34,7 +34,7 @@ The first thing to add is the microgame scene files and traits. Create a new fol
 
 ![](https://imgur.com/pZFslDw.png)
 
-Unity games are composed of scene files. Each microgame is made via three separate scenes: one for easy, medium, and hard difficulties. We won't be needing the second two quite yet, so we'll start with just one. NitorInc has a microgame scene template ready to use with a bunch of things already set up, so we'll copy that.
+Unity games are composed of scene files. Each microgame is made via three separate scenes: one for easy, medium, and hard difficulties. NitorInc has a microgame scene template ready to use with a bunch of things already set up, so we'll copy that.
 
 ### 2a. Copy scenes
 
