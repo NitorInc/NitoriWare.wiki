@@ -47,7 +47,7 @@ public class ReimuDodgeBullet : MonoBehaviour {
 }
 ```
 
-A lot of the work has been done for us; the **UnityEngine** library has been imported and the class we'll be editing has been written and already inherits **GameObject**. We can place this script onto an object in our scene and it will run the **Start()** method when the game begins and **Update()** every game tick.
+A lot of the work has been done for us; the **UnityEngine** library has been imported and the class we'll be editing has been written and already inherits **GameObject**. We can place this script onto an object in our scene and it will run the **Start()** method when the game begins (very similar to a constructor) and **Update()** every game tick.
 
 We're going to edit both of these methods to make our bullet fly towards the player when the game begins.
 
