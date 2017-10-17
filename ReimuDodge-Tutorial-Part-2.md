@@ -132,4 +132,12 @@ These are the files that should have changed:
 
 ![](https://imgur.com/kfML1ip.png)
 
+# Footnote
+
+Animation in Unity goes much deeper and more extensive than we've shown here. They're also used to move objects in particular patterns or create character animations. If in the future your game will use extensive animations, I'd recommend giving these tutorials a watch:
+
+[Animation 101 (Intro to animation)](http://youtu.be/ts24UWC0mY4)
+
+[Animation 102 (Animating 2D characters)](http://youtu.be/QN3joSQyzQQ)
+
 ## [[Part 3 >|ReimuDodge-Tutorial-Part-3]]
