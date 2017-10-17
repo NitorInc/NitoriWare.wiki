@@ -44,9 +44,9 @@ Next, we will add the graphics for Reimu, our Player object. This section will c
 
 For the bullet object, we just created a basic object with a SpriteRenderer component attached. Since the Player object is going to have a bit more going on, it helps to delegate some of the functionality of an object into child-objects.
 
-If we right-click the Player object in the **heirarchy window** and click _Create Empty_, it will make a new object which is a child of the Player. Child objects inherit transform information from their parent, so they will stay in the same position relative to their parent at all times.
+If we right-click the Player object in the **hierarchy window** and click _Create Empty_, it will make a new object which is a child of the Player. Child objects inherit transform information from their parent, so they will stay in the same position relative to their parent at all times. The position/scale/rotation of the child can be changed, but will do so relative to the parent.
 
-Apart from that, there's not a lot of functional difference between a parent and child objects. For the most part, children are simply a way to keep your scene tidy and understandable.
+Apart from that, there's not a lot of functional difference between a parent and child objects. The main uses for them are creating a complex character rig (not necessary for this tutorial) and simply keeping your scene tidy and understandable.
 
 We'll use this child object to store all of the animation components for the player. The name doesn't really matter, but we'll call it "Rig".
 
