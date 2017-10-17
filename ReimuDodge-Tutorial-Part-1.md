@@ -6,7 +6,7 @@ In this guide, you'll learn, step by step, how to make a simple microgame code-n
 
 The tutorial is quite detailed, so if you are not totally new to Unity it's ok to skim through bits of it; the end result is what matters. Just make sure you pay attention to what needs doing at each stage and hopefully you'll learn some useful things along the way. And if you're getting worn out, take a break and get back to this later. The microgames will still be here and ready for you.
 
-_This tutorial also assumes you've been following the [[Coder Intro|Coder-Intro-Part-1:-Git]] up to [[part 2|Coder-Intro-Part-2:-Unity]] and that you've already got NitorInc open in Unity and created a new branch in a local fork of NitorInc called **"Microgame/ReimuDodge/basic-functionality"**._
+_This tutorial also assumes you've been following the [[Coder Intro|Coder-Intro-Part-1:-Git]] up to [[part 2|Coder-Intro-Part-2:-Unity]] and that you've already got NitorInc (NitoriWare) open in Unity and created a new branch in a local fork of NitorInc called **"Microgame/ReimuDodge/basic-functionality"**._
 
 **Important note for later:** The *"basic-functionality"* part is what defines the scope of your pull request. For this tutorial, we'll be making one pull request where the game works as a whole. In a real microgame, however, you should be taking smaller steps (i.e. "prototype", "add-difficulties", "add-sound-efffects") and submitting a PR for review when that step is met.
 
@@ -34,7 +34,7 @@ The first thing to add is the microgame scene files and traits. Create a new fol
 
 ![](https://imgur.com/pZFslDw.png)
 
-Unity games are composed of scene files. To start creating a microgame, we need to first create a new scene for every difficulty level of the game. NitorInc has a microgame scene template ready to use with a bunch of things already set up, so we'll copy that.
+Unity games are composed of scene files. Each microgame is composed of three separate scenes, one for easy, medium, and hard difficulties. We won't be needing the second two quite yet, so we'll start with just one. NitorInc has a microgame scene template ready to use with a bunch of things already set up, so we'll copy that.
 
 ### 2a. Copy scenes
 
