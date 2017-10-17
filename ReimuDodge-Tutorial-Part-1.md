@@ -8,7 +8,7 @@ The tutorial is quite detailed, so if you are not totally new to Unity it's ok t
 
 _This tutorial also assumes you've been following the [[Coder Intro|Coder-Intro-Part-1:-Git]] up to [[part 2|Coder-Intro-Part-2:-Unity]] and that you've already got NitorInc open in Unity and created a new branch in a local fork of NitorInc called **"Microgame/ReimuDodge/basic-functionality"**._
 
-**Important note for later:** The "basic-functionality" part is what defines the scope of this pull request. In our case, we're making the game work as intended, then submitting. In a real microgame you should be taking smaller steps (i.e. "prototype", "add-difficulties", "add-sound-efffects") and submitting a PR for review when that step is met.
+**Important note for later:** The "basic-functionality" part is what defines the scope of this pull request. For this tutorial, we'll be making one pull request where the game works as a whole. In a real microgame, however, you should be taking smaller steps (i.e. "prototype", "add-difficulties", "add-sound-efffects") and submitting a PR for review when that step is met.
 
 If you get stuck at any point or you notice something about the tutorial we could explain better, let us know on the Discord server.
 
