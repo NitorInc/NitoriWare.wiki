@@ -52,7 +52,7 @@ _We're also going to need scenes for difficulty levels 2 and 3 but it's simpler 
 
 ### 2b. Copy traits
 
-Open up the __Template_ folder again and look for the .prefab files called: _Traits1_, _Traits2_ and _Traits3_. Ignoring any .meta files, copy all of these files into the root of your ReimuDodge microgame folder.
+Open up the __Template_ folder again and look for the .prefab files called: _Traits1_, _Traits2_ and _Traits3_. Ignoring any .meta files, copy all of these files into the root of your ReimuDodge microgame folder. These traits are files whose job is simply to hold data about the microgame for each difficulty. You can edit them by selecting them in the project window, but we'll get into that later.
 
 Your project should now look something like this:
 
