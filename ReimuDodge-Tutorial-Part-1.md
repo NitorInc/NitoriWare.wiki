@@ -46,7 +46,7 @@ _All files imported by a Unity project automatically generate .meta files which 
 
 Since Unity wont let you copy things from the project window we have to do this step ourselves. Copy _Template.unity_ (ignore the .meta file) to your new Scenes folder in _ReimuDodge_.
 
-Now rename the file to something more appropriate. Microgame scenes files should have the same name as the game itself, with a number on the end to indicate the difficulty level. So, we'll call this file "ReimuDodge1" for difficulty level 1.
+Now rename the file to something more appropriate. Microgame scenes files should have the same name as the game itself, with a number on the end to indicate the difficulty level. So, we'll call this file _"ReimuDodge1"_ for difficulty level 1.
 
 _We're also going to need scenes for difficulty levels 2 and 3 but it's simpler to create those later after the first difficulty is complete._
 
