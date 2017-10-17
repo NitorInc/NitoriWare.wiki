@@ -84,6 +84,6 @@ _Warning: because Unity automatically creates .meta files for anything in a reso
 
 Your commit should look something like this:
 
-![](https://imgur.com/M2VQ9KE.png)
+![](https://imgur.com/R4XjzGE.png)
 
 ## [[Part 2 >|ReimuDodge-Tutorial-Part-2]]
