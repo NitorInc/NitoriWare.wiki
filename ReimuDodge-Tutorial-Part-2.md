@@ -18,7 +18,7 @@ _Objects in a scene all have a **transform**, which defines the object's positio
 
 Before we can add art assets, they need to be imported by Unity.
 
-Make a new folder inside ReimuDodge called "Sprites". Now, find the ZIP file you downloaded earlier. Extract the contents and find the folder containing two **.png** images.
+Make a new folder inside ReimuDodge called "Sprites". Now, find the ZIP file you downloaded earlier. Extract the contents and find the sprites folder containing two **.png** images.
 
 We can import these into our project by simply dragging them into our new ReimuDodge Sprites folder whilst the **project window** is open. Alternatively, you can copy files into the correct folder using conventional means. It makes no difference.
 
