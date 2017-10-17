@@ -38,7 +38,7 @@ Rename this object to something a bit shorter, such as "Bullet".
 
 ## 4. Making an Animation
 
-Next, we will add the graphics for Reimu, our Player object. This section will cover sprite slicing and Unity mechanims.
+Next, we will add the graphics for Reimu, our Player object. This section will cover sprite slicing and Unity mechanims. (We'll be writing code soon, I promise)
 
 ### 4a. Child objects
 
