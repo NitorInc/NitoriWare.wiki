@@ -46,7 +46,7 @@ For the bullet object, we just created a basic object with a SpriteRenderer comp
 
 If we right-click the Player object in the **hierarchy window** and click _Create Empty_, it will make a new object which is a child of the Player. Child objects inherit transform information from their parent, so they will stay in the same position relative to their parent at all times. The position/scale/rotation of the child can be changed, but will do so relative to the parent.
 
-Apart from that, there's not a lot of functional difference between a parent and child objects. The main uses for them are 1. creating a complex character rig (not necessary for this tutorial) and 2. simply keeping your scene tidy and understandable.
+Apart from that, there's not a lot of functional difference between a parent and child objects. The main uses for them are 1. creating a more complex character rig (not necessary for this tutorial) and 2. simply keeping your scene tidy and understandable.
 
 We'll use this child object to store all of the animation components for the player. The name doesn't really matter, but we'll call it "Rig".
 
