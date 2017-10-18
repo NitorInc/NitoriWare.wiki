@@ -146,6 +146,8 @@ This part casts the bullet's current position from a **Vector3** into a **Vector
 
 Remember that **Update()** is happening every frame. If we just added trajectory to the position every frame our bullet would move extremely fast! We get around this by multiplying it by **Time.deltaTime**, which is the exact amount of game time that has passed since the previous Update().
 
+**Very Important:** When the stage in NitorInc speeds up, it makes use of **Time.timeScale**, which controls the speed of the game. Many Unity features are scaled to it automatically, such as animations and physics. For moving objects manually in code like this, however, multiplying by **time.deltaTime** is _required_! To test if your function works at higher speeds, press **F** while playing the scene to restart it at a faster speed. We'll go more into these debug features later.
+
 ## 3. Test the script
 
 Phew. Hopefully, you kept up with that. Next it's time to test the code you just wrote by hitting the play button in Unity. Make sure your script is a component of your bullet object or nothing will happen!
