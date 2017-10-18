@@ -51,11 +51,11 @@ A lot of the work has been done for us; the **UnityEngine** library has been imp
 
 We're going to edit both of these methods to make our bullet fly towards the player when the game begins.
 
-At this point, we can go back into Unity and drag the bullet script onto the Bullet object in the scene that we made earlier. It wont do anything yet, but while editing the script it's useful to be able to hit the play button and see if your changes are having the correct effect.
+At this point, we can go back into Unity and drag the bullet script onto the Bullet object in the scene that we made earlier (you could also use the _Add Component_ button in the inspector window instead). It wont do anything yet, but while editing the script it's useful to be able to hit the play button and see if your changes are having the correct effect.
 
 ![](https://imgur.com/MIQ8A3y.png)
 
-### 2b. Targetting the player
+### 2b. Targeting the player
 
 First of all we'll update our Start() method to target the player's location and calculate a trajectory to towards them:
 
@@ -68,7 +68,7 @@ void Start ()
 {
     // Find the player object in the scene and calculate a trajectory towards them
     GameObject player = GameObject.Find("Player");
-    this.trajectory = (player.transform.position - this.transform.position).normalized;
+    trajectory = (player.transform.position - transform.position).normalized;
 }
 ```
 
@@ -89,12 +89,12 @@ The first thing we do in the start function is use GameObject.Find(), part of th
 Later, we'll look at other ways to get references to scene objects and components.
 
 ```c#
-this.trajectory = (player.transform.position - this.transform.position).normalized;
+trajectory = (player.transform.position - transform.position).normalized;
 ```
 
 Next, we calculate the "trajectory" that the bullet would need to take in order to hit the player.
 
-This line is a bit mathy. We're exploiting the fact that every object in Unity has a transform and we're creating a "normalised" 2D vector from the difference between them.
+This line is a bit mathy. We're exploiting the fact that every object in Unity has a transform and we're creating a "normalized" 2D vector from the difference between them.
 
 _Don't worry if you don't understand exactly what's happening here. The line is taken straight from a question on the [Unity answers community page](http://answers.unity3d.com/questions/853535/move-infinite-in-same-direction.html). Google is your friend!_
 
@@ -111,11 +111,11 @@ Here's our new Update method:
 void Update()
 {
     // Only start moving after the trajectory has been set
-    if (this.trajectory != null)
+    if (trajectory != null)
     {
         // Move the bullet a certain distance based on trajectory speed and time
-        Vector2 newPosition = (Vector2)this.transform.position + (this.trajectory * this.speed * Time.deltaTime);
-        this.transform.position = newPosition;
+        Vector2 newPosition = (Vector2)transform.position + (trajectory * speed * Time.deltaTime);
+        transform.position = newPosition;
     }
 }
 ```
@@ -123,25 +123,25 @@ void Update()
 And, step by step:
 
 ```c#
-if (this.trajectory != null)
+if (trajectory != null)
 ```
 
 To start off, we only want to move the bullet after we have set its trajectory. For that, we write a simple if statement.
 
 ```c#
-Vector2 newPosition = (Vector2)this.transform.position + (this.trajectory * Time.deltaTime);
+Vector2 newPosition = (Vector2)transform.position + (trajectory * Time.deltaTime);
 ```
 
-Next, we calculate a new **Vector2** position for the the bullet. It's possible to add a Vector2 to another Vector2 to get a new position. So, getting the new position is as simple as adding our Vector2 trajectory instance variable to the current bullet position.
+Next, we calculate a new **Vector2** position for the the bullet. It's possible to add a Vector2 to another Vector2 to get a new position. So, getting the new position is as simple as adding our Vector2 trajectory variable to the current bullet position, which we're casting as Vector2 first since transform.position is a 3 dimensional vector (Vector3) by default.
 
 ```c#
-(Vector2)this.transform.position 
+(Vector2)transform.position 
 ```
 
 This part casts the bullet's current position from a **Vector3** into a **Vector2**; we don't need the Z value because we're working in 2D.
 
 ```c#
-(this.trajectory * Time.deltaTime)
+(trajectory * Time.deltaTime)
 ```
 
 Remember that **Update()** is happening every frame. If we just added trajectory to the position every frame our bullet would move extremely fast! We get around this by multiplying it by **Time.deltaTime**, which is the exact amount of game time that has passed since the previous Update().
@@ -184,18 +184,18 @@ public class ReimuDodgeBullet : MonoBehaviour
     void Start()
     {
         // Wait before targetting the player
-        this.StartCoroutine(Wait(this.delay));
+        StartCoroutine(Wait(delay));
     }
     
     // Update is called once per frame
     void Update()
     {
         // Only start moving after the trajectory has been set
-        if (this.trajectory != null)
+        if (trajectory != null)
         {
             // Move the bullet a certain distance based on trajectory speed and time
-            Vector2 newPosition = (Vector2)this.transform.position + (this.trajectory * this.speed * Time.deltaTime);
-            this.transform.position = newPosition;
+            Vector2 newPosition = (Vector2)transform.position + (trajectory * speed * Time.deltaTime);
+            transform.position = newPosition;
         }
     }
 
@@ -203,7 +203,7 @@ public class ReimuDodgeBullet : MonoBehaviour
     {
         // Find the player object in the scene and calculate a trajectory towards them
         GameObject player = GameObject.Find("Player");
-        this.trajectory = (player.transform.position - this.transform.position).normalized;
+        trajectory = (player.transform.position - transform.position).normalized;
     }
     
     IEnumerator Wait(float seconds)
@@ -211,7 +211,7 @@ public class ReimuDodgeBullet : MonoBehaviour
         yield return new WaitForSeconds(seconds);
 
         // Acquire target
-        this.SetTrajectory();
+        SetTrajectory();
     }
     
 }
@@ -244,7 +244,7 @@ Now lets break down what each variable does and how they were implemented.
 The speed will control how fast the bullet goes. This functions in exactly the same manner as our **Time.deltaTime** variable and we can implement it by simply adding it to the multiplication happening in **Update()**:
 
 ```c#
-Vector2 newPosition = (Vector2)this.transform.position + (this.trajectory * this.speed * Time.deltaTime);
+Vector2 newPosition = (Vector2)transform.position + (trajectory * speed * Time.deltaTime);
 ```
 
 ### 4b. Adding a delay
@@ -258,7 +258,7 @@ void SetTrajectory()
 {
     // Find the player object in the scene and calculate a trajectory towards them
     GameObject player = GameObject.Find("Player");
-    this.trajectory = (player.transform.position - this.transform.position).normalized;
+    trajectory = (player.transform.position - transform.position).normalized;
 }
 ```
 
@@ -270,7 +270,7 @@ IEnumerator Wait(float seconds)
     yield return new WaitForSeconds(seconds);
 
     // Acquire target
-    this.SetTrajectory();
+    SetTrajectory();
 }
 ```
 
@@ -288,7 +288,7 @@ OK, we now have a wait function that will wait for a certain number of seconds b
 void Start()
 {
     // Wait before targetting the player
-    this.StartCoroutine(Wait(this.delay));
+    StartCoroutine(Wait(delay));
 }
 ```
 
