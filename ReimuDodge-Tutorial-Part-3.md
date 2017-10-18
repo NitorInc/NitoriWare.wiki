@@ -132,7 +132,7 @@ To start off, we only want to move the bullet after we have set its trajectory. 
 Vector2 newPosition = (Vector2)transform.position + (trajectory * Time.deltaTime);
 ```
 
-Next, we calculate a new **Vector2** position for the the bullet. It's possible to add a Vector2 to another Vector2 to get a new position. So, getting the new position is as simple as adding our Vector2 trajectory variable to the current bullet position, which we're casting as Vector2 first since transform.position is a 3 dimensional vector (Vector3) by default.
+Next, we calculate a new **Vector2** position for the the bullet. It's possible to add a Vector2 to another Vector2 to get a new position. So, getting the new position is as simple as adding our Vector2 trajectory variable to the current bullet position.
 
 ```c#
 (Vector2)transform.position 
