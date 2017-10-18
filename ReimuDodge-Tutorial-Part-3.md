@@ -185,10 +185,10 @@ public class ReimuDodgeBullet : MonoBehaviour
     // Use this for initialization
     void Start()
     {
-        // Wait before targetting the player
-        StartCoroutine(Wait(delay));
+        // Invoke the setTrajectory method after the delay
+        Invoke("SetTrajectory", delay);
     }
-    
+
     // Update is called once per frame
     void Update()
     {
@@ -207,15 +207,6 @@ public class ReimuDodgeBullet : MonoBehaviour
         GameObject player = GameObject.Find("Player");
         trajectory = (player.transform.position - transform.position).normalized;
     }
-    
-    IEnumerator Wait(float seconds)
-    {
-        yield return new WaitForSeconds(seconds);
-
-        // Acquire target
-        SetTrajectory();
-    }
-    
 }
 ```
 
@@ -237,7 +228,7 @@ Public variables or variables tagged with **[SerializeField]** will be visible i
 
 Additionally, the **[Header()]** tag lets you display some text above the variable. Very handy for keeping track once you start getting lots of custom variables.
 
-It's generally preferable to use private variables and the **[SerializeField]** tag rather than **public** variables, since this stops other classes from accessing them. This is called "encapsulation" and is an important aspect of Object Oriented Programming.
+Note: While it's common in Unity to use **public** variables to edit in the inspector, it's generally preferable to use **private** variables and the **[SerializeField]** tag instead. This stops other classes from accessing them. This is called "encapsulation" and is an important aspect of Object Oriented Programming.
 
 Now lets break down what each variable does and how they were implemented.
 
