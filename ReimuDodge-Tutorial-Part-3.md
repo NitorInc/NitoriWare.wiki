@@ -152,7 +152,7 @@ Remember that **Update()** is happening every frame. If we just added trajectory
 
 Phew. Hopefully, you kept up with that. Next it's time to test the code you just wrote by hitting the play button in Unity. Make sure your script is a component of your bullet object or nothing will happen! Also make sure your script is saved. Unity won't compile any changes in the code until you save, so save frequently!
 
-_If you get errors, refrain from pull all of your hair out. The error will show up in the console and should tell you what line of code the error is complaining about. You can double click the message to jump straight to the file and double check your C# syntax. If you're still not sure what went wrong, google the error; chances are it's a common one that lots of people will have a solution to._
+_If you get errors, refrain from pulling of your hair out. The error will show up in the _console window_ and should tell you what line of code the error is complaining about. The yellow ones can be ignored for the most part, since the project's codebase accrues them sometimes, but the red ones are your problem. You can double click the message to jump straight to the file and double check your C# syntax. If you're still not sure what went wrong, google the error; chances are it's a common one that lots of people will have a solution to._
 
 If everything was done right, the bullet will move towards the player (slowly) in a straight line and then (eventually) shoot off the screen.
 
