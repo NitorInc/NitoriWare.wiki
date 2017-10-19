@@ -8,7 +8,7 @@ A very important aspect of Unity development that we've glossed over until now i
 
 First, create a "Prefabs" folder in ReimuDodge. Then, in your scene, drag the Bullet object directly into this prefabs folder in the **project window**. This creates a prefab. Do this for the Player object as well.
 
-![](https://imgur.com/GWf3KKp.png)
+![](https://imgur.com/aByDJ6E.png)
 
 ### 1b. Editing prefabs
 
