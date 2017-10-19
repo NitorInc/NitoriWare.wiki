@@ -51,7 +51,7 @@ A lot of the work has been done for us; the **UnityEngine** library has been imp
 
 We're going to edit both of these methods to make our bullet fly towards the player when the game begins.
 
-At this point, we can go back into Unity and drag the bullet script onto the Bullet object in the scene that we made earlier (you could also use the _Add Component_ button in the inspector window instead). It wont do anything yet, but while editing the script it's useful to be able to hit the play button and see if your changes are having the correct effect.
+At this point, we can go back into Unity and drag the bullet script onto the Bullet object in the scene that we made earlier. It wont do anything yet, but while editing the script it's useful to be able to hit the play button and see if your changes are having the correct effect.
 
 ![](https://imgur.com/MIQ8A3y.png)
 
@@ -154,9 +154,7 @@ Phew. Hopefully, you kept up with that. Next it's time to test the code you just
 
 _If you get errors, refrain from pulling of your hair out. The error will show up in the _console window_ and should tell you what line of code the error is complaining about. The yellow ones can be ignored for the most part, since the project's codebase accrues them sometimes, but the red ones are your problem. You can double click the message to jump straight to the file and double check your C# syntax. If you're still not sure what went wrong, google the error; chances are it's a common one that lots of people will have a solution to._
 
-If everything was done right, the bullet will move towards the player (slowly) in a straight line and then (eventually) shoot off the screen.
-
-Congratulations! You now have something resembling a Microgame. But we're not done with the bullet just yet.
+If this was done right, the bullet will move towards the player 
 
 ## 4. Create editor variables
 
