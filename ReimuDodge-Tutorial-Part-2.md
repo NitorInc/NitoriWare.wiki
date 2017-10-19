@@ -72,7 +72,7 @@ Unity offers a few different ways to automatically slice up sprite sheets. For t
 
 Now hit the _apply_ button and, in the project window, select the drop down arrow next to the ReimuDodge_Reimu image. You should see two separate sprites within the image:
 
-![](https://imgur.com/v2ADVif.png)
+![](https://imgur.com/QwhqAUK.png)
 
 ### 4c. Animations and controllers
 
@@ -80,7 +80,7 @@ Select both Reimu sprites with CTR or SHIFT click and drag them onto the Rig chi
 
 You should be prompted to save the animation somewhere on your file system. Make a new folder inside ReimuDodge called Animations and save the .anim file as "ReimuDodgeFloat", or similar.
 
-![](https://imgur.com/NXHvGME.png)
+![](https://imgur.com/ZvX4bgP.png)
 
 Doing this will have created two new files in the new Animations folder. The first, ReimuDodgeFloat.anim, contains animation information. The other file is the AnimationController which is attached to the scene object's new Animator component:
 
