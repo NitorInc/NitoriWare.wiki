@@ -154,7 +154,9 @@ Phew. Hopefully, you kept up with that. Next it's time to test the code you just
 
 _If you get errors, refrain from pulling of your hair out. The error will show up in the _console window_ and should tell you what line of code the error is complaining about. The yellow ones can be ignored for the most part, since the project's codebase accrues them sometimes, but the red ones are your problem. You can double click the message to jump straight to the file and double check your C# syntax. If you're still not sure what went wrong, google the error; chances are it's a common one that lots of people will have a solution to._
 
-If this was done right, the bullet will move towards the player 
+The bullet should now move towards the player! Well... sort of.
+
+You'll notice the bullet moves to where the player is before the microgame is started, instead of where the cursor actually is. This is because the "SetTrajectory" method is called before the FollowCursor script actually does any updates. **Start()** is called in every object before **Update()** is called anywhere. There's also **LateUpdate()**, which is called on every frame _after_ all **Update()** functions are finished (this is the one FollowCursor uses). We'll work around this bug in the following section, but keep in mind what order these script functions are called.
 
 ## 4. Create editor variables
 
