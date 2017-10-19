@@ -6,7 +6,7 @@ Now that we have our scene objects and graphics, the next step will be to make o
 
 To start things off, we'll use one of NitorInc's shared scripts. Navigate to `Assets > Scripts > Generic Microgame Behaviors` in the **project window** and find the _FollowCursor_ script. This contains a few lines of code that will cause whatever object it's placed on to follow the user's mouse pointer at all times.
 
-![](https://imgur.com/vgZbMWg.png)
+![](https://imgur.com/8NFxZlD.png)
 
 Drag this script directly onto the _Player_ object in the **scene hierarchy** or the Player object's **inspector window** to add it as a component.
 
