@@ -6,11 +6,12 @@ In this guide, you'll learn, step by step, how to make a simple microgame code-n
 
 The tutorial is quite detailed, so if you are not totally new to Unity it's ok to skim through bits of it; the end result is what matters. Just make sure you pay attention to what needs doing at each stage and hopefully you'll learn some useful things along the way. And if you're getting worn out, take a break and get back to this later. The microgames will still be here and ready for you.
 
+If you get stuck at any point or you notice something about the tutorial we could explain better, let us know on the Discord server.
+
 _This tutorial also assumes you've been following the [[Coder Intro|Coder-Intro-Part-1:-Git]] up to [[part 2|Coder-Intro-Part-2:-Unity]] and that you've already got NitorInc (NitoriWare) open in Unity and created a new branch in a local fork of NitorInc called **"Microgame/ReimuDodge/basic-functionality"**._
 
-**Important note for later:** The *"basic-functionality"* part is what defines the scope of your pull request. For this tutorial, we'll be making one pull request where the game works as a whole. In a real microgame, however, you should be taking smaller steps (i.e. "prototype", "add-difficulties", "add-sound-efffects") and submitting a PR for review when that step is met.
+***But before you start, an important note:*** The *"basic-functionality"* part of the branch name is what defines the scope of your pull request. For this tutorial, we'll be making one pull request from one branch where the game works as a whole. In a real microgame, however, you should be taking smaller steps (i.e. "prototype", "add-difficulties", "add-sound-effects") and submitting a PR for review when that step is met. _This is about more than just making sure your code works. The more the NitorInc. team can look at what you have so far, the more we can advise you on what to change and how to make your game more fun to play!_
 
-If you get stuck at any point or you notice something about the tutorial we could explain better, let us know on the Discord server.
 
 All good? OK, lets begin.
 
