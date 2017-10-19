@@ -242,9 +242,9 @@ Vector2 newPosition = (Vector2)transform.position + (trajectory * speed * Time.d
 
 ### 4b. Adding a delay
 
-The delay variable will delay the calculation of bullet trajectory a little while. This will let us customise how long it takes before the action starts and allow us to add more bullets with different firing delays in harder stages.
+The delay variable will delay the calculation of bullet trajectory a little while. This will let us customize how long it takes before the action starts and allow us to add more bullets with different firing delays in harder stages.
 
-_It also fixes a bug that you might have already noticed! Since the bullet will get the player's position as soon as the game starts, it will decide on a trajectory before the _FollowCursor_ script has time to move the player to the mouse's position. A delay will give the Player object an opportunity to move before the trajectory calculation happens._
+_This also fixes the bug from earlier where the bullet wasn't aiming properly. Now that the script waits before calling SetTrajectory, it will take fire at Reimu's current position when the delay is over._
 
 ```c#
 void SetTrajectory()
