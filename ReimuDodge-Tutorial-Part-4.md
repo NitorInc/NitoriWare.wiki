@@ -187,7 +187,7 @@ After this we can add some further effects to make the death more visceral!
 
 Go back to the ZIP folder containing demo assets and find _ReimuDodge_Death.ogg_ in the _Sounds_ folder. Import this into a new folder in ReimuDodge, also called "Sounds".
 
-![](https://imgur.com/E3smWJQ.png)
+![](https://imgur.com/jRZX0sl.png)
 
 To make the sound play on death, we're going to add an editor variable containing an **AudioClip**.
 
