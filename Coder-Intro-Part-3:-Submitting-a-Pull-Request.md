@@ -1,4 +1,4 @@
-Now that you've created a simple microgame, you're going to submit it to the main NitoriWare repository on GitHub using something called a Pull Request.
+Now that you've [created a simple microgame](https://github.com/NitorInc/NitoriWare/wiki/ReimuDodge-Tutorial-Part-1), you're going to submit it to the main NitoriWare repository on GitHub using something called a Pull Request.
 
 _Pull requests are a great way for coders to submit completed code branches to the primary repository. They let other coders on the project easily review the changes and merge them in if they're suitable._
 
