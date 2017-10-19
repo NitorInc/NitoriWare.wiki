@@ -40,7 +40,7 @@ Unity games are composed of scene files. Each microgame is made via three separa
 
 Navigate to `/Assets/Resources/Microgames/_Template/` and right click on the _Template_ file. Select _Show in Explorer_.
 
-![](https://imgur.com/QvKmVNe.png)
+![](https://imgur.com/6gZiLqi.png)
 
 _All files imported by a Unity project automatically generate .meta files which will be visible in your OS's file explorer. They're simple YAML text files that Unity uses to store information about assets. For the most part, they can be ignored. Do commit them however._
 
@@ -58,8 +58,8 @@ Open up the _Template_ folder again and look for the .prefab files called: _Trai
 
 Your project should now look something like this:
 
-![](https://imgur.com/SimdJI3.png)
-![](https://imgur.com/quMlEAq.png)
+![](https://imgur.com/xv0q8ow.png)
+![](https://imgur.com/csqS4N2.png)
 
 Open up the _ReimuDodge1_ scene in Unity. This will bring up the scene view for the scene along with a view of the object hierarchy. You'll notice in the **hierarchy window** there are two objects already in the scene (from the template we're using): _Microgame Controller_ and _Main Camera_. In Unity speak, these are **GameObjects**.
 
