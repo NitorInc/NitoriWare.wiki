@@ -24,7 +24,7 @@ To start off, find the **project window** in Unity (Window > Project if it's not
 
 Now, create a new microgame folder here (`Right click > Create > Folder`), call it "ReimuDodge".
 
-![](https://imgur.com/XBMgwZD.png)
+![](https://imgur.com/z3eFt6y.png)
 
 All of the assets and code for the microgame will be kept inside here.
 
