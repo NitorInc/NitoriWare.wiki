@@ -224,7 +224,7 @@ private float delay = 1f;
 
 Public variables or variables tagged with **[SerializeField]** will be visible in the script component inside the **inspector window** of the object the script is attached to. This lets you change them at any time and save the values with the scene. We're also setting the default values to 1 (the 'f' at the end casts it as a float). The speed and delay can still be changed in the editor, but the default values when you add the script to a GameObject will be 1.
 
-![](https://imgur.com/djf9bh4.png)
+![](https://imgur.com/u4FTxyi.png)
 
 Additionally, the **[Header()]** tag lets you display some text above the variable. Very handy for keeping track once you start getting lots of custom variables.
 
