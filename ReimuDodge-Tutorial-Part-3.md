@@ -268,7 +268,7 @@ void Start()
 
 Also take note of two things:
 - The SetTrajectory method is taken as a string, and it doesn't take any parameters. Some alternate ways to implement delay are to use a [coroutine](https://unity3d.com/learn/tutorials/topics/scripting/coroutines), or to lower the delay variable manually in Update() until it reaches 0 (subtract Time.deltaTime every frame). In our case, Invoke() works perfectly and is simple.
-- We didn't include **Time.deltaTime** at all in our invoke, even though it's timing-based. This is because Unity's Invoke function actually automatically adjusts to the timescale as it increases!
+- We didn't include **Time.deltaTime** at all in our invoke, even though it's timing-based. This is because Unity's Invoke function actually automatically adjusts to the timescale as it increases! Coroutines in Unity do as well.
 
 ## 5. Test the variables
 
