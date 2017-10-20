@@ -173,7 +173,7 @@ public class ReimuDodgeBullet : MonoBehaviour
 
     [Header("How fast the bullet goes")]
     [SerializeField]
-    private float speed;
+    private float speed = 1f;
 
     [Header("Firing delay in seconds")]
     [SerializeField]
@@ -215,14 +215,14 @@ Firstly, we've added some new instance variables:
 ```c#
 [Header("How fast the bullet goes")]
 [SerializeField]
-private float speed;
+private float speed = 1f;
 
 [Header("Firing delay in seconds")]
 [SerializeField]
 private float delay = 1f;
 ```
 
-Public variables or variables tagged with **[SerializeField]** will be visible in the script component inside the **inspector window** of the object the script is attached to. This lets you change them at any time and save the values with the scene. We're also setting the default delay to 1 second (the 'f' at the end casts it as a float). Delay can still be changed in the editor, but the default value when you add the script to a GameObject will be 1.
+Public variables or variables tagged with **[SerializeField]** will be visible in the script component inside the **inspector window** of the object the script is attached to. This lets you change them at any time and save the values with the scene. We're also setting the default values to 1 (the 'f' at the end casts it as a float). The speed and delay can still be changed in the editor, but the default values when you add the script to a GameObject will be 1.
 
 ![](https://imgur.com/djf9bh4.png)
 
