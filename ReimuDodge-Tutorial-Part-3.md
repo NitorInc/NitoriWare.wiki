@@ -255,35 +255,20 @@ void SetTrajectory()
 }
 ```
 
-First of all, we're going to refactor our code to move the trajectory calculation to its own separate method. This is just general good coding practice but it also lets us call this method after our new **Wait()** method concludes:
-
-```c#
-IEnumerator Wait(float seconds)
-{
-    yield return new WaitForSeconds(seconds);
-
-    // Acquire target
-    SetTrajectory();
-}
-```
-
-This method acts as a sub-process and let us use the **WaitForSeconds()** function. Do not worry about the **IEnumerator** which is returned; this is simply a requirement of a sub-process method in Unity. It does, however, mean that we must import the **System.Collections** library at the top of our file:
-
-```c#
-using System.Collections;
-using UnityEngine;
-```
-
-OK, we now have a wait function that will wait for a certain number of seconds before running the SetTrajectory method. All that remains is to call this from our **Start()** method and pass in our new **delay** editor variable:
+First of all, we're going to refactor our code to move the trajectory calculation to its own separate method. This is just general good coding practice but it also lets us schedule this method using the **Invoke()** method:
 
 ```c#
 // Use this for initialization
 void Start()
 {
-    // Wait before targetting the player
-    StartCoroutine(Wait(delay));
+    // Invoke the setTrajectory method after the delay
+    Invoke("SetTrajectory", delay);
 }
 ```
+
+Also take note of two things:
+- The SetTrajectory method is taken as a string, and it doesn't take any parameters. Some alternate ways to implement delay are to use a [coroutine](https://unity3d.com/learn/tutorials/topics/scripting/coroutines) or to lower the delay variable manually in Update() until it reaches 0 (subtract Time.deltaTime every frame). In our case, Invoke() works perfectly and is simple.
+- We didn't include **Time.deltaTime** at all in our invoke, even though it's timing-based. This is because Unity's Invoke function actually automatically adjusts to the timescale as it increases!
 
 ## 5. Test the variables
 
