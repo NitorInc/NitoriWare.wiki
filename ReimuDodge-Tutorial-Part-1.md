@@ -17,7 +17,7 @@ All good? OK, lets begin.
 
 # Preparation Phase
 
-The helpful folks at NitorInc have kindly provided some art and music to go with this tutorial. Before you start, [download the ReimuDodge assets ZIP file](http://download1480.mediafire.com/z6e7azhgi63g/4v4qy4vg5bma5gy/reimu_dodge_assets.zip). You'll need it shortly.
+The helpful folks at NitorInc have kindly provided some art and music to go with this tutorial. Before you start, [download the ReimuDodge assets ZIP file](http://www.mediafire.com/file/4v4qy4vg5bma5gy/reimu_dodge_assets.zip). You'll need it shortly.
 
 ## 1. Make the microgame folder
 
