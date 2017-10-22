@@ -13,6 +13,8 @@ You should have
 - opened the project in Unity 5.6.X
 - followed the [[ReimuDodge microgame coding tutorial|ReimuDodge-Tutorial-Part-1]] and created your own microgame within your branch.
 
+****
+
 ## NitorInc PR advice
 
 There are no hard-and-fast rules for how and when to submit a pull request for your microgames. But, to work efficiently and let others in the team to help you out as much as possible, here are a few useful things to keep in mind:
