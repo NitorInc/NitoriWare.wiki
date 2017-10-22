@@ -4,6 +4,8 @@ This Microgame coder intro is designed to give new coders a chance to learn ever
 
 _If you think there's anything in this guide we could explain better or add, tell us on Discord!_
 
+****
+
 # Git
 
 _(if you already know Git you can skip to the [[next part|Coder-Intro-Part-2:-Unity]]. Just make sure you read the checklist at the start!)_
