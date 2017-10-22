@@ -22,7 +22,7 @@ Git itself needs to be installed in some form on your computer. You have a coupl
 Git is available for Windows, Mac and Linux and can be downloaded from the [Git website](https://git-scm.com/downloads). It will allow you to open up Git command line terminals anywhere on your computer using the context menu.
 
 * **Desktop client:**
-GitHub provides a very handy [desktop client](https://desktop.github.com/) which can be much simpler to use than the command line. For the purposes of this tutorial you are welcome to just use the desktop client. However, please make sure you read the [[section on keeping your fork up to date|Coder-Intro-Extra:-Useful-stuff#keeping-your-fork-up-to-date]] in Part 5, since there are some limitations to the program.
+GitHub provides a very handy [desktop client](https://desktop.github.com/) which can be much simpler to use than the command line. For the purposes of this tutorial you are welcome to just use the desktop client. However, please make sure you read the [[section on keeping your fork up to date|Coder-Intro-Extra:-Useful-stuff#keeping-your-fork-up-to-date]] in the Extra section, since there are some limitations to the program.
 
 ### Learning Git
 This tutorial is very helpful if you want to learn how the various git commands work: [try.github.io](https://try.github.io/)
