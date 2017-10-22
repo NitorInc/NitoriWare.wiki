@@ -70,6 +70,8 @@ Select _Traits1_ and take a look at the **inspector window** to see all of the c
 
 ![](https://imgur.com/C1SyMvL.png)
 
+**Breakdown**:
+
 * **Control Scheme** Determines whether the game is controlled by keyboard or mouse.
 * **Hide Cursor Only** applicable to mouse-controlled games. Will make the player's mouse cursor invisible.
 * **Duration Microgames** can either be short (8 music beats) or long (16 music beats).
@@ -85,9 +87,13 @@ Select _Traits1_ and take a look at the **inspector window** to see all of the c
 For our microgame stage, we will change the following variables:
 
 * Set the **Control Scheme** to _Mouse_.
+_The player character will be controlled by mouse movement._
 * Check the **Hide Cursor** checkbox.
+_We can hide the cursor since Reimu will be moving with the mouse; effectively replacing the cursor._
 * Check the **Default Victory** checkbox to indicate that the game is won as long as Reimu hasn't been hit.
+_The goal is to dodge bullets so you should only lose if you get hit._
 * Add the text _"Dodge!"_ to the **Command** text box.
+_Usually, you'd discuss what command to put here with your team. This one, however, is fairly obvious._
 
 You will also need to set these values in Traits2 and Traits3, since the gameplay will be identical for each of our stages.
 
