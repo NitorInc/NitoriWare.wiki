@@ -44,6 +44,8 @@ Now, do the same for ReimuDodge3, but this time add [even more bullets](https://
 
 Remember to save your new scenes. We're now very nearly done with the tutorial.
 
+****
+
 # Commit
 
 Commit your prefabs and scene changes; we wont need to edit them any more.
