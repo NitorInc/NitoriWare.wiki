@@ -4,7 +4,7 @@ Nearly done. Now we just need to go over some minor details and get the game ful
 
 ## 1. Adding the music
 
-This part's easy! In the project window of the ReimuDodge folder, select _Traits1_ (the 1 refers to difficulty 1) and take a look at the variables that define the stage.
+This part's easy! In the project window of the ReimuDodge folder, select _Traits1_ and take a look at the variables that define the stage.
 
 Make one more new folder in ReimuDodge called Music and drag in the music file, _ReimuDodge_Eternal.ogg_, from the assets ZIP folder. Drag this file from the project window into the **Music Clip** setting in the _Traits1_ **inspector**.
 
