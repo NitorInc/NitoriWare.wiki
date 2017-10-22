@@ -70,15 +70,15 @@ Select _Traits1_ and take a look at the **inspector window** to see all of the c
 
 ![](https://imgur.com/C1SyMvL.png)
 
-**Control Scheme** Determines whether the game is controlled by keyboard or mouse.
-**Hide Cursor Only** applicable to mouse-controlled games. Will make the player's mouse cursor invisible.
-**Duration Microgames** can either be short (8 music beats) or long (16 music beats).
-**Can End Early** If this is checked, the microgame will end as soon as a win/loss condition has been set. Unnecessary dead-time if the player is fast.
-**Command** The text that will appear at the start of the microgame to inform players of what to do.
-**Default Victory** If checked, the game will be be won by default. Useless for games such as this; where the player must avoid a failure.
-**VictoryVoiceDelay / Failure Voice Delay** Delay (in seconds) before different voice clips are played.
-**Music Clip** The music for the microgame stage is placed here.
-**Is Stage Ready** Ingore for now, checked when the microgame stage is at a game-ready level.
+* **Control Scheme** Determines whether the game is controlled by keyboard or mouse.
+* **Hide Cursor Only** applicable to mouse-controlled games. Will make the player's mouse cursor invisible.
+* **Duration Microgames** can either be short (8 music beats) or long (16 music beats).
+* **Can End Early** If this is checked, the microgame will end as soon as a win/loss condition has been set. Unnecessary dead-time if the player is fast.
+* **Command** The text that will appear at the start of the microgame to inform players of what to do.
+* **Default Victory** If checked, the game will be be won by default. Useless for games such as this; where the player must avoid a failure.
+* **VictoryVoiceDelay / Failure Voice Delay** Delay (in seconds) before different voice clips are played.
+* **Music Clip** The music for the microgame stage is placed here.
+* **Is Stage Ready** Ingore for now, checked when the microgame stage is at a game-ready level.
 
 ### 3a. Customize stage settings
 
