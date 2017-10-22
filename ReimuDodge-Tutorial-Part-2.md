@@ -124,6 +124,8 @@ You can also use this window to preview an animation in the scene view without n
 
 There's no need to modify anything here but feel free to mess around and get a feel for how it works.
 
+****
+
 # Commit
 
 We've done enough now that we can make another commit.
