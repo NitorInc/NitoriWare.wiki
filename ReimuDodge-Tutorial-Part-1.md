@@ -117,6 +117,8 @@ Hit the play button at the top of the scene view or switch to the _Game_ tab. Th
 
 ![](https://imgur.com/MQeZq69.png)
 
+****
+
 # Commit to Git
 
 It's good programming practice to do regular, small commits every time you add something new.
