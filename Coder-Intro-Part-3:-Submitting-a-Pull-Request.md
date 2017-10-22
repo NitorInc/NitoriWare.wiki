@@ -29,14 +29,14 @@ There are no hard-and-fast rules for how and when to submit a pull request for y
 
   Below are some recommendations for branch names that you can try:
 
-  * **`Microgame/<Microgame ID>/prototype`**
-  * **`Microgame/<Microgame ID>/basic-functionality`**
-  * **`Microgame/<Microgame ID>/add-difficulties`**
-  * **`Microgame/<Microgame ID>/add-animations`**
+  * **`Microgame/<Microgame ID>/prototype`** for adding bare-bones mechanics and proof-of-concept features.
+  * **`Microgame/<Microgame ID>/basic-functionality`** for when you have a clear understanding of how the game will work and can flesh out the scripts and scene layout so that the game is, at least, playable.
+  * **`Microgame/<Microgame ID>/add-difficulties`** would add the level 2 and 3 difficulties and whatever adjustments, extra scene variables or alternate artwork that goes with them.
+  * **`Microgame/<Microgame ID>/add-animations`** could be used if the game is very animation-heavy and implementing them involves a lot of sprite work and fine-tuning.
 
-  Keep in mind that every microgame is different and some branches may not be applicable for you. For example, the _prototype_ branch might only be needed for games that use complex mechanics which your team hasn't fully settled on, yet.
+  Keep in mind that every microgame is different and some branches may not be applicable for you. For example, the **prototype** branch might only be needed for games that use complex mechanics which your team hasn't fully settled on, yet.
 
-  The order in which you end up submitting PRs may also vary depending on how many of the art assets are complete. You might, for instance, end up adding all of the animations right away and working on difficulties much later on.
+  The order in which you end up submitting PRs may also vary depending on how many of the art assets are complete. You might, for instance, end up adding all of the animations right away and working on difficulties, or even  basic gameplay, much later on.
 
 ****
 
