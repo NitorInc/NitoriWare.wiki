@@ -2,33 +2,17 @@
 
 Nearly done. Now we just need to go over some minor details and get the game fully operational.
 
-## 1. Microgame traits
+## 1. Adding the music
 
-Remember those _Traits1_, _Traits2_ and _Traits3_ prefabs you copied at the start? Those contain meta-info about each stage of the microgame.
+This part's easy! In the project window of the ReimuDodge folder, select _Traits1_ (the 1 refers to difficulty 1) and take a look at the variables that define the stage.
 
-In the project window of the ReimuDodge folder, select _Traits1_ (the 1 refers to difficulty 1) and take a look at the variables that define the stage.
+Make one more new folder in ReimuDodge called Music and drag in the music file, _ReimuDodge_Eternal.ogg_, from the assets ZIP folder. Drag this file from the project window into the **Music Clip** setting in the _Traits1_ **inspector**.
 
-### 1a. Customize stage settings
+Do one more quick check of the settings for _Traits1_. It should now look like this:
 
-For this game, only a few variables need to be changed.
+![](https://imgur.com/2ieX5sA.png)
 
-* Set the **Control Scheme** to _Mouse_.
-* Check the **Hide Cursor** checkbox.
-* Check the **Default Victory** checkbox to indicate that the game is won as long as Reimu hasn't been hit.
-
-### 1b. Adding the Music
-
-Finally make one more new folder in ReimuDodge called Music and drag in the music file, _ReimuDodge_Eternal.ogg_, from the assets ZIP folder.
-
-Drag this file from the project window into the **Music Clip** setting in _Traits1_.
-
-### 1c. Repeat
-
-_Traits1_ should now look like this:
-
-![](https://imgur.com/yel55Ms.png)
-
-Copy these same settings for _Traits2_ and _Traits3_.
+Again, make sure you repeat these settings in _Traits2_ and _Traits3_, for the other difficulties.
 
 ## 2. Final Testing
 
