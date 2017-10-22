@@ -55,12 +55,36 @@ _We're also going to need scenes for difficulty levels 2 and 3 but it's simpler 
 
 Open up the _Template_ folder again and look for the .prefab files called: _Traits1_, _Traits2_ and _Traits3_. Ignoring any .meta files, copy all of these files into the root of your ReimuDodge microgame folder. _These **need** to be in the root "ReimuDodge" folder and not in any subfolders or the game will not work properly!_
 
-(These traits are files whose job is simply to hold data about the microgame for each difficulty. You can edit them by selecting them in the project window, but we'll get into that later.)
+We'll modify these in the next section.
 
 Your project should now look something like this:
 
 ![](https://imgur.com/xv0q8ow.png)
 ![](https://imgur.com/csqS4N2.png)
+
+## 3. Microgame traits
+
+The _Traits1_, _Traits2_ and _Traits3_ prefabs you now have in your ReimuDodge folder contain meta-info about each difficulty stage of the microgame. For instance, Traits1 contains information used by the ReimuDodge1 scene, and so on.
+
+Select _Traits1_ and take a look at the **inspector window** to see all of the customizable settings:
+
+![](https://imgur.com/C1SyMvL.png)
+
+
+
+### 3a. Customize stage settings
+
+For the time being, we will change the following variables:
+
+* Set the **Control Scheme** to _Mouse_.
+* Check the **Hide Cursor** checkbox.
+* Check the **Default Victory** checkbox to indicate that the game is won as long as Reimu hasn't been hit.
+
+You will also need to set these values in Traits2 and Traits3, since the gameplay will be identical for each of our stages.
+
+There are still some things we could tweak, but this should be enough for now.
+
+## 4. Open the ReimuDodge1 scene
 
 Open up the _ReimuDodge1_ scene in Unity. This will bring up the scene view for the scene along with a view of the object hierarchy. You'll notice in the **hierarchy window** there are two objects already in the scene (from the template we're using): _Microgame Controller_ and _Main Camera_. In Unity speak, these are **GameObjects**.
 
@@ -68,7 +92,7 @@ Open up the _ReimuDodge1_ scene in Unity. This will bring up the scene view for 
 
 We don't need to mess with those just yet. For now it's enough to know that they need to be in the scene in order for the scene to function as a microgame.
 
-## 3. Set the game aspect ratio to 4:3
+## 5. Set the game aspect ratio to 4:3
 
 Hit the play button at the top of the scene view or switch to the _Game_ tab. This is where you'll be able to test the game while developing it. However, the default aspect ratio, **Free Aspect**, is not correct. Make sure this is set to **4:3**, since this is what NitorInc is fixed at.
 
