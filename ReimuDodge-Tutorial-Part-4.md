@@ -285,6 +285,8 @@ void OnTriggerEnter2D(Collider2D other)
 
 Simple, right? The **setVictory()** method will tell the base game when the player has failed. Otherwise, we assume the player has succeeded.
 
+****
+
 # Commit
 
 It's been a while since our last commit, so now is a good time to commit the sound effect, player script and scene changes.
