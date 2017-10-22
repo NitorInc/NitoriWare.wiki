@@ -1,8 +1,8 @@
+# Pull Requests
+
 Now that you've [created a simple microgame](https://github.com/NitorInc/NitoriWare/wiki/ReimuDodge-Tutorial-Part-1), you're going to submit it to the main NitoriWare repository on GitHub using something called a Pull Request.
 
 _Pull requests are a great way for coders to submit completed code branches to the primary repository. They let other coders on the project easily review the changes and merge them in if they're suitable._
-
-_You should aim to submit pull requests of your code as often as possible!_
 
 First, lets look at checklist of things that you should have done up to this point. If something is missing, go back to a previous section and try it again.
 
@@ -12,6 +12,33 @@ You should have
 - created a new branch called **"Microgame/ReimuDodge/basic-functionality"** which is set up to push commits to your GitHub fork.
 - opened the project in Unity 5.6.X
 - followed the [[ReimuDodge microgame coding tutorial|ReimuDodge-Tutorial-Part-1]] and created your own microgame within your branch.
+
+## NitorInc PR rules
+
+There are no hard-and-fast rules for how and when to submit a pull request for your microgames. But, to work efficiently and let others in the team to help you out as much as possible, here are a few useful things to keep in mind:
+
+* **Aim to submit pull requests of your code as often as possible!**
+
+  GitHub makes submitting PRs very straight-forward (providing you've followed the advice on keeping your [[fork|Coder-Intro-Extra:-Useful-stuff#keeping-your-fork-up-to-date]] and [[branches|Coder-Intro-Extra:-Useful-stuff#managing-branches]] healthy). It can be very hard to think of your code as "PR-ready" and there will often be bits missing or things you're not happy with. Regardless, it is much better to PR soon and get feedback than not PR at all.
+
+    With that in mind:
+
+* **Break up development into manageable chunks, organised by PR type**
+
+  Each branch you make should have a set goal and logical name to help you and others remember what is being changed and what the scope of the corresponding pull request will be.
+
+  Below are some recommendations for branch names that you can try:
+
+  * **`Microgame/<Microgame ID>/prototype`**
+  * **`Microgame/<Microgame ID>/basic-functionality`**
+  * **`Microgame/<Microgame ID>/add-difficulties`**
+  * **`Microgame/<Microgame ID>/add-animations`**
+
+  Keep in mind that every microgame is different and some branches may not be applicable for you. For example, the _prototype_ branch might only be needed for games that use complex mechanics which your team hasn't fully settled on, yet.
+
+  The order in which you end up submitting PRs may also vary depending on how many of the art assets are complete. You might, for instance, end up adding all of the animations right away and working on difficulties much later on.
+
+****
 
 ## Submitting your code as a Pull Request
 
