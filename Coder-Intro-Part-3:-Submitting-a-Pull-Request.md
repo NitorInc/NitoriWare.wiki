@@ -38,6 +38,8 @@ There are no hard-and-fast rules for how and when to submit a pull request for y
 
   The order in which you end up submitting PRs may also vary depending on how many of the art assets are complete. You might, for instance, end up adding all of the animations right away and working on difficulties, or even  basic gameplay, much later on.
 
+  _It's also worth mentioning that it is OK for small things, such as a finished music track, to be added at any point. Do not worry too much about keeping each branch in scope; the important thing is that you use a system that makes sense to you and feels useful, and that people reviewing your PRs can understand what is going on._
+
 ****
 
 ## Submitting your code as a Pull Request
