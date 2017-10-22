@@ -12,8 +12,9 @@ _This tutorial also assumes you've been following the [[Coder Intro|Coder-Intro-
 
 ***But before you start, an important note:*** The *"basic-functionality"* part of the branch name is what defines the scope of your pull request. For this tutorial, we'll be making one pull request from one branch where the game works as a whole. In a real microgame, however, you should be taking smaller steps (i.e. "prototype", "add-difficulties", "add-sound-effects") and submitting a PR for review when that step is met. _This is about more than just making sure your code works. The more the NitorInc. team can look at what you have so far, the more we can advise you on what to change and how to make your game more fun to play! Plus, if something ever comes up and you have to resign from a game, we have a good milestone to pick up from._
 
-
 All good? OK, lets begin.
+
+****
 
 # Preparation Phase
 
