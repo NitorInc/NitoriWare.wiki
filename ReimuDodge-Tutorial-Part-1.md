@@ -2,7 +2,7 @@
 
 **Welcome to the NitorInc microgame coding tutorial!**
 
-In this guide, you'll learn, step by step, how to make a simple microgame code-named: **ReimuDodge**.
+In this guide, you'll learn, step by step, how to make a simple microgame code-named: **ReimuDodge**. In the microgame, the player will control Reimu with their mouse and attempt to dodge a series of danmaku bullets.
 
 The tutorial is quite detailed, so if you are not totally new to Unity it's ok to skim through bits of it; the end result is what matters. Just make sure you pay attention to what needs doing at each stage and hopefully you'll learn some useful things along the way. And if you're getting worn out, take a break and get back to this later. The microgames will still be here and ready for you.
 
@@ -53,9 +53,9 @@ _We're also going to need scenes for difficulty levels 2 and 3 but it's simpler 
 
 ### 2b. Copy traits
 
-Open up the _Template_ folder again and look for the .prefab files called: _Traits1_, _Traits2_ and _Traits3_. Ignoring any .meta files, copy all of these files into the root of your ReimuDodge microgame folder. _These **need** to be in the root "ReimuDodge" folder and not in any subfolders or the game will not work properly!_
+Open up the _Template_ folder again and look for the .prefab files called: _Traits1_, _Traits2_ and _Traits3_. Ignoring any .meta files, copy all of these files into the root of your ReimuDodge microgame folder. We'll modify these in the next section.
 
-We'll modify these in the next section.
+_These **need** to be in the root "ReimuDodge" folder and not in any subfolders or the game will not work properly!_
 
 Your project should now look something like this:
 
@@ -70,15 +70,24 @@ Select _Traits1_ and take a look at the **inspector window** to see all of the c
 
 ![](https://imgur.com/C1SyMvL.png)
 
-
+**Control Scheme** Determines whether the game is controlled by keyboard or mouse.
+**Hide Cursor Only** applicable to mouse-controlled games. Will make the player's mouse cursor invisible.
+**Duration Microgames** can either be short (8 music beats) or long (16 music beats).
+**Can End Early** If this is checked, the microgame will end as soon as a win/loss condition has been set. Unnecessary dead-time if the player is fast.
+**Command** The text that will appear at the start of the microgame to inform players of what to do.
+**Default Victory** If checked, the game will be be won by default. Useless for games such as this; where the player must avoid a failure.
+**VictoryVoiceDelay / Failure Voice Delay** Delay (in seconds) before different voice clips are played.
+**Music Clip** The music for the microgame stage is placed here.
+**Is Stage Ready** Ingore for now, checked when the microgame stage is at a game-ready level.
 
 ### 3a. Customize stage settings
 
-For the time being, we will change the following variables:
+For our microgame stage, we will change the following variables:
 
 * Set the **Control Scheme** to _Mouse_.
 * Check the **Hide Cursor** checkbox.
 * Check the **Default Victory** checkbox to indicate that the game is won as long as Reimu hasn't been hit.
+* Add the text _"Dodge!"_ to the **Command** text box.
 
 You will also need to set these values in Traits2 and Traits3, since the gameplay will be identical for each of our stages.
 
