@@ -274,6 +274,8 @@ Also take note of two things:
 
 Now, if everything worked, you should be able to change the speed of the bullet and the delay from the _inspector window_ and run the game to see the effect.
 
+****
+
 # Commit
 
 This is a good time to commit the contents of our new Scripts directory and our changes to the Bullet object.
