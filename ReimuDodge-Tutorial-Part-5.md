@@ -18,9 +18,15 @@ Try it out by changing the **Speed** on the bullet prefab (remember: select the 
 
 ### 1c. Editing prefab instances
 
-You can also change prefab instances in your scene, just like normal. Doing this will have no effect on other prefab instances until you hit the new **Apply** button in the inspector for that object.
+You can also change prefab instances in your scene, just like normal. Doing this will have no effect on other prefab instances until you hit the new **Apply** button in the top right of the inspector for that object, which will apply it to the master prefab.
 
-You can utilise this to have different prefabs with different values. For instance some bullets that are faster or have a longer delay.
+Any changes you make to the prefab instance will be bolded, indicating that that field is no longer being controlled by the prefab. If you want to change this and have the value determined by the prefab again, right click the field and select "Revert Value to Prefab". You can also hit **Revert** next to Apply to do this to every field and get undo all the changes in your prefab instance.
+
+Next to Apply and Revert, there's also **Select**. This is simply a quick way to bring you from editing the instance of the prefab to the prefab itself.
+
+You can utilise this to have different prefabs with different values. For instance, some bullets that are faster or have a longer delay.
+
+Don't worry if this takes some time to understand. Just practice using them and you'll understand naturally soon enough.
 
 ## 2. Difficulty Levels
 
