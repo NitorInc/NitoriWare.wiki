@@ -136,7 +136,7 @@ These are the files that should have changed:
 
 # Footnote
 
-Animation in Unity goes much deeper and more extensive than we've shown here. They're also used to move objects in particular patterns or create character animations. If in the future your game will use extensive animations, I'd recommend giving these tutorials a watch:
+Animation in Unity goes much deeper and more extensive than we've shown here. They're also used to move objects in particular patterns or create character animations. If in the future your game will use extensive animations (or if this just piques your interest in general), I'd recommend giving these tutorials a watch:
 
 [Animation 101 (Intro to animation)](http://youtu.be/ts24UWC0mY4)
 
