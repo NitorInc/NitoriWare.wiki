@@ -81,9 +81,9 @@ Select _Traits1_ and take a look at the **inspector window** to see all of the c
 * **Can End Early** If this is checked, the microgame will end as soon as it can when a win/loss condition has been set (in about 2 seconds max). Unnecessary dead-time if the player is fast. For most cases, set this to true if and only if the duration is 16 beats.
 * **Command** The text that will appear at the start of the microgame to inform players of what to do. Since the game will be localized from a text file, this is mostly for debug purposes.
 * **Default Victory** If checked, the game will be be won by default. Applicable for games such as this; where the player must avoid a failure.
-* **VictoryVoiceDelay / Failure Voice Delay** Delay (in seconds) before different voice clips are played.
+* **Victory Voice Delay / Failure Voice Delay** Delay (in seconds) before different voice clips are played. Used for sound-design purposes in case the game should wait for a sound effect to finish before a voice clip is played.
 * **Music Clip** The music for the microgame stage is placed here.
-* **Is Stage Ready** Ingore for now, checked when the microgame stage is at a game-ready level.
+* **Is Stage Ready** Ignore for now, checked when the microgame stage is at a game-ready level.
 
 ### 3a. Customize stage settings
 
