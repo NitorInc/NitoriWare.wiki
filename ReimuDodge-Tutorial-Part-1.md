@@ -133,4 +133,6 @@ Your commit should look something like this:
 
 ![](https://imgur.com/R4XjzGE.png)
 
+Take note of how Github is tracking every file in the project you change, add, or remove. Take advantage of this extremely useful feature by making sure that everything edited is within your microgame's folder (excluding the auto-generated .meta for said folder). If you find a changed file out of place, either revert its changes by right clicking it and selecting "Discard Changes" (WARNING: this will revert the file's contents to before you changed it, so think before you act) or simply uncheck the checkbox on the left to tell Github not to include this file in your commit. If you must change something outside of your microgame's folder for any reason, notify us beforehand so we can work out any potential issues.
+
 ## [[Part 2 >|ReimuDodge-Tutorial-Part-2]]
