@@ -46,8 +46,7 @@ If your PR gets accepted, you're ready to code your first microgame. Although, i
 
 Don't be discouraged if we request some changes before we can accept your tutorial branch. Nobody's perfect, and we're just trying to help you become the best code kappa you can possibly be!
 
-So while we're waiting, you should check all this out:
-
+Anyway, give yourself a pat on the back and take a breather. And while you're waiting for a response, check this stuff out:
 
 ****
 
