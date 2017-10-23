@@ -280,6 +280,6 @@ Now, if everything worked, you should be able to change the speed of the bullet 
 
 This is a good time to commit the contents of our new Scripts directory and our changes to the Bullet object.
 
-![](https://imgur.com/L2jp5NX.png)
+![](https://imgur.com/Zn8GlhO.png)
 
 ## [[Part 4 >|ReimuDodge-Tutorial-Part-4]]
