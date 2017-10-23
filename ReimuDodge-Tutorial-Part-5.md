@@ -67,6 +67,6 @@ Before we go on, we should briefly understand why prefabs are especially helpful
 
 Commit your prefabs and scene changes; we wont need to edit them any more.
 
-![](https://imgur.com/0JUKIld.png)
+![](https://imgur.com/i6e7gZF.png)
 
 ## [[Part 6 >|ReimuDodge-Tutorial-Part-6]]
