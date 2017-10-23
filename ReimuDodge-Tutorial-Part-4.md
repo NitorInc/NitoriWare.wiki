@@ -113,16 +113,16 @@ public class ReimuDodgePlayer : MonoBehaviour
     void OnTriggerEnter2D(Collider2D other)
     {
         // Only kill Reimu if she's still alive
-        if (this.alive)
+        if (alive)
         {
-            this.DoDeath();
+            DoDeath();
         }
     }
 
     void DoDeath()
     {
         // Kill Reimu
-        this.alive = false;
+        alive = false;
 
         // Get a reference to the player's sprite
         // This is a "slow" operation but we will only need to do it once
@@ -137,7 +137,7 @@ public class ReimuDodgePlayer : MonoBehaviour
 
         // Play the death sound effect
         // At a custom volume
-        MicrogameController.instance.playSFX(this.deathSound, volume: 0.5F);
+        MicrogameController.instance.playSFX(deathSound, volume: 0.5F);
 
         // Now get a reference to the death exposion and start it
         ParticleSystem particleSystem = GetComponentInChildren<ParticleSystem>();
@@ -156,9 +156,9 @@ private bool alive = true;
 And an if statement so that all of our effects will only run if the player is alive:
 
 ```c#
-if (this.alive)
+if (alive)
 {
-    this.DoDeath();
+    DoDeath();
 }
 ```
 
@@ -168,7 +168,7 @@ Finally, in our **DoDeath()** method, we set alive to false so that it wont run 
 void DoDeath()
 {
     // Kill Reimu
-    this.alive = false;
+    alive = false;
 ```
 
 We can then safely handle all the death effects after this line.
@@ -213,7 +213,7 @@ Once you've added this to your script, go ahead and drag the file from the **pro
 Then, in the script, play it on death using this shortcut method from the NitorInc MicrogameController instance, like so:
 
 ```c#
-MicrogameController.instance.playSFX(this.deathSound, volume: 0.5F);
+MicrogameController.instance.playSFX(deathSound, volume: 0.5F);
 ```
 
 You can also play sounds using an **AudioSource** component on a scene object.
@@ -282,9 +282,9 @@ Modify the **OnTriggerEnter2D()** method in the player script like so:
 void OnTriggerEnter2D(Collider2D other)
 {
     // Only kill Reimu if she's still alive
-    if (this.alive)
+    if (alive)
     {
-        this.DoDeath();
+        DoDeath();
 
         // Now tell the MicrogameController in the scene that the game is over
         // and we've lost forever
