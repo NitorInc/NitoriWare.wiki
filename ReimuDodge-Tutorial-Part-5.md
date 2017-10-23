@@ -26,7 +26,7 @@ Next to Apply and Revert, there's also **Select**. This is simply a quick way to
 
 You can utilise this to have different prefabs with different values. For instance, some bullets that are faster or have a longer delay.
 
-Don't worry if this takes some time to understand. Just practice using them and you'll understand naturally soon enough.
+Don't worry if this takes some time to understand. Just practice using prefabs and you'll understand naturally soon enough.
 
 ## 2. Difficulty Levels
 
