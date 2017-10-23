@@ -136,7 +136,9 @@ public class ReimuDodgePlayer : MonoBehaviour
 
         // Play the death sound effect
         // At a custom volume
-        MicrogameController.instance.playSFX(deathSound, volume: 0.5F);
+        // And panned to the player's X Posision
+        MicrogameController.instance.playSFX(deathSound, volume: 0.5f,
+            panStero: AudioHelper.getAudioPan(transform.position.x));
 
         // Now get a reference to the death exposion and start it
         ParticleSystem particleSystem = GetComponentInChildren<ParticleSystem>();
@@ -212,7 +214,8 @@ Once you've added this to your script, go ahead and drag the file from the **pro
 Then, in the script, play it on death using this shortcut method from the NitorInc MicrogameController instance, like so:
 
 ```c#
-MicrogameController.instance.playSFX(deathSound, volume: 0.5F);
+MicrogameController.instance.playSFX(deathSound, volume: 0.5f,
+    panStero: AudioHelper.getAudioPan(transform.position.x));
 ```
 
 You can also play sounds using an **AudioSource** component on a scene object.
