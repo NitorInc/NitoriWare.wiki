@@ -58,7 +58,7 @@ Before we go on, we should briefly understand why prefabs are especially helpful
 * The majority of your info for your GameObject gets stored in one place in the project. For large microgames with complicated objects, this prevents us from using three times the file space when using the same object in all three scenes.
 * Having your gameobject in one place also makes it a breeze to change anything. Instead of having to apply all your changes to each difficulty scene, simply change the base prefab and have it apply to all of them.
 * This also complements how Github tracks your file changes and allows for cleaner commits. If in one commit you make changes to only the base prefab to have it affect all scenes, you can be sure of that because Github will tell you that only the prefab has been changed and not the .unity scenes. Or you can discard changes to a .unity scene to make sure the prefab changes you applied still work.
-* Being able to revert values and entire prefab instances to the default prefab is especially useful for toying with new features and functionality with an easy "Back" button.
+* Being able to revert values and entire prefab instances to the default prefab is especially useful for toying with new features and functionality while having an easy "Back" button.
 
 ****
 
