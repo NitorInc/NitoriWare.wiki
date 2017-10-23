@@ -240,7 +240,7 @@ Now, to make it work as a death explosion, here are some essential settings:
 * Set **Duration** to 1.00
 * Uncheck **Looping**
 * Set **Start Lifetime** to 1
-* *ESSENTIAL* Uncheck **Play On Awake**, otherwise the explosion will play at the start of the game.
+* **Important:** Uncheck **Play On Awake**, otherwise the explosion will play at the start of the game.
 * Under **Emission**, add a new **burst** with the **+** symbol
 
 Finally, we play the animation using this bit of code:
