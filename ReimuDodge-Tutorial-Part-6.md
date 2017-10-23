@@ -34,7 +34,7 @@ In the MicrogameController for each of your scenes is a section called Debug Set
 
 ![](https://imgur.com/jcZBYtp.png)
 
-These settings switch on certain functionality that will normally be enabled in the base game. This lets you easily test aspects of the game you might not have considered, or been able to consider, before. You can change these settings as much as you like since they will only have an effect on the play mode of the scene editor.
+These settings switch on certain functionality that will normally be enabled in the base game. This lets you easily test aspects of the game you might not have considered before. You can change these settings as much as you like since they will only have an effect on the play mode of the scene editor.
 
 Lets explain each one in detail:
 
