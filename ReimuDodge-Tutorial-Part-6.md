@@ -38,14 +38,14 @@ These settings switch on certain functionality that will normally be enabled in 
 
 Lets explain each one in detail:
 
-* **Play Music** - 
-* **Display Command** - 
-* **Show Timer** - 
-* **Timer Tick** - 
-* **Simulate Start Delay** - 
-* **Localize Text / Force Localization Language** - 
-* **Voice Set** - 
-* **Speed** - 
+* **Play Music** - Enables music (the music file must be in the **Music Clip** setting of the scene's traits prefab)
+* **Display Command** - Shows the stages command instruction (From the **Command** setting of the scene traits)
+* **Show Timer** - Shows the stage countdown timer at the bottom of the screen
+* **Timer Tick** - Enables the timer ticking noise
+* **Simulate Start Delay** - Simulate the small in-game delay before the stage "beats" begin (useful for testing music synchronisation if its relevant to your game)
+* **Localize Text / Force Localization Language** - If the microgame's text has been localized, you can force a specific language with this
+* **Voice Set** - Change the voiced lines that are spoken (e.g. on win/loss)
+* **Speed** - Speed up the game to simulate fast modes (alternative to the **F** shortcut)
 
 ## 3. **Optional:** Edit build settings
 
