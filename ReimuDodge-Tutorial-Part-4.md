@@ -28,6 +28,8 @@ We need this collider to act as a **trigger**, so that something happens in a sc
 
 Finally, check the **Is Trigger** checkbox on the **CircleCollider2D**.
 
+_Note:_ When you use Unity's default physics, checking isTrigger on a collider will result in that object no longer being solid and everything going right through it. This feature is for when you want a collider whose only function is to call a script when touched, as in our case here.
+
 ![](https://imgur.com/X1eWxoW.png)
 
 Giving the object a **RigidBody** will enable collision detection. **Kinematic** means that physics (e.g. gravity) will be disabled. **Is Trigger** will let any scripts attached to the object listen for collisions.
@@ -82,9 +84,9 @@ Don't panic! Since this bit so often goes wrong and can be very frustrating, her
 
 * The **script** needs to be attached to one of the colliding objects in the scene. (ReimuDodgePlayer on the Player object in our case)
 * The scene object with the script _also_ needs a **Collider2D** component (CircleCollider2D, BoxCollider2D, etc). It wont work if, for instance, the collider is on a child object.
-* The Collider2D must have **Is Trigger** checked
 * The other colliding object needs a **Collider2D** component as well
-* One of the objects involved in the collision must also have a **RigidBody2D** component with body type set to **Kinematic** (Kinematic is not necessary for the function to work, but we don't want Unity's default gravity and all that nonsense in our scene)
+* Either object's Collider2D must have **Is Trigger** checked
+* Either object must also have a **RigidBody2D** component with body type set to **Kinematic** (Kinematic is not necessary for the function to work, but we don't want Unity's default gravity and all that nonsense in our scene)
 * The function name must be _exactly_ "OnTriggerEnter2D" with "2D" at the end, otherwise Unity will not call it
 * The function must also have a single Collider2D parameter (the console should even give you an error if you don't do this).
 
