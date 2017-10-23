@@ -13,6 +13,8 @@ You should have
 - opened the project in Unity 5.6.X
 - followed the [[ReimuDodge microgame coding tutorial|ReimuDodge-Tutorial-Part-1]] and created your own microgame within your branch.
 
+Don't be discouraged if we request some changes before we can accept your tutorial branch. Nobody's perfect, and we're just trying to help you become the best code kappa you can possibly be!
+
 ****
 
 ## NitorInc PR advice
