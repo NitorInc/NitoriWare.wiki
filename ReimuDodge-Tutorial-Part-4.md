@@ -222,7 +222,7 @@ Let's dissect this and look at two optional parameters we specified.
 * volume: The source file is a bit loud, so this simply plays it at half volume (which is auto-multiplied when you lower the audio settings in the main game).
 * panStereo: Panning sounds to the left or right is a good way to make your game audio sound authentic and not so cluttered. This field is a float with input ranging from -1 (all the way on the left ear) to 1 (all the way on the right ear), with 0 being center. For our argument, we're calling a static helper function from the AudioHelper class that automatically returns a float in that range based on a given x position (the player's transform.position.x). This conveniently and neatly makes the sound appear to come from whatever side of the screen Reimu died on. Try it out!
 
-This function is NitorInc-specific. You can also play sounds using an **AudioSource** component on a scene object, like most Unity tutorials will teach you, but you must attach an _AudioAutoAdjust_ component to it to make it work for a microgame.
+*Note:* This function is NitorInc-specific. You can also play sounds using an **AudioSource** component on a scene object, like most Unity tutorials will teach you, but you must attach an **AudioAutoAdjust** component to it to make it work for a microgame.
 
 ### 3b. Death explosion
 
