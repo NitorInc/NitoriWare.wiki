@@ -2,7 +2,7 @@
 
 ## 1. Prefabs
 
-A very important aspect of Unity development that we've glossed over until now is Prefabs. Prefabs are, basically, records of scene objects stored as files. We're goint to turn our Player and Bullet objects into prefabs so that we can reuse them anywhere we like.
+A very important aspect of Unity development that we've glossed over until now is Prefabs. Prefabs are, basically, records of scene objects stored as files. Think of them as blueprints for your GameObject that the scene follows. We're going to turn our Player and Bullet objects into prefabs so that we can reuse them anywhere we like.
 
 ### 1a. Creating prefabs
 
