@@ -74,4 +74,4 @@ OK, you're done. That's it for the tutorial!
 
 I hope you learned a few useful things along the way.
 
-If you still want to try your hand at coding for NitorInc, all that's left is to submit your microgame to the main [[NitorInc repository using a Pull Request|Coder-Intro-Part-3:-Submitting-a-Pull-Request]].
+Now that you've completed our little training course, all that's left is to submit your microgame to the main [[NitorInc repository using a Pull Request|Coder-Intro-Part-3:-Submitting-a-Pull-Request]].
