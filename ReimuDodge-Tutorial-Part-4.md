@@ -76,7 +76,7 @@ _Then, after hitting the _Attach to Unity_ button and running the game in Unity,
 
 _The usefulness of this feature cannot be overstated._
 
-Once you've written the player script and you've attached it to the Player object go ahead and run the game to see if anything happens when the player and bullet come into contact.
+Once you've written the player script and you've attached it to the Player object go ahead and run the game to see if our message displays in the console when the player and bullet come into contact.
 
 **"Hey, my code won't display the message! What do I do?"**
 
