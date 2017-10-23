@@ -38,7 +38,16 @@ These settings switch on certain functionality that will normally be enabled in 
 
 Lets explain each one in detail:
 
-### 3. **Optional:** Edit build settings
+* **Play Music** - 
+* **Display Command** - 
+* **Show Timer** - 
+* **Timer Tick** - 
+* **Simulate Start Delay** - 
+* **Localize Text / Force Localization Language** - 
+* **Voice Set** - 
+* **Speed** - 
+
+## 3. **Optional:** Edit build settings
 
 This is the one and only time you're going to modify anything outside of the ReimuDodge microgame folder.
 
