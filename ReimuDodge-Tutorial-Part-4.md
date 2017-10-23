@@ -277,7 +277,7 @@ Remember, game development is iterative!
 
 ## 5. Winning and losing
 
-There's one last piece of code to mention. The **MicrogameController** object in our scene is capable letting us win or lose a stage.
+There's one last piece of code to mention. Even thought we succeed in killing the merciless executioner Reimu, we didn't do anything to tell the game that the player has now lost. The **MicrogameController** object in our scene is capable letting us win or lose a stage.
 
 In the next part of the tutorial, we'll specify that our game should result in a victory by default. That means the only code we'll need to add is a way to lose the game.
 
@@ -299,7 +299,7 @@ void OnTriggerEnter2D(Collider2D other)
 }
 ```
 
-Simple, right? The **setVictory()** method will tell the base game when the player has failed. Otherwise, we assume the player has succeeded.
+Simple, right? The **setVictory()** method will tell the base game when the player has failed. Otherwise, we assume the player has succeeded. The "final" field tells us whether the player has no way to change the victory status from now on; it's set to true in most cases. From MicrogameController.instance, you can also call "GetVictory()" to check what the current victory status is set to, or "GetVictoryDetermined()" to check whether the "final" field was set to true. Both are good for changing something's behavior when the player wins or loses.
 
 ****
 
