@@ -309,6 +309,6 @@ _Note:_ From MicrogameController.instance, you can also call "GetVictory()" to c
 
 It's been a while since our last commit, so now is a good time to commit the sound effect, player script and scene changes.
 
-![](https://imgur.com/CinbDcH.png)
+![](https://imgur.com/gIvHOBw.png)
 
 ## [[Part 5 >|ReimuDodge-Tutorial-Part-5]]
