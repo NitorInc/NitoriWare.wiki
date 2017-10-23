@@ -12,9 +12,9 @@ First, create a "Prefabs" folder in ReimuDodge. Then, in your scene, drag the Bu
 
 ### 1b. Editing prefabs
 
-You'll notice that you can click on these prefab files and edit their attributes in the **inspector**. The objects in your scene are **instances** of these prefabs and so any changes to the master prefab will also affect the prefabs in your scene.
+You'll notice that you can click on these prefab files and edit their attributes in the **inspector** just like you can in the scene. The objects in your scene are **instances** of these prefabs and so any changes to the master prefab will also affect the prefabs in your scene.
 
-Try it out by changing the **Speed** on the bullet prefab.
+Try it out by changing the **Speed** on the bullet prefab (remember: select the bullet in the project window, not in the scene hierarchy window).
 
 ### 1c. Editing prefab instances
 
