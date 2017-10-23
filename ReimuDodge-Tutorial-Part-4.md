@@ -86,7 +86,7 @@ Don't panic! Since this bit so often goes wrong and can be very frustrating, her
 * The function name must be _exactly_ "OnTriggerEnter2D" with "2D" at the end, otherwise Unity will not call it.
 * The function must also have a single Collider2D parameter (the console shouldn't even let you compile if you don't do this).
 
-The Bullet object can just have any basic collider.
+The Bullet object can just have any basic 2D collider.
 
 ## 3. Sound effects and particles
 
