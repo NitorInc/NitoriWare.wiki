@@ -14,7 +14,7 @@ Do one more quick check of the settings for _Traits1_. It should now look like t
 
 Again, make sure you repeat these settings in _Traits2_ and _Traits3_, for the other difficulties.
 
-You'll notice the music doesn't play when you start the game. This is because you have to go to the **Microgame Controller** GameObject in the scene, and under the MicrogameController component's Debug Settings, select "Play Music" (We'll go over these options in the next section). Unfortunately since the Microgame Controller prefab shouldn't be changed, you're going to have to check this box in every difficulty scene to hear it. It's solely for your convenience though, what these debug settings are set to in no way effects how the microgame plays from the base game.
+You'll notice the music doesn't play when you start the game. This is because you have to go to the **Microgame Controller** GameObject in the scene, and under the MicrogameController component's Debug Settings, select "Play Music" (We'll go over these options in the next section). Unfortunately since the Microgame Controller prefab shouldn't be changed, you're going to have to check this box in every difficulty scene to hear it. It's solely for your convenience though, what these debug settings are set to in no way affects how the microgame plays from the base game.
 
 ## 2. Final Testing
 
