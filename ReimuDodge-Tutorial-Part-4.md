@@ -8,7 +8,7 @@ Ok, enough messing with code. It's time to add **colliders** to our objects and 
 
 ### 1a. Bullet collider
 
-Start by selecting the bullet and right-clicking in the **inspector** to add a new component to the object. Find the _Physics2D_ sub-menu and select _CircleCollider_.
+Start by selecting the bullet and right-clicking in the **inspector** to add a new component to the object. Find the _Physics2D_ sub-menu and select _Circle Collider 2D_.
 
 The new collider should now be visible on the bullet as a circle:
 
