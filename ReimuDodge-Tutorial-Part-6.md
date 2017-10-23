@@ -22,11 +22,11 @@ Still here? Excellent. Now, it's time to test the microgame for real.
 
 ### 2a. Shortcuts
 
-Once you've updated the build path, you'll be able to use the following handy shortcuts while the game is running in the editor:
+Firstly, a big time-saver; play mode shortcuts. You can use the following handy shortcuts while the game is running in the scene editor:
 
 * **R** will reload the game from the beginning.
 * **F** will reload the game at a faster speed. Make sure your game isn't impossible once it's sped up!
-* **N** will load the next difficulty up. So, if you're testing ReimuDodge1, it will instantly load and play ReimuDodge2.
+* **N** will load the next difficulty up. So, if you're testing ReimuDodge1, it will instantly load and play ReimuDodge2. _Note that this will only work after you update the build settings (see step 3)_
 
 ### 2b. Debug Settings
 
