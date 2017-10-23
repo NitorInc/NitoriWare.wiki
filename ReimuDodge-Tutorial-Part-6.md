@@ -20,7 +20,25 @@ You'll notice the music doesn't play when you start the game. This is because yo
 
 Still here? Excellent. Now, it's time to test the microgame for real.
 
-### 2a. Edit build settings
+### 2a. Shortcuts
+
+Once you've updated the build path, you'll be able to use the following handy shortcuts while the game is running in the editor:
+
+* **R** will reload the game from the beginning.
+* **F** will reload the game at a faster speed. Make sure your game isn't impossible once it's sped up!
+* **N** will load the next difficulty up. So, if you're testing ReimuDodge1, it will instantly load and play ReimuDodge2.
+
+### 2b. Debug Settings
+
+In the MicrogameController for each of your scenes is a section called Debug Settings, which contain a number of adjustable functions you can use to test your game:
+
+![](https://imgur.com/jcZBYtp.png)
+
+These settings switch on certain functionality that will normally be enabled in the base game. This lets you easily test aspects of the game you might not have considered, or been able to consider, before. You can change these settings as much as you like since they will only have an effect on the play mode of the scene editor.
+
+Lets explain each one in detail:
+
+### 3. **Optional:** Edit build settings
 
 This is the one and only time you're going to modify anything outside of the ReimuDodge microgame folder.
 
@@ -32,15 +50,7 @@ Go to `File > Build Settings` to open the **build settings window**. With the _R
 
 Repeat this for ReimuDodge2 and ReimuDodge3.
 
-### 2b. Shortcuts
-
-Once you've updated the build path, you'll be able to use the following handy shortcuts while the game is running in the editor:
-
-* **R** will reload the game from the beginning.
-* **F** will reload the game at a faster speed. Make sure your game isn't impossible once it's sped up!
-* **N** will load the next difficulty up. So, if you're testing ReimuDodge1, it will instantly load and play ReimuDodge2.
-
-### 2c. Microgame practice
+### 3a. **Optional:** Microgame practice
 
 And lastly, it's possible to experience the game exactly as it would be played in-game using the _MicrogamePractice_ scene. Although, none of this will be committed to Git so you are welcome to skip this part if you'd like.
 
