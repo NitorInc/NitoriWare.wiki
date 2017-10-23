@@ -84,7 +84,7 @@ Don't panic! Since this bit so often goes wrong and can be very frustrating, her
 * The Collider2D must have **Is Trigger** checked
 * The object must also have a **RigidBody2D** component which is set to **Kinematic** (Kinematic is not necessary for the function to work, but we don't want Unity's default gravity and all that nonsense in our scene)
 * The function name must be _exactly_ "OnTriggerEnter2D" with "2D" at the end, otherwise Unity will not call it.
-* The function must also have a single Collider2D parameter, (the console shouldn't even let you compile if you don't do this).
+* The function must also have a single Collider2D parameter (the console shouldn't even let you compile if you don't do this).
 
 The Bullet object can just have any basic collider.
 
