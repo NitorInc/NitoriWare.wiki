@@ -132,7 +132,7 @@ We've done enough now that we can make another commit.
 
 These are the files that should have changed:
 
-![](https://imgur.com/kfML1ip.png)
+![](https://imgur.com/7zxqRJg.png)
 
 # Footnote
 
