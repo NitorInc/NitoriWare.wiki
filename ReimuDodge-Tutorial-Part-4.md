@@ -125,10 +125,8 @@ public class ReimuDodgePlayer : MonoBehaviour
         alive = false;
 
         // Get a reference to the player's sprite
-        // This is a "slow" operation but we will only need to do it once
         SpriteRenderer spriteRenderer = GetComponentInChildren<SpriteRenderer>();
         // Make the sprite disappear by disabling the the GameObject it's attached to
-        // This will also stop the animator because they share a GameObject
         spriteRenderer.gameObject.SetActive(false);
 
         // Finally, disable the FollowCursor script to stop the object from moving
@@ -180,7 +178,7 @@ spriteRenderer.gameObject.SetActive(false);
 
 Here we make Reimu disappear by disabling her sprite renderer.
 
-_GetComponentInChildren() looks through all of the objects children until it finds a matching component. In this case, a sprite renderer._
+_GetComponentInChildren() looks through all of the object's children (including itself) until it finds a matching component. In this case, a sprite renderer. This is a "slow" operation, so it's not recommended for frequent use, but with the small number of children Player has and the fact that we're only calling this once it's no biggie._
 
 ```c#
 FollowCursor followCursor = GetComponent<FollowCursor>();
