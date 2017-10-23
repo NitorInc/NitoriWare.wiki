@@ -28,9 +28,9 @@ We need this collider to act as a **trigger**, so that something happens in a sc
 
 Finally, check the **Is Trigger** checkbox on the **CircleCollider2D**.
 
-_Note:_ When you use Unity's default physics, checking isTrigger on a collider will result in that object no longer being solid and everything going right through it. This feature is for when you want a collider whose only function is to call a script when touched, as in our case here.
-
 ![](https://imgur.com/X1eWxoW.png)
+
+_Note:_ When you use Unity's default physics, checking isTrigger on a collider will result in that object no longer being solid and everything going right through it. This feature is for when you want a collider whose only function is to call a script when touched, as in our case here.
 
 Giving the object a **RigidBody** will enable collision detection. **Kinematic** means that physics (e.g. gravity) will be disabled. **Is Trigger** will let any scripts attached to the object listen for collisions.
 
