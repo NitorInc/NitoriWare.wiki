@@ -30,6 +30,8 @@ Go to `File > Build Settings` to open the **build settings window**. With the _R
 
 Repeat this for ReimuDodge2 and ReimuDodge3.
 
+**Important:** You'll notice on Github that changing these settings will change **EditorBuildSettings.asset**. While we don want this change for debugging, it should _not_ be part of our pull request. So uncheck it on Github to leave it out of our commits. Then when we're all done debugging we can discard changes on it so our git is clean again.
+
 ### 2b. Shortcuts
 
 Once you've updated the build path, you'll be able to use the following handy shortcuts while the game is running in the editor:
