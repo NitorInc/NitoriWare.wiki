@@ -60,7 +60,7 @@ Breakdown:
 void OnTriggerEnter2D(Collider2D other)
 ```
 
-This method is another build-in Unity method inherited from **UnityEngine**. It will automatically be run as soon as a collider attached to the same object as this script is hit.
+This method is another built-in Unity method inherited from **UnityEngine**. It will automatically be run as soon as a trigger collider attached to the same object as this script is hit. Similar functions include OnTriggerStay2D (called every frame when the colliders are colliding) and OnTriggerExit2D (called when the colliders are no longer touching).
 
 ```c#
 print("Player was hit!");
