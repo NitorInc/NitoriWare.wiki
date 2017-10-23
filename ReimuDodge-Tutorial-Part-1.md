@@ -82,7 +82,7 @@ Select _Traits1_ and take a look at the **inspector window** to see all of the c
 * **Command** The text that will appear at the start of the microgame to inform players of what to do. Since the game will be localized from a text file, this is mostly for debug purposes.
 * **Default Victory** If checked, the game will be be won by default. Applicable for games such as this; where the player must avoid a failure.
 * **Victory Voice Delay / Failure Voice Delay** Delay (in seconds) before different voice clips are played. Used for sound-design purposes in case the game should wait for a sound effect to finish before a voice clip is played.
-* **Music Clip** The music for the microgame stage is placed here.
+* **Music Clip** The music for the microgame stage is placed here. We'll revisit this.
 * **Is Stage Ready** Ignore for now, checked when the microgame stage is at a game-ready level.
 
 ### 3a. Customize stage settings
