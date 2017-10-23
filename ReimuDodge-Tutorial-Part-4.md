@@ -1,3 +1,4 @@
+
 # Fleshing out the game
 
 ## 1. Colliders and listeners
@@ -115,11 +116,11 @@ public class ReimuDodgePlayer : MonoBehaviour
         // Only kill Reimu if she's still alive
         if (alive)
         {
-            DoDeath();
+            Kill();
         }
     }
 
-    void DoDeath()
+    void Kill()
     {
         // Kill Reimu
         alive = false;
@@ -156,14 +157,14 @@ And an if statement so that all of our effects will only run if the player is al
 ```c#
 if (alive)
 {
-    DoDeath();
+    Kill();
 }
 ```
 
-Finally, in our **DoDeath()** method, we set alive to false so that it wont run twice:
+Finally, in our **Kill()** method, we set alive to false so that it wont run twice:
 
 ```c#
-void DoDeath()
+void Kill()
 {
     // Kill Reimu
     alive = false;
@@ -176,7 +177,7 @@ SpriteRenderer spriteRenderer = GetComponentInChildren<SpriteRenderer>();
 spriteRenderer.gameObject.SetActive(false);
 ```
 
-Here we make Reimu disappear by disabling her sprite renderer.
+Here we make Reimu disappear by finding and disabling her sprite renderer.
 
 _GetComponentInChildren() looks through all of the object's children (including itself) until it finds a matching component. In this case, a sprite renderer. This is a "slow" operation, so it's not recommended for frequent use, but with the small number of children Player has and the fact that we're only calling this once it's no biggie._
 
@@ -282,7 +283,7 @@ void OnTriggerEnter2D(Collider2D other)
     // Only kill Reimu if she's still alive
     if (alive)
     {
-        DoDeath();
+        Kill();
 
         // Now tell the MicrogameController in the scene that the game is over
         // and we've lost forever
