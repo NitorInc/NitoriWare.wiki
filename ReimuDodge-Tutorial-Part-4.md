@@ -94,7 +94,7 @@ The Bullet object can just have any basic 2D collider.
 
 ## 3. Sound effects and particles
 
-Nothing currently happens when the player is hit. Lets change that by adding some cool death effects.
+Nothing currently happens when the player is hit. Let's change that by adding some cool death effects.
 
 We're going to update the player script as follow:
 
