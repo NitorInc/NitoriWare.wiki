@@ -299,7 +299,9 @@ void OnTriggerEnter2D(Collider2D other)
 }
 ```
 
-Simple, right? The **setVictory()** method will tell the base game when the player has failed. Otherwise, we assume the player has succeeded. The "final" field tells us whether the player has no way to change the victory status from now on; it's set to true in most cases. From MicrogameController.instance, you can also call "GetVictory()" to check what the current victory status is set to, or "GetVictoryDetermined()" to check whether the "final" field was set to true. Both are good for changing something's behavior when the player wins or loses.
+Simple, right? The **setVictory()** method will tell the base game when the player has failed. Otherwise, we assume the player has succeeded. The "final" field tells us whether the player has no way to change the victory status from now on; it's set to true in most cases.
+
+_Note:_ From MicrogameController.instance, you can also call "GetVictory()" to check what the current victory status is set to, or "GetVictoryDetermined()" to check whether the "final" field was set to true. Both are good for changing something's behavior when the player wins or loses.
 
 ****
 
