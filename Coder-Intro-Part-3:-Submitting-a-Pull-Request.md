@@ -70,7 +70,7 @@ There are no hard-and-fast rules for how and when to submit a pull request for y
   * **`Microgame/<Microgame ID>/basic-functionality`** for when you have a clear understanding of how the game will work and can flesh out the scripts and scene layout so that the game is, at least, playable.
   * **`Microgame/<Microgame ID>/add-difficulties`** would add the level 2 and 3 difficulties and whatever adjustments, extra scene variables or alternate artwork that goes with them.
   * **`Microgame/<Microgame ID>/add-animations`** could be used if the game is very animation-heavy and implementing them involves a lot of sprite work and fine-tuning.
-  * **`Microgame/<Microgame ID>/implement-reviewed-changes`** is a special case example. Sometimes upon a PR getting accepted, we may give you back a review with an expansive list of things we want to be touched up, fixed, improved, etc. Especially when you're programming your first couple microgames. Since this is sometimes enough for a new PR itself, this is a good branch name to address it with.
+  * **`Microgame/<Microgame ID>/implement-review-changes`** is a special case example. Sometimes upon a PR getting accepted, we may give you back a review with an expansive list of things we want to be touched up, fixed, improved, etc. Especially when you're programming your first couple microgames. Since this is sometimes enough for a new PR itself, this is a good branch name to address it with.
 
   Keep in mind that every microgame is different and some branches may not be applicable for you. For example, the **prototype** branch might only be needed for games that use complex mechanics which your team hasn't fully settled on, yet.
 
