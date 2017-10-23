@@ -4,6 +4,8 @@
 
 Ok, enough messing with code. It's time to add **colliders** to our objects and get them hitting one-another. Colliders are used to define a "hitbox". What we're going to do is add colliders to the Player object and the Bullet object and then add a trigger method in a new script to do something when they both collide.
 
+**Important distinction:** All of the colliders and physics components we'll be using here will end with "2D" in the name. These are the distinction between unity's 2D and 3D physics, the latter we won't be needing for our 2D game. Make sure you're using these and not the regular collider/rigidbody components without "2D" appended, and if we forget to type the "2D" you can assume it should be there.
+
 ### 1a. Bullet collider
 
 Start by selecting the bullet and right-clicking in the **inspector** to add a new component to the object. Find the _Physics2D_ sub-menu and select _CircleCollider_.
@@ -16,7 +18,7 @@ Feel free to edit the size of the collider to better match the bullet sprite. Th
 
 ### 1b. Player collider
 
-Next, do the same thing for the player object. This time feel free to try out a different collider shape. Having an overly complex collider shape is usually not necessary, especially for a simple game like this. A _CapsuleCollider_ or rectangular _BoxCollider_ would fit the player shape just fine.
+Next, do the same thing for the player object. This time feel free to try out a different collider shape. Having an overly complex collider shape is usually not necessary, especially for a simple game like this. A _CapsuleCollider2D_ or rectangular _BoxCollider2D_ would fit the player shape just fine. 
 
 For this example, we'll stick with the Touhou classic circular hitbox with a radius of 0.6:
 
@@ -24,7 +26,7 @@ For this example, we'll stick with the Touhou classic circular hitbox with a rad
 
 We need this collider to act as a **trigger**, so that something happens in a script when the collider gets hit. Add a _RigidBody_ component from `Components > Physics 2D > RigidBody 2D`. Set the **Body Type** to _Kinematic_.
 
-Finally, check the **Is Trigger** checkbox on the **CircleCollider**.
+Finally, check the **Is Trigger** checkbox on the **CircleCollider2D**.
 
 ![](https://imgur.com/X1eWxoW.png)
 
@@ -74,11 +76,13 @@ _The usefulness of this feature cannot be overstated._
 
 Once you've written the player script and you've attached it to the Player object go ahead and run the game to see if anything happens when the player and bullet come into contact.
 
-Since this bit so often goes wrong and can be very frustrating, here is a checklist of things that absolutely must be true for this to work:
+**"Hey, my code won't display the message! What do I do?"**
 
-* The **script** needs to be placed on a scene object that _also_ has a **collider** component. It wont work if, for instance, the collider is on a child object.
+Don't panic! Since this bit so often goes wrong and can be very frustrating, here is a checklist of things that absolutely must be true for this to work:
+
+* The **script** needs to be placed on a scene object that _also_ has a **Collider2D** component (CircleCollider2D, BoxCollider2D, etc). It wont work if, for instance, the collider is on a child object.
 * The collider must have **Is Trigger** checked
-* The object must also have a **rigidbody** component which is set to **Kinematic**
+* The object must also have a **RigidBody2D** component which is set to **Kinematic**
 
 The Bullet object can just have any basic collider.
 
