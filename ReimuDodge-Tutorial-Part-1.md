@@ -4,7 +4,9 @@
 
 In this guide, you'll learn, step by step, how to make a simple microgame code-named: **ReimuDodge**. In the microgame, the player will control Reimu with their mouse and attempt to dodge a series of danmaku bullets.
 
-The tutorial is quite detailed, so if you are not totally new to Unity it's ok to skim through bits of it; the end result is what matters. Just make sure you pay attention to what needs doing at each stage and hopefully you'll learn some useful things along the way. Don't feel the need to pump this all out in one sitting either. It's a good idea to take small breaks between parts of the tutorial, or to walk away from a problem you're having and come back to it with a fresh mind. Making games is a marathon, not a sprint. Pace yourself well.
+The tutorial is quite detailed, so if you are not totally new to Unity it's ok to skim through bits of it; the end result is what matters. Just make sure you pay attention to what needs doing at each stage and hopefully you'll learn some useful things along the way.
+
+Don't feel the need to pump this all out in one sitting either. It's a good idea to take small breaks between parts of the tutorial, or to walk away from a problem you're having and come back to it with a fresh mind. Making games is a marathon, not a sprint. Pace yourself well.
 
 If you get stuck at any point or you notice something about the tutorial we could explain better, let us know on the Discord server.
 
