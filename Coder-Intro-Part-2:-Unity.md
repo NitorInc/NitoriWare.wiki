@@ -1,15 +1,15 @@
 # Unity
 
-_(Feel free to [[skip ahead to the ReimuDodge tutorial|ReimuDodge-Tutorial-Part-1]] if you've already got the correct version of Unity installed and know the basics)_
-
-## Loading the project
-
 This part should be fairly straight-forward. If you've skipped ahead from the Git intro then here's a quick checklist of where you should be:
 
 You should have
 * forked the https://github.com/NitorInc/NitoriWare repository.
 * made a clone of this fork somewhere easy to access on your computer.
 * created a new branch called **"Microgame/ReimuDodge/basic-functionality"** which is set up to push commits to your GitHub fork.
+
+_(Feel free to [[skip ahead to the ReimuDodge tutorial|ReimuDodge-Tutorial-Part-1]] if you've already got the correct version of Unity installed and know the basics)_
+
+## Loading the project
 
 ### 1. Download Unity
 
