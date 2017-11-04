@@ -4,7 +4,9 @@ This Microgame coder intro is designed to give new programmers who signed up for
 
 **Confused?** If you've managed to just stumble in here and haven't signed up for the programming collab but are interested, please sign up [here](http://bit.do/nitorinccollab) first (signup is noncommittal).
 
-_If you think there's anything in this guide we could explain better or add, tell us on Discord!_
+**And before you begin,** make sure you have requested to be signed up for the ReimuDodge Team on the [Discord server](https://discord.gg/Fua4bgj), or, if you're not on Discord, notify us that you'll be attempting the tutorial.
+
+_If you think there's anything in this guide we could explain better or add, just let us know!_
 
 ****
 
