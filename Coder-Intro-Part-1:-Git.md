@@ -65,7 +65,15 @@ In preparation for the [[ReimuDodge microgame coding tutorial|ReimuDodge-Tutoria
 Make sure your current repository is NitoriWare and select `Branch > New branch...` and call it **"Microgame/ReimuDodge/basic-functionality"**. Then, just click the "Publish branch" button and the new branch will be copied to GitHub and automatically set up for pushing new commits.
 
 #### On the command line
-Making sure your Git command line client is open inside your project folder, type: `git checkout -b Microgame/ReimuDodge/basic-functionality`. The "-b" options tells Git that we want a new local branch and "checkout" switches your repo to the new branch. Now we need to push this branch to your repository on GitHub using: `git push -u origin Microgame/ReimuDodge/basic-functionality`. This does two things: First, it sends information about the new branch to "origin", or your GitHub repository (try doing `git remote -v` to see). Secondly, the "-u" options tells your local Git client that, from now on, any commits to the basic-functionality branch should be pushed to the same branch on GitHub.
+Making sure your Git command line client is open inside your project folder, type:
+
+```git checkout -b Microgame/ReimuDodge/basic-functionality```
+
+The "-b" options tells Git that we want a new local branch and "checkout" switches your repo to the new branch. Now we need to push this branch to your repository on GitHub using:
+
+```git push -u origin Microgame/ReimuDodge/basic-functionality```
+
+This does two things: First, it sends information about the new branch to "origin", or your GitHub repository (try doing `git remote -v` to see). Secondly, the "-u" options tells your local Git client that, from now on, any commits to the basic-functionality branch should be pushed to the same branch on GitHub.
 
 That's it. Now you should be able to see your branch by going to your fork on GitHub and clicking the "Branch" drop-down on the left (the default branch is "develop").
 
