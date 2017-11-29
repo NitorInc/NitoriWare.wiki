@@ -138,7 +138,7 @@ public class ReimuDodgePlayer : MonoBehaviour
         // At a custom volume
         // And panned to the player's X Posision
         MicrogameController.instance.playSFX(deathSound, volume: 0.5f,
-            panStero: AudioHelper.getAudioPan(transform.position.x));
+            panStereo: AudioHelper.getAudioPan(transform.position.x));
 
         // Now get a reference to the death exposion and start it
         ParticleSystem particleSystem = GetComponentInChildren<ParticleSystem>();
@@ -215,7 +215,7 @@ Then, in the script, play it on death using this shortcut method from the NitorI
 
 ```c#
 MicrogameController.instance.playSFX(deathSound, volume: 0.5f,
-    panStero: AudioHelper.getAudioPan(transform.position.x));
+    panStereo: AudioHelper.getAudioPan(transform.position.x));
 ```
 
 Let's dissect this and look at two optional parameters we specified.
