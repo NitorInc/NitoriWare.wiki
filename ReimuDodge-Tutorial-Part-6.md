@@ -77,17 +77,13 @@ And lastly, it's possible to experience the game exactly as it would be played i
 
 Go to `Assets > Resources > Stages > Nitori > Variations` in the **project window** and open the _MicrogamePractice_ scene.
 
-Select the _Microgame Collection_ object under _Game Controller_ and modify _Unfinished Microgames_ in the **inspector** as follows, adding the 3 Traits files from the ReimuDodge folder into their appropriate slots:
+Select the _Microgame Stage_ object and write "ReimuDodge" in _Force Microgame_:
 
-![](https://imgur.com/5y8OvqM.png)
+![](https://imgur.com/X1C61Ss.png)
 
-Then, select the _Microgame Stage_ object and write "ReimuDodge" in _Force Microgame_:
+Now, hit play and enjoy your game in its full glory!
 
-![](https://imgur.com/muxBRpl.png)
-
-Now, hit play and enjoy your game. With music!
-
-When you're done, exit the scene and remember not to save it.
+When you're done, exit the scene (but remember not to save it).
 
 ****
 
