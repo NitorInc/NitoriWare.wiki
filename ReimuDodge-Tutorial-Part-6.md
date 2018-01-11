@@ -59,11 +59,11 @@ Lets explain each one in detail:
   * Speed up the game to simulate fast modes
   * Alternative to the **F** shortcut
 
-## 3. **Optional:** Edit build settings
+## 3. **OPTIONAL:** Microgame practice
 
-This is the one and only time you're going to modify anything outside of the ReimuDodge microgame folder.
+Using the microgame practice mode is a handy way to test microgames. You can access this mode using one of the scenes in the project called MicrogamePractice.unity
 
-In order to test your scenes you have to add them to the Unity build settings.
+But first, in order to test your scenes in this mode you have to add them to the Unity build settings. You'll revert all of this afterwards since you don't want your pull request to contain any changes to files outside of your microgame folder. With that in mind, feel free to skip this section if you like.
 
 Go to `File > Build Settings` to open the **build settings window**. With the _ReimuDodge1_ scene open, click _Add Open Scenes_ to add it to the end of the scenes list:
 
@@ -71,11 +71,7 @@ Go to `File > Build Settings` to open the **build settings window**. With the _R
 
 Repeat this for ReimuDodge2 and ReimuDodge3.
 
-### 3a. **Optional:** Microgame practice
-
-And lastly, it's possible to experience the game exactly as it would be played in-game using the _MicrogamePractice_ scene. Although, none of this will be committed to Git so you are welcome to skip this part if you'd like.
-
-Go to `Assets > Resources > Stages > Nitori > Variations` in the **project window** and open the _MicrogamePractice_ scene.
+Now go to `Assets > Resources > Stages > Nitori > Variations` in the **project window** and open the _MicrogamePractice_ scene.
 
 Select the _Microgame Stage_ object and write "ReimuDodge" in _Force Microgame_:
 
@@ -83,7 +79,7 @@ Select the _Microgame Stage_ object and write "ReimuDodge" in _Force Microgame_:
 
 Now, hit play and enjoy your game in its full glory!
 
-When you're done, exit the scene (but remember not to save it).
+When you're done, exit the scene (but remember not to save it and don't commit your changed to the build settings!).
 
 ****
 
