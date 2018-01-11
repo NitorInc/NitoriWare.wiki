@@ -79,7 +79,7 @@ Select the _Microgame Stage_ object and write "ReimuDodge" in _Force Microgame_:
 
 Now, hit play and enjoy your game in its full glory!
 
-When you're done, exit the scene (but remember not to save it and don't commit your changed to the build settings!).
+When you're done, exit the scene (but remember not to save it and **don't commit your changed to the build settings!**).
 
 ****
 
