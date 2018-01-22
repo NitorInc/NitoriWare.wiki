@@ -36,6 +36,8 @@ This has created a new object in our scene with a **SpriteRenderer** component a
 
 Rename this object to something a bit shorter, such as "Bullet".
 
+*TIP: To make the bullet sprite always shows up in front of other sprites (like the player sprite) set the "order in layer" number to a higher value.*
+
 ## 4. Making an Animation
 
 Next, we will add the graphics for Reimu, our Player object. This section will cover sprite slicing and Unity's animation system, referred to as "Mecanim". (We'll be writing code soon, I promise)
