@@ -7,13 +7,13 @@ You should have
 * made a clone of this fork somewhere easy to access on your computer.
 * created a new branch called **"Microgame/ReimuDodge/basic-functionality"** which is set up to push commits to your GitHub fork.
 
-_(Feel free to [[skip ahead to the ReimuDodge tutorial|ReimuDodge-Tutorial-Part-1]] if you've already got the correct version of Unity installed (5.6.3) and know the basics)_
+_(Feel free to [[skip ahead to the ReimuDodge tutorial|ReimuDodge-Tutorial-Part-1]] if you've already got the correct version of Unity installed (2017.3) and know the basics)_
 
 ## Loading the project
 
 ### 1. Download Unity
 
-Now, if you haven't already, you can download and install Unity 5.6.3 (any 5.6 version should do) from [this link](https://unity3d.com/get-unity/download/archive). Make sure you don't get Unity 2017 since our project isn't yet compatible with it.
+Now, if you haven't already, you can download and install Unity 2017.3from [this link](https://unity3d.com/get-unity/download/archive).
 
 ### 2. Load the project
 
