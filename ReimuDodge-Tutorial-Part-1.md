@@ -24,7 +24,9 @@ The helpful folks at NitorInc have kindly provided some art and music to go with
 
 ## 1. Make the microgame folder
 
-To start off, find the **project window** in Unity (Window > Project if it's not already docked) and navigate to the microgame folder in `Assets > Resources > Microgames`
+To start off, find the **project window** in Unity (Window > Project if it's not already docked) and navigate to the microgame folder in `Assets > Microgames`
+
+**WARNING: ** At the time of writing this tutorial, the microgame folder was located at `Assets > Resources > Microgames`. This still exists in our current repo, but _don't use it_ (unless you started this tutorial when we were still using Unity 5.6, in which case ignore this warning). The images here haven't been adjusted to account for the new folder, but you should be working in `Assets > Microgames` when you create your game's folder and assets.
 
 Now, create a new microgame folder here (`Right click > Create > Folder`), call it "ReimuDodge".
 
@@ -42,7 +44,7 @@ Unity games are composed of scene files. Each microgame is made via three separa
 
 ### 2a. Copy scenes
 
-Navigate to `/Assets/Resources/Microgames/_Template/` and right click on the _Template_ file. Select _Show in Explorer_.
+Navigate to `/Assets/Microgames/_Template/` and right click on the _Template_ file. Select _Show in Explorer_.
 
 ![](https://imgur.com/6gZiLqi.png)
 
