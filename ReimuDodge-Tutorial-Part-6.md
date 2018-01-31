@@ -71,7 +71,7 @@ Go to `File > Build Settings` to open the **build settings window**. With the _R
 
 Repeat this for ReimuDodge2 and ReimuDodge3.
 
-Now go to `Assets > Resources > Stages > Nitori > Variations` in the **project window** and open the _MicrogamePractice_ scene.
+Now go to `Assets > Stages > Nitori > Variations` in the **project window** and open the _MicrogamePractice_ scene.
 
 Select the _Microgame Stage_ object and write "ReimuDodge" in _Force Microgame_:
 
