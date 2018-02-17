@@ -21,7 +21,7 @@ Once you start Unity you will be able to select "Open" and navigate to your clon
 
 The first time you open the project you will need to wait a long time for Unity to import all of the assets. Once its loaded you'll be able to browse the contents of the project and open up scenes. Try opening one of the microgame scenes using the **project explorer window** in the bottom of the screen and navigating to:
 
-`/Assets/Resources/Microgames/<some microgame>/Scenes`
+`/Assets/Microgames/<some microgame>/Scenes`
 
 _The Unity interface can take some getting used to, but there are lots of online guides and [plenty of great documentation](https://docs.unity3d.com/Manual/index.html) available to help out._
 
