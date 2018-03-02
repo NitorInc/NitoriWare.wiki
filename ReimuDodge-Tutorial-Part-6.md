@@ -87,7 +87,7 @@ When you're done, exit the scene (but remember not to save it and **don't commit
 
 Make one last commit adding your trait changes, your music and your changes to EditorBuildSettings.
 
-![](https://imgur.com/OThvAym.png)
+![](https://imgur.com/fgOxrk9.png)
 
 ****
 
