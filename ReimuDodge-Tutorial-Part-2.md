@@ -134,7 +134,7 @@ We've done enough now that we can make another commit.
 
 These are the files that should have changed:
 
-![](https://imgur.com/7zxqRJg.png)
+![](https://imgur.com/3r76x4U.png)
 
 # Footnote
 
