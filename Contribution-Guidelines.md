@@ -7,8 +7,6 @@
 
 [**Collab Responses**](https://drive.google.com/drive/folders/0By32dz96fuh7VXlCZUpuTktucDQ?usp=sharing) - Contains lists with all responses to the signup forms, including who's currently working on games. All members signed up for the collab can be found on these lists.
 
-[**Microgame Trello Board**](https://trello.com/b/5FqzvBB5/microgames) - *Defunct for now, new experimental system in place!* This has all our to-do lists for all our active microgames. If you're currently in a team with an in-progress microgame, you'll find your game on one of these lists, so check here if you're wondering what to do next. If you have a Trello account, you can also contact us to request access to the board.
-
 ### General guidelines for everyone
 * If you've signed up and haven't been contacted about making a microgame yet but would like to, feel free to ask us. But also be patient! We're doing all we can to keep things going and also allow everyone to have their fair share to do.
 * Each microgame team will be pinged weekly (for those on the Discord server) asking for progress. While you don't need to get something done every week, please do answer them and communicate.
