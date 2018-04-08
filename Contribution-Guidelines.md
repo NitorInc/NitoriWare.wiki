@@ -45,9 +45,8 @@
 
 ### Contributing sound effects
 * All sound effects are _up for grabs._ Lots of microgames need sound effects, so any contributions there are appreciated.
-* Check out the [Microgame Trello Board](https://trello.com/b/5FqzvBB5/microgames) and look at the cards labeled "Sound Effects" (The purple one).
-* Each card has a checklist with each sound needed for that microgame. Making a sound effect isn't committing to the whole microgame, so feel free to make as many or little as you'd like.
-* Alternatively, you can also find a royalty free sound that will work well in place of making one.
+* Check out the [Sound Effects Google Sheet](https://docs.google.com/spreadsheets/d/1l--lGM8tsbTivd4xA_r_MqYtW2pmNkN2Mt44k7cTIDA/edit) to see what sounds we need (highlighted orange).
+* Alternatively to making sounds, you can also find a royalty free sound that will work well in place of making one.
 
 # Contributing to the core game (outside of microgames)
 [**Core Game Trello Board**](https://trello.com/b/LOu7uRmb/core-game) - This has what needs to be done outside of microgames. Contributing to the rest of the game is looser than the collab, but there are some important things to keep in mind:
