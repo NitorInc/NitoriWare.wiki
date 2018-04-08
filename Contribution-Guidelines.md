@@ -47,6 +47,7 @@
 * Alternatively to making sounds, you can also find a royalty free sound that will work well in place of making one.
 
 # Contributing to the core game (outside of microgames)
+((THIS SECTION IS OBSOLETE RIGHT NOW, contact us on Discord if you have any interest in contributing outside microgames))
 [**Core Game Trello Board**](https://trello.com/b/LOu7uRmb/core-game) - This has what needs to be done outside of microgames. Contributing to the rest of the game is looser than the collab, but there are some important things to keep in mind:
 * If you want to contribute to anything on this board, run it by us before you do to avoid any conflicts
 * If you get approval to work on something, you can also request access to the board to be added to the card.
