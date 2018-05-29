@@ -11,7 +11,7 @@ I will reject or request changes if the PR if any of these problems are present.
 ### Somewhat important stuff
 I may still accept your PR if these come up but I will tell you to fix them.
 * Branch is not named properly
-* Scope of the branch is not met
+* Scope of the branch is not met or is severely overshot (don't do too much at once, getting feedback is key!).
 * Speed increase does not work properly
 * Existing sound effects are not tied to timescale (unless intentional for some reason)
 * Pausing the game causes problems
