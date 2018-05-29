@@ -3,7 +3,7 @@
 ### Absolute dealbreakers
 I will reject or request changes if the PR if any of these problems are present.
 * Game does not compile/run
-* Changed files outside the microgame folder (besides the build path or things otherwise discussed with me)
+* Changed files outside the microgame folder, unless there's a pre-discussed reason.
 * Script names not beginning with microgame ID
 * Empty folders (floating .metas)
 * GameObject Instantiation on Awake()
