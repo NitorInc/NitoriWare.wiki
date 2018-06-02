@@ -57,42 +57,61 @@ At this point, we can go back into Unity and drag the bullet script onto the Bul
 
 ### 2b. Targeting the player
 
-First of all we'll update our Start() method to target the player's location and calculate a trajectory to towards them:
+Firstly, we'll update our Start() method to store the player's location and calculate a trajectory to towards them:
 
 ```c#
+
+// A Unity in-editor variable
+[Header("The thing to fly towards")]
+[SerializeField]
+private GameObject target;
+
 // Stores the direction of travel for the bullet
 private Vector2 trajectory;
 
 // Use this for initialization
 void Start ()
 {
-    // Find the player object in the scene and calculate a trajectory towards them
-    GameObject player = GameObject.Find("Player");
-    trajectory = (player.transform.position - transform.position).normalized;
+    // Calculate a trajectory towards the target
+    trajectory = (target.transform.position - transform.position).normalized;
 }
 ```
 
-Lets break this code down.
+Lets break this code down, line by line:
+
+```c#
+[Header("The thing to fly towards")]
+[SerializeField]
+private GameObject target;
+```
+
+We want the bullet to move towards the player. To do this, the script needs to store a reference to the player object (notice we've used the _GameObject_ type) in a variable that we'll call "target". We're also adding _[SerializeField]_ so that we can set the value ourselves; in Unity, "serialized" variables can be modified from inside the **object inspector**.
+
+_Note: the _private_ keyword is used to protect a variable from being accessed, and changed, by other scripts. We usually don't need that to happen._
+
+In the inspector, the bullet script should now look like this:
+
+![](https://imgur.com/qiju1lk.png)
+
+_Notice the text we put in the **[Header()]** line appears in the editor now._
+
+Drag the "Player" object from the **scene hierarchy** (dragging Reimu by her sprite wont work) into the empty slot we've created, like so:
+
+![](https://imgur.com/d9bQMjb.png)
+
+Voilà, your bullet object now has something to shoot at!
 
 ```c#
 private Vector2 trajectory;
 ```
 
-To start off, we define a private instance variable which will be our bullet's trajectory. Once set, the value of this will persist throughout our bullet's lifetime.
+Now, we define a private (we don't need to edit it from the inspector) instance variable which will be our bullet's trajectory. Once set, the value of this will persist throughout our bullet's lifetime.
+
+Lastly, we calculate the "trajectory" that the bullet would need to take in order to hit the target (our Player object):
 
 ```c#
-GameObject player = GameObject.Find("Player");
+trajectory = (target.transform.position - transform.position).normalized;
 ```
-
-The first thing we do in the start function is use GameObject.Find(), part of the UnityEngine library, to get a reference to our Player object in the scene. This method is effective because we know that our player object has the name "Player", and that there will only ever be one of them.
-
-Later, we'll look at other ways to get references to scene objects and components.
-
-```c#
-trajectory = (player.transform.position - transform.position).normalized;
-```
-
-Next, we calculate the "trajectory" that the bullet would need to take in order to hit the player.
 
 This line is a bit mathy. We're exploiting the fact that every object in Unity has a transform and we're creating a "normalized" 2D vector from the difference between them.
 
@@ -158,11 +177,11 @@ The bullet should now move towards the player! Well... sort of.
 
 You'll notice the bullet moves to where the player is before the microgame is started, instead of where the cursor actually is. This is because the "SetTrajectory" method is called before the FollowCursor script actually does any updates. **Start()** is called in every object before **Update()** is called anywhere. There's also **LateUpdate()**, which is called on every frame _after_ all **Update()** functions are finished (this is the one FollowCursor uses). We'll work around this bug in the following section, but keep in mind what order these script functions are called.
 
-## 4. Create editor variables
+## 4. Create tweakable editor variables
 
-Having some of our scripts variables be editable from inside the Unity scene editor can be invaluable when testing and tweaking gameplay. For instance, we could give our bullet a "speed" variable and change its value at any time.
+Having some of our script's variables be adjustable from inside the Unity scene editor can be invaluable when testing and tweaking gameplay. For instance, we could give our bullet a "speed" variable and change its value at any time.
 
-We'll now make some changes to the bullet script:
+We'll now make some final changes to the code. Here's the complete bullet script:
 
 ```c#
 using System.Collections;
@@ -170,6 +189,11 @@ using UnityEngine;
 
 public class ReimuDodgeBullet : MonoBehaviour
 {
+
+    // A Unity in-editor variable
+    [Header("The thing to fly towards")]
+    [SerializeField]
+    private GameObject target;
 
     [Header("How fast the bullet goes")]
     [SerializeField]
@@ -203,9 +227,8 @@ public class ReimuDodgeBullet : MonoBehaviour
 
     void SetTrajectory()
     {
-        // Find the player object in the scene and calculate a trajectory towards them
-        GameObject player = GameObject.Find("Player");
-        trajectory = (player.transform.position - transform.position).normalized;
+        // Calculate a trajectory towards the target
+        trajectory = (target.transform.position - transform.position).normalized;
     }
 }
 ```
@@ -222,15 +245,13 @@ private float speed = 1f;
 private float delay = 1f;
 ```
 
-Public variables or variables tagged with **[SerializeField]** will be visible in the script component inside the **inspector window** of the object the script is attached to. This lets you change them at any time and save the values with the scene. We're also setting the default values to 1 (the 'f' at the end casts it as a float). The speed and delay can still be changed in the editor, but the default values when you add the script to a GameObject will be 1.
+As we've seen with the "target" variable, variables tagged with _[SerializeField]_ (also "public" variables) will be visible in Unity inside the **inspector window** of the object the script is attached to. This lets you change them at any time and save the values with the scene. We're also setting default values of 1 (the 'f' at the end just specifies that we're using a floating-point number).
 
 ![](https://imgur.com/u4FTxyi.png)
 
-Additionally, the **[Header()]** tag lets you display some text above the variable. Very handy for keeping track once you start getting lots of custom variables.
-
 Note: While it's common in Unity to use **public** variables to edit in the inspector, it's generally preferable to use **private** variables and the **[SerializeField]** tag instead. This stops other classes from accessing them. This is called "encapsulation" and is an important aspect of Object Oriented Programming.
 
-Now lets break down what each variable does and how they were implemented.
+Now, lets break down what each variable does and how they were implemented.
 
 ### 4a. Adding a speed
 
@@ -249,9 +270,8 @@ _This also fixes the bug from earlier where the bullet wasn't aiming properly. N
 ```c#
 void SetTrajectory()
 {
-    // Find the player object in the scene and calculate a trajectory towards them
-    GameObject player = GameObject.Find("Player");
-    trajectory = (player.transform.position - transform.position).normalized;
+    // Calculate a trajectory towards the target
+    trajectory = (target.transform.position - transform.position).normalized;
 }
 ```
 
