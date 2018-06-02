@@ -85,7 +85,7 @@ Lets break this code down, line by line:
 private GameObject target;
 ```
 
-We want the bullet to move towards the player. To do this, the script needs to store a reference to the player object (notice we've used the _GameObject_ type) in a variable that we'll call "target". We're also adding _[SerializeField]_ so that we can set the value ourselves; in Unity, "serialized" variables can be modified from inside the **object inspector**.
+We want the bullet to move towards the player. To do this, the script needs to store a reference to the player object (notice we've used the **GameObject** type) in a variable that we'll call "target". We're also adding **[SerializeField]** so that we can set the value ourselves; in Unity, "serialized" variables can be modified from inside the **object inspector**.
 
 _Note: the _private_ keyword is used to protect a variable from being accessed, and changed, by other scripts. We usually don't need that to happen._
 
@@ -245,7 +245,7 @@ private float speed = 1f;
 private float delay = 1f;
 ```
 
-As we've seen with the "target" variable, variables tagged with _[SerializeField]_ (also "public" variables) will be visible in Unity inside the **inspector window** of the object the script is attached to. This lets you change them at any time and save the values with the scene. We're also setting default values of 1 (the 'f' at the end just specifies that we're using a floating-point number).
+As we've seen with the "target" variable, variables tagged with **[SerializeField]** (also "public" variables) will be visible in Unity inside the **inspector window** of the object the script is attached to. This lets you change them at any time and save the values with the scene. We're also setting default values of 1 (the 'f' at the end just specifies that we're using a floating-point number).
 
 ![](https://imgur.com/u4FTxyi.png)
 
