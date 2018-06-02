@@ -247,7 +247,7 @@ private float delay = 1f;
 
 As we've seen with the "target" variable, variables tagged with **[SerializeField]** (also "public" variables) will be visible in Unity inside the **inspector window** of the object the script is attached to. This lets you change them at any time and save the values with the scene. We're also setting default values of 1 (the 'f' at the end just specifies that we're using a floating-point number).
 
-![](https://imgur.com/u4FTxyi.png)
+![](https://imgur.com/i2PwjGN.png)
 
 Note: While it's common in Unity to use **public** variables to edit in the inspector, it's generally preferable to use **private** variables and the **[SerializeField]** tag instead. This stops other classes from accessing them. This is called "encapsulation" and is an important aspect of Object Oriented Programming.
 
