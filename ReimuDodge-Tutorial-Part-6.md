@@ -4,17 +4,15 @@ Nearly done. Now we just need to go over some minor details and get the game ful
 
 ## 1. Adding the music
 
-This part's easy! In the project window of the ReimuDodge folder, select _Traits1_ and take a look at the variables that define the stage.
+This part's easy! In the project window of the ReimuDodge folder, select _Traits_ and take a look at the variables that define the stages.
 
-Make one more new folder in ReimuDodge called Music and drag in the music file, _ReimuDodge_Eternal.ogg_, from the assets ZIP folder. Drag this file from the project window into the **Music Clip** setting in the _Traits1_ **inspector**.
+Make one more new folder in ReimuDodge called Music and drag in the music file, _ReimuDodge_Eternal.ogg_, from the assets ZIP folder. Drag this file from the project window into the **Music Clip** setting in the _Traits_ **inspector**.
 
-Do one more quick check of the settings for _Traits1_. It should now look like this:
+Do one more quick check of the settings for _Traits_. It should now look like this:
 
-![](https://imgur.com/2ieX5sA.png)
+![](https://imgur.com/GkAspqq.png)
 
-Again, make sure you repeat these settings in _Traits2_ and _Traits3_, for the other difficulties.
-
-You'll notice the music doesn't play when you start the game. This is because you have to go to the **Microgame Controller** GameObject in the scene, and under the MicrogameController component's Debug Settings, select "Play Music" (We'll go over these options in the next section). Unfortunately since the Microgame Controller prefab shouldn't be changed, you're going to have to check this box in every difficulty scene to hear it. It's solely for your convenience though, what these debug settings are set to in no way affects how the microgame plays from the base game.
+You'll notice the music doesn't play when you start the game. To make this happen, find the **Microgame Controller** GameObject in the scene and, under the MicrogameController component's Debug Settings, select "Play Music" (We'll go over these options in the next section). Unfortunately, since the Microgame Controller prefab shouldn't be changed, you're going to have to check this box in every difficulty scene to hear it. It's solely for your convenience though, what these debug settings are set to in no way affects how the microgame plays from the base game.
 
 ## 2. Final Testing
 
