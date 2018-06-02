@@ -139,7 +139,7 @@ _Double warning: Remember not to commit any files that are outside the ReimuDodg
 
 Your commit should look something like this:
 
-![](https://imgur.com/fKGOjbf.png)
+![](https://imgur.com/35yOAjn.png)
 
 _Make your commit messages clear and concise. This one is just an example (you do not need to add "Part 1")._
 
