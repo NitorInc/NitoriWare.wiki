@@ -13,7 +13,7 @@ Start by selecting the bullet and right-clicking in the **inspector** to add a n
 
 The new collider should now be visible on the bullet as a circle:
 
-![](https://imgur.com/TP1oCTf.png)
+![](https://imgur.com/CVQxXmO.png)
 
 Feel free to edit the size of the collider to better match the bullet sprite. There's so need to be super exact; what matters is that it roughly fills the visible portion of the bullet. If it's too big, it might be too difficult to dodge. But, maybe that's what you want.
 
