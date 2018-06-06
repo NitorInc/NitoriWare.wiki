@@ -102,15 +102,17 @@ Hitting play now should show you the animation in action. It's a little fast! So
 
 Open the **animator window** in Unity from the _Window_ menu or by double clicking ReimuDodgeRig.
 
+![](https://imgur.com/Fr2OnC7.png)
+
 _Windows in Unity can be dragged, separated and docked wherever you like. If you find the default arrangement clunky, go ahead and change it._
 
 In the **animator window** you can see information about the currently selected animation controller.
 
-![](.png)
-
 Here, you'll be able to edit transitions and create animation layers. You can see, for instance, that this controller will immediately transition to the ReimuDodgeFloat animation.
 
 Select the ReimuDodgeFloat animation and then take a look at the inspector window to view its properties. Mess with the Speed value until you are happy with the speed of the animation.
+
+![](https://imgur.com/Jxcnf3z.png)
 
 ### 4e. Animations
 
