@@ -13,7 +13,7 @@ _(Feel free to [[skip ahead to the ReimuDodge tutorial|ReimuDodge-Tutorial-Part-
 
 ### 1. Download Unity
 
-Now, if you haven't already, you can download and install Unity 2017.3.0 from [this link](https://unity3d.com/get-unity/download/archive).
+Now, if you haven't already, you can download and install Unity 2017.3.1 from [this link](https://unity3d.com/get-unity/download/archive).
 
 ### 2. Load the project
 
