@@ -21,6 +21,8 @@ for the most part it's *first-come first-serve* so get it while it's hot!
 [Musician Signup](https://docs.google.com/forms/d/e/1FAIpQLSdB3BK1Xxg4qiRFQ_9N431xhleKveOagqmPFnDRJZgj5FkJUA/viewform)
 
 [Localizer Signup](https://docs.google.com/forms/d/e/1FAIpQLSclbqfXt47JP-PTCkjrXdl2kKgDyQa3VkYlP5ePmpUcXCM00w/viewform)
+
+**NEW** [Cutscene Signup](https://docs.google.com/forms/d/e/1FAIpQLSca5lUUJ_Ks6LH9ID10RzW6b-BmIg_N-p71EKZKsTrMYxNTQA/viewform): Lots of different skills needed! Details inside.
 ___
 Feel free to apply to multiple forms if you can do more than one medium. Check out the FAQ below if you want more info on how this works, or feel free to contact us on social media or at nitorincmicrogames@gmail.com
 
