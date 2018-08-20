@@ -15,11 +15,11 @@ Contribute your creations to a game without the hassle of committing to a long-t
 ## Sign up here!
 [Programmer Signup](https://docs.google.com/forms/d/e/1FAIpQLSeb-9k77vhUym6dyBjb3wGJOVTIIgrSk6wTTGPUTTNMe_Y8Cw/viewform)
 
-[Artist Signup](https://docs.google.com/forms/d/e/1FAIpQLScadzYhhnKkwTPvmO2ZbUFRi75TN3T3wq1iklAQhdO9Ij6myQ/viewform)
+[Microgame Artist Signup](https://docs.google.com/forms/d/e/1FAIpQLScadzYhhnKkwTPvmO2ZbUFRi75TN3T3wq1iklAQhdO9Ij6myQ/viewform)
 
-[Musician Signup](https://docs.google.com/forms/d/e/1FAIpQLSdB3BK1Xxg4qiRFQ_9N431xhleKveOagqmPFnDRJZgj5FkJUA/viewform)
+[Microgame Musician Signup](https://docs.google.com/forms/d/e/1FAIpQLSdB3BK1Xxg4qiRFQ_9N431xhleKveOagqmPFnDRJZgj5FkJUA/viewform)
 
-[Localizer Signup](https://docs.google.com/forms/d/e/1FAIpQLSclbqfXt47JP-PTCkjrXdl2kKgDyQa3VkYlP5ePmpUcXCM00w/viewform)
+[Microgame Localizer Signup](https://docs.google.com/forms/d/e/1FAIpQLSclbqfXt47JP-PTCkjrXdl2kKgDyQa3VkYlP5ePmpUcXCM00w/viewform)
 
 **NEW** [Cutscene Signup](https://docs.google.com/forms/d/e/1FAIpQLSca5lUUJ_Ks6LH9ID10RzW6b-BmIg_N-p71EKZKsTrMYxNTQA/viewform): Lots of different skills needed! Details inside.
 ___
