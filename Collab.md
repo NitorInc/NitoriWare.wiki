@@ -19,7 +19,7 @@ Contribute your creations to a game without the hassle of committing to a long-t
 
 [Microgame Musician Signup](https://docs.google.com/forms/d/e/1FAIpQLSdB3BK1Xxg4qiRFQ_9N431xhleKveOagqmPFnDRJZgj5FkJUA/viewform)
 
-[Microgame Localizer Signup](https://docs.google.com/forms/d/e/1FAIpQLSclbqfXt47JP-PTCkjrXdl2kKgDyQa3VkYlP5ePmpUcXCM00w/viewform)
+[Localizer Signup](https://docs.google.com/forms/d/e/1FAIpQLSclbqfXt47JP-PTCkjrXdl2kKgDyQa3VkYlP5ePmpUcXCM00w/viewform)
 
 **NEW** [Cutscene Signup](https://docs.google.com/forms/d/e/1FAIpQLSca5lUUJ_Ks6LH9ID10RzW6b-BmIg_N-p71EKZKsTrMYxNTQA/viewform): Lots of different skills needed! Details inside.
 ___
