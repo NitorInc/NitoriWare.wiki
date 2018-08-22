@@ -79,4 +79,14 @@ That's it. Now you should be able to see your branch by going to your fork on Gi
 
 _Side note: Switching between branches can be confusing. Just remember that it's generally a good idea to commit **and push** all of your current changes before moving branches._
 
-**Next up, [[Unity >|Coder-Intro-Part-2:-Unity]]**
+# Footnote
+
+If you're still not sure how this Git magic works, or you'd just like a more comprehensive break-down of what's going on, take a look at this tutorial series:
+
+[Introduction to Git - Core Concepts](http://youtu.be/uR6G2v_WsRA)
+
+[Introduction to Git - Branching and Merging](http://youtu.be/FyAAIHHClqI)
+
+[Introduction to Git - Remotes](http://youtu.be/Gg4bLk8cGNo) (Relevant for working with forks)
+
+## Next up, [[Unity >|Coder-Intro-Part-2:-Unity]]
