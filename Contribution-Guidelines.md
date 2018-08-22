@@ -8,6 +8,7 @@
 [**Collab Responses**](https://drive.google.com/drive/folders/0By32dz96fuh7VXlCZUpuTktucDQ?usp=sharing) - Contains lists with all responses to the signup forms, including who's currently working on games. All members signed up for the collab can be found on these lists.
 
 ### General guidelines for everyone
+* PLAY THE GAME! Our demo is free on Steam right [here](https://store.steampowered.com/app/772260/NitorInc_Touhou_Microgames/), and it takes about an hour of your time at most.
 * If you've signed up and haven't been contacted about making a microgame yet but would like to, feel free to ask us. But also be patient! We're doing all we can to keep things going and also allow everyone to have their fair share to do.
 * Each microgame team will be pinged weekly (for those on the Discord server) asking for progress. While you don't need to get something done every week, please do answer them and communicate.
 * If you finished your part for one microgame and want to work on another, ask us. Rules for this aren't set in stone yet, so we'll work something out with you individually.
