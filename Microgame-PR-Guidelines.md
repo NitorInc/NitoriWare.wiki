@@ -7,6 +7,7 @@ I will reject or request changes if the PR if any of these problems are present.
 * Script names not beginning with microgame ID
 * Empty folders (floating .metas)
 * GameObject Instantiation on Awake()
+* You've changed files outside the microgame folder (besides the folder .meta) without any explicit permission.
 
 ### Somewhat important stuff
 I may still accept your PR if these come up but I will tell you to fix them.
