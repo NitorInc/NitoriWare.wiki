@@ -16,6 +16,8 @@ You'll notice that you can click on these prefab files and edit their attributes
 
 Try it out by changing the **Speed** on the bullet prefab (remember: select the bullet in the project window, not in the scene hierarchy window).
 
+_Notice the "target" value of the bullet prefab is now empty. **This is because the target (the player) must be an object in a scene, and the bullet prefab itself doesn't belong to any scene.** In other words, it should be empty because it's a value that must be assigned within a scene._
+
 ### 1c. Editing prefab instances
 
 You can also change prefab instances in your scene, just like normal. Doing this will have no effect on other prefab instances until you hit the new **Apply** button in the top right of the inspector for that object, which will apply it to the master prefab.
@@ -43,6 +45,8 @@ If you open these up in Unity, they should be identical copies of your first sce
 Start with ReimuDodge2 and increase the difficulty by drag more bullet prefabs into the scene. Modify each of them to have a slightly different delay so that they don't all fire at the same time.
 
 ![](https://imgur.com/jh8qFjA.png)
+
+_Remember that we kept the value of the "target" variable blank? Now that your bullet instances are within the scene, you can drag the Player object **(the _instance_ of the Player prefab in our scene, not the Player prefab itself)** into the that slot and they should target the player properly. Do this for every bullet and check that the targetting still works._
 
 You can group objects under parent objects like this to stop the scene getting too hectic.
 
