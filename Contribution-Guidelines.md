@@ -12,8 +12,9 @@
 * If you've signed up and haven't been contacted about making a microgame yet but would like to, feel free to ask us. But also be patient! We're doing all we can to keep things going and also allow everyone to have their fair share to do.
 * Each microgame team will be pinged weekly (for those on the Discord server) asking for progress. While you don't need to get something done every week, please do answer them and communicate.
 * If you finished your part for one microgame and want to work on another, ask us. Rules for this aren't set in stone yet, so we'll work something out with you individually.
-* **Important:** Making games is *iterative*, meaning not everything will work out the first time. Don't overexert yourself while making your first draft of whatever you're submitting, as things may need to be tweaked a fair amount.
-* _Several of the above rules do not apply to localization or sound effects._ Check the individual sections on them below for more info.
+* Making games is *iterative*, meaning not everything will work out the first time. Don't overexert yourself while making your first draft of whatever you're submitting, as things may need to be tweaked a fair amount.
+* You're going to get weekly pings, and yes, _you should answer every one of them_ (assuming you can get on Discord that week). Progress every week isn't necessary, and there are times where you'll be waiting on someone else to start working, but no matter what you should leave us and the rest of your team just a little snippet of what your status is, or any concerns if you have them. It's the best way to keep things clear and communicative for your team so your development can really flow.
+* Several of the above rules do not apply to localization or sound effects. Check the individual sections on them below for more info.
 
 ### Guidelines for programmers
 * All code contributions must be submitted via pull requests on [this github repo](http://github.com/nitorinc/nitoriware).
