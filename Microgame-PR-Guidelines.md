@@ -6,6 +6,7 @@ I will reject or request changes if the PR if any of these problems are present.
 * Changed files outside the microgame folder (besides the folder .meta), unless there's a pre-discussed reason.
 * Script names not beginning with microgame ID
 * Empty folders (floating .metas)
+* Anything else that will Github to notice changes when Unity auto-updates (like when you save the scene). Hit ctrl+S in your scene before each commit and don't create empty folders to prevent this ever happening.
 * GameObject Instantiation on Awake()
 
 ### Somewhat important stuff
