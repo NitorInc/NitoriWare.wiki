@@ -140,6 +140,7 @@ _Double warning: Remember not to commit any files that are outside the ReimuDodg
 _Tripe warning with cheese: This might seem obvious, but you should save your changes with Ctrl+S before you make any commits. What might be less obvious is that saving your scene also updates other non-scene files you've edited, such as prefabs, animations, etc. So even if your scene was saved after you last edited it, make sure to give it another Ctrl+S before committing to to make sure everything all your files are shiny and up-to-date._
 
 The warnings there are super important to keep our game's Github fresh and clean, so if anything doesn't click with you don't be afraid to ping us about it.
+
 Assuming you're all good, your commit should look something like this:
 
 ![](https://imgur.com/35yOAjn.png)
