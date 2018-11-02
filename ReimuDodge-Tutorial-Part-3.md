@@ -101,6 +101,12 @@ Drag the "Player" object from the **scene hierarchy** (dragging Reimu by her spr
 
 Voilà, your bullet object now has something to shoot at!
 
+_Referencing other objects in a scene like this is something you'll be doing A LOT, so it's good to get familiar with the various methods for doing it and their advantages/disadvantages; the method shown here might not always be suitable for your game._
+
+_[This video](https://www.youtube.com/watch?v=ymq2AUckws0) goes into more detail._
+
+Next:
+
 ```c#
 private Vector2 trajectory;
 ```
