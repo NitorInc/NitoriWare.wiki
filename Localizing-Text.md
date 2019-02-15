@@ -18,7 +18,11 @@
 ### Localizing a second microgame command
 * If you need to display an extra command mid-game, use MicrogameController.instance.displayLocalizedCommand(key, defaultValue). This function will also automaticaly add the "microgame.[ID]." so don't include that in your key string.
 
-## Fonts in TextMesh Pro
+### Fonts in TextMesh Pro
+* To localize text with a TMPro component, add a LocalizedText component as usual.
+* For the font of the TextMeshPro component, you should use the DefaultEmpty asset. Font changes are handled entirely by fallback fonts in the code, so the fonts of each localized TMPro component is an empty font with no characters.
+* Then, set the font you actually want the text to be as the "Default TM Pro Fallback Font" field in the LocalizedText component. When the text gets localized, the font will change automatically.
+* The "Tm Pro Fallback Override Fonts* is useful if you want certain custom fonts that are only available in certain languages. For each item, put in the fallback font, and then the name of each language in the "Languages" field (separated by line breaks).
 
 ### Updating localization files (And TMPro fonts)
 * The game project has a scriptable object called the "Localization Updater", which pulls from our localization Google Sheet. Before you pull, make sure the "signups" and "Steam store" subsheet pages are on the far right of the main sheet (in google sheets), and make sure "Subsheet Count" in the Localization Updater matches the amount of subsheets preceding them. Then hit the "Update Language Content" button to pull.
