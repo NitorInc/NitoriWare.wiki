@@ -3,7 +3,7 @@ ___
 *[Play our demo!](http://bit.do/nitorincdemo)*<br>
 [Twitter](http://twitter.com/nitorinc)<br>
 [Tumblr](http://nitorinc.tumblr.com/)<br>
-**[Public Discord Server](https://discord.gg/Fua4bgj) (required for participating in the collab. We get ourselves organized there!)**
+**[Public Discord Server](https://discord.gg/Fua4bgj) (Required for participating in the collab. We keep ourselves organized there!)**
 ___
 
 We're creating a Touhou fangame full of fast-paced microgames in the style of WarioWare, and we're letting _you_ participate and add your own personal touch!
