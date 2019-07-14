@@ -13,7 +13,7 @@
 **Phase 2 - Prototyping and rough assets (2 weeks)**
 - Deets coming later
 
-**Phase 3 - Fully working scene (3 weeks)**
+**Phase 3 - Fully working scene (4 weeks)**
 - Deets coming later
 
 **Phase 4 - Difficulty and polish (3 weeks)**
