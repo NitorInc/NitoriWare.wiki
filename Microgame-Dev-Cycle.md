@@ -6,6 +6,7 @@
 - If the first week passes and no idea is set-in-stone, everyone should schedule a date and time in the near future where the team can brainstorm about ideas (most importantly the artist(s) and primary programmer should be there).
 - Once that's done, submit a pitch to https://goo.gl/xQGjC4, and we can review it. Don't procrastinate! We're a picky bunch and we know you can make a bumpin' game!
 - Someone on the team needs to be your point of contact, basically a mini-leader who can report to us how development's coming along if needed.
+- Non-team members in chat are allowed to help with brainstorming, but understand this isn't your microgame and don't drown out the team's comments or be pushy.
 - Teams that meet all this criteria early are welcome to move on to the next phase.
 
 (The rest is in-progress)
