@@ -2,7 +2,7 @@
 
 **Phase 1 - Brainstorming (2 weeks)**
 - The entire first 2 weeks is dedicated to brainstorming, so everyone involved gets a fair chance to contribute to the game idea.
-- Team members should discuss potential game ideas or premises and see what y'all want to do. We have an `idea` command that you can read about in the pin in #team_forming which pulls from fan-submitted microgame ideas.
+- Team members should discuss potential game ideas or premises and see what y'all want to do. We have an `idea` command which pulls from fan-submitted microgame ideas. You can read about in the pin in #team_forming.
 - If the first week passes and no idea is set-in-stone, everyone should schedule a date and time in the near future where the team can brainstorm about ideas (most importantly the artist(s) and primary programmer should be there).
 - Once that's done, submit a pitch to https://goo.gl/xQGjC4, and we can review it. Don't procrastinate! We're a picky bunch and we know you can make a bumpin' game!
 - Someone on the team needs to be your point of contact, basically a mini-leader who can report to us how development's coming along if needed.
