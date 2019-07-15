@@ -1,6 +1,6 @@
 **NOTE:** This is a new and experimental dev cycle we're constructing to help more consistently output games and help ensure everyone in the collab has a productive team. Some things may change and delays may happen, but all in all we're going to do our best to stick to schedule.
 
-**Phase 1 - Brainstorming (2 weeks)**
+**Stage 1 - Brainstorming (2 weeks)**
 - The entire first 2 weeks is dedicated to brainstorming, so everyone involved gets a fair chance to contribute to the game idea.
 - Team members should discuss potential game ideas or premises and see what y'all want to do. For inspiration, we have an `idea` command which pulls from fan-submitted microgame ideas. You can read about in the pin in #team_forming.
 - If the first week passes and no idea is set-in-stone, everyone should schedule a date and time in the near future where the team can brainstorm about ideas (most importantly the artist(s) and primary programmer should be there).
@@ -11,11 +11,11 @@
 
 (The rest is in-progress)
 
-**Phase 2 - Prototyping and rough assets (2 weeks)**
+**Stage 2 - Prototyping and rough assets (2 weeks)**
 - Deets coming later
 
-**Phase 3 - Fully working scene (4 weeks)**
+**Stage 3 - Fully working scene (4 weeks)**
 - Deets coming later
 
-**Phase 4 - Difficulty and polish (3 weeks)**
+**Stage 4 - Difficulty and polish (3 weeks)**
 - Deets coming later
