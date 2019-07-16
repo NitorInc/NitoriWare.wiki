@@ -2,6 +2,7 @@
 
 **Stage 1 - Brainstorming (2 weeks)**
 - The entire first 2 weeks is dedicated to brainstorming, so everyone involved gets a fair chance to contribute to the game idea.
+- Introduce yourselves to the team! Maybe mention why you joined this collab or show us any previous work you'd like us to see.
 - Team members should discuss potential game ideas or premises and see what y'all want to do. For inspiration, we have an `idea` command which pulls from fan-submitted microgame ideas. You can read about in the pin in #team_forming.
 - If the first week passes and no idea is set-in-stone, everyone should schedule a date and time in the near future where the team can brainstorm about ideas (most importantly the artist(s) and primary programmer should be there).
 - Once that's done, submit a pitch to https://goo.gl/xQGjC4, and we can review it. Don't procrastinate! We're a picky bunch because we know you can make a bumpin' game!
