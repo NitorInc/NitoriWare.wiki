@@ -13,7 +13,7 @@ _(Feel free to [[skip ahead to the ReimuDodge tutorial|ReimuDodge-Tutorial-Part-
 
 ### 1. Download Unity
 
-NitorInc uses an older version of Unity, 2017.3.1. You can download it [here](https://unity3d.com/get-unity/download/archive). If you're already using a more up-to-date version of Unity, you do not need to downgrade; [Unity Hub] (https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html) will let you manage multiple versions of Unity on the same computer easily. Though, you will have to install 2017.3.1 separately, as the hub doesn't list that version for download. 
+NitorInc uses an older version of Unity, 2017.3.1. You can download it [here](https://unity3d.com/get-unity/download/archive). If you're already using a more up-to-date version of Unity, you do not need to downgrade; [Unity Hub](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html) will let you manage multiple versions of Unity on the same computer easily. Though, you will have to install 2017.3.1 separately, as the hub doesn't list that version for download. 
 
 ### 2. Load the project
 
