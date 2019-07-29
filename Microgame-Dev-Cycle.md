@@ -10,8 +10,6 @@
 - Non-team members in chat are allowed to give input on ideas, but understand this isn't your microgame and don't drown out the team's comments or be pushy.
 - Teams that meet all this criteria early are welcome to move on to the next phase.
 
-(The rest is in-progress)
-
 **Stage 2 - Prototyping and rough assets (2 weeks)**
 - This stage focuses on getting everyone started on actual development, as well as tackling the risks and unknowns for each team's game.
 - Programmers should create a prototype of the game's basic functionality intact and send in a pull request that's accepted by the deadline. Placeholder art is fine (and usually needed) for this first stage. _If you're having trouble with any aspect of the mechanics, ping your code mentor and ask about it._
