@@ -13,7 +13,10 @@
 (The rest is in-progress)
 
 **Stage 2 - Prototyping and rough assets (2 weeks)**
-- Deets coming later
+- This stage focuses on getting everyone started on actual development, as well as tackling the risks and unknowns for each team's game.
+- Programmers should create a prototype of the game's basic functionality intact and send in a pull request that's accepted by the deadline. Placeholder art is fine (and usually needed) for this first stage. _If you're having trouble with any aspect of the mechanics, ping your code mentor and ask about it._
+- Artists should get in some rough sketches and some practice working in the style/format demanded by the microgame. For instance, if your microgame requires a specific style of spritesheet, try to create a sketch of something in the right format even if it's not fully detailed. The art assets don't need to be in-game this phase, but they should be worked on as if they're going in the game. Also for teams with multiple artists, make sure the workload is split and determined so everyone is clear on what to do.
+- Musicians don't really need to make the music in this stage necessarily, but if you have a clear idea of what the game will look like it would certainly help to have it early, and would help the other devs to create it.
 
 **Stage 3 - Fully fleshed-out scene (3 weeks)**
 - Deets coming later
