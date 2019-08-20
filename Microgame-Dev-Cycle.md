@@ -17,7 +17,7 @@
 - **Musicians** don't really need to make the music in this stage necessarily, but if you have a clear idea of what the game will look like it would certainly help to have it early, and would help the other devs to create it.
 
 **Stage 3 - Minimum Viable Product (3 weeks)**
-- The goal of this phase is now to flesh out what we've created so far and marry the individual creations into one functioning game that a player would be able to play without any assistance.
+- The goal of this phase is now to flesh out what we've created so far and marry the individual creations into one functioning game *that a player would be able to play without any assistance.*
 - By the deadline, your game should be completely playable, win/lose-able, and have appropriate graphics and music.
 - Creating all three difficulties for this phase isn't required by default, but if your game requires fundamental changes to increase the difficulty then it will be required.
 - Sound effects are also optional but highly encouraged if your musician or any other team member has the time.
