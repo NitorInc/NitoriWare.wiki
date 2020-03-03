@@ -7,7 +7,7 @@
 
 [**Collab Responses**](https://drive.google.com/drive/folders/0By32dz96fuh7VXlCZUpuTktucDQ?usp=sharing) - Contains lists with all responses to the signup forms, including who's currently working on games. All members signed up for the collab can be found on these lists.
 
-*IMPORTANT: By contributing to our project, you give NitorInc full rights rights to use and distribute the assets you provide us for commercial and noncommercial use.** (We don't plan to be evil with this but we gotta cover our butts just in case)
+*IMPORTANT: By contributing to our project, you give NitorInc full rights rights to use and distribute the assets you provide us for commercial and noncommercial use.* (We don't plan to be evil with this but we gotta cover our butts just in case)
 
 ### General guidelines for everyone
 * PLAY THE GAME! Our demo is free on Steam right [here](https://store.steampowered.com/app/772260/NitorInc_Touhou_Microgames/), and it takes about an hour of your time at most to get the gist.
