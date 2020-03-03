@@ -23,6 +23,8 @@
 * This game uses the unity engine, so if you're not familiar with it you should spend some time brushing up before it's your turn to contribute.
 * The project's current version of Unity is *2017.3*. Please use this version to contribute.
 * When you're signed up and ready to get prepared, we have a tutorial you can do to teach you all about how to code for us!C ontact us on Discord (or wherever else you happen to be), and tell us you want to get started on it.
+* ALL changes in your branch should be within your microgame's folder (Asets/Microgames/[MicrogameID]) or its .meta file, as the tutorial demonstrates.
+* All script names should be prefixed with the Microgame ID.
 * **Important:** Make pull requests and make them often! Don't make one PR branch for your entire microgame, split it by major checkpoints (prototyping, difficulty, sound effects, etc.) and submit those. Feedback is an important part of the programming process.
 
 ### Guidelines for artists
