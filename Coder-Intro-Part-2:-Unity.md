@@ -7,13 +7,13 @@ You should have
 * made a clone of this fork somewhere easy to access on your computer.
 * created a new branch called **"Microgame/ReimuDodge/basic-functionality"** which is set up to push commits to your GitHub fork.
 
-_(Feel free to [[skip ahead to the ReimuDodge tutorial|ReimuDodge-Tutorial-Part-1]] if you've already got the correct version of Unity installed (2017.3.1f1) and know the basics)_
+_(Feel free to [[skip ahead to the ReimuDodge tutorial|ReimuDodge-Tutorial-Part-1]] if you've already got the [correct version of Unity](https://github.com/NitorInc/NitoriWare/blob/develop/ProjectSettings/ProjectVersion.txt) installed and know the basics)_
 
 ## Loading the project
 
 ### 1. Download Unity
 
-NitorInc uses an older version of Unity, 2017.3.1. You can download it [here](https://unity3d.com/get-unity/download/archive). If you're already using a more up-to-date version of Unity, you do not need to downgrade; [Unity Hub](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html) will let you manage multiple versions of Unity on the same computer easily. Though, you will have to install 2017.3.1 separately, as the hub doesn't list that version for download. 
+To load the project, you'll need to install the version of Unity specified in [ProjectVersion.txt](https://github.com/NitorInc/NitoriWare/blob/develop/ProjectSettings/ProjectVersion.txt). We recommend installing [Unity Hub](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html), allows you to easily manage multiple versions of versions of Unity. If the version you need isn't available straight from the Hub, grab it from the [download archive](https://unity3d.com/get-unity/download/archive).
 
 ### 2. Load the project
 
