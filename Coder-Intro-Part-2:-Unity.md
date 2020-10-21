@@ -13,7 +13,7 @@ _(Feel free to [[skip ahead to the ReimuDodge tutorial|ReimuDodge-Tutorial-Part-
 
 ### 1. Download Unity
 
-To load the project, you'll need to install the version of Unity specified in [ProjectVersion.txt](https://github.com/NitorInc/NitoriWare/blob/develop/ProjectSettings/ProjectVersion.txt). We recommend installing [Unity Hub](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html), allows you to easily manage multiple versions of versions of Unity. If the version you need isn't available straight from the Hub, grab it from the [download archive](https://unity3d.com/get-unity/download/archive).
+To load the project, you'll need to install the version of Unity specified in [ProjectVersion.txt](https://github.com/NitorInc/NitoriWare/blob/develop/ProjectSettings/ProjectVersion.txt). We recommend installing [Unity Hub](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html), which allows you to easily manage multiple versions of versions of Unity. If the version you need isn't available straight from the Hub, grab it from the [download archive](https://unity3d.com/get-unity/download/archive).
 
 ### 2. Load the project
 
