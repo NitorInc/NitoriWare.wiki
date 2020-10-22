@@ -22,76 +22,55 @@ All good? OK, lets begin.
 
 The helpful folks at NitorInc have kindly provided some art and music to go with this tutorial. Before you start, [download the ReimuDodge assets ZIP file](https://www.mediafire.com/file/l7gwmc7ppc1qay7/reimu_dodge_assets.zip). You'll need it shortly.
 
-## 1. Make the microgame folder
+## 1. Run the Microgame Generator
 
-To start off, find the **project window** in Unity (Window > Project if it's not already docked) and navigate to the microgame folder in `Assets > Microgames`
+We've prepared a special script inside the Unity project to make creating new microgames super easy. You'll find the Microgame Generator under `Window > Nitorinc. > Microgame Generator`:
 
-**WARNING:** At the time of writing this tutorial, the microgame folder was located at `Assets > Resources > Microgames`. This still exists in our current repo, but _don't use it_ (unless you started this tutorial when we were still using Unity 5.6, in which case ignore this warning). The images here haven't been adjusted to account for the new folder, but you should be working in `Assets > Microgames` when you create your game's folder and assets.
+![](https://i.imgur.com/NC9Z5NK.png)
 
-Now, create a new microgame folder here (`Right click > Create > Folder`), call it "ReimuDodge".
+Simply hit that button and fill in the name of your Microgame. For this tutorial, we'll use the name **"ReimuDodge"**.
 
-![](https://imgur.com/Yk3BVGE.png)
+![](https://i.imgur.com/sFuNFJg.png)
 
-All of the assets and code for the microgame will be kept inside here.
+**WARNING:** When you work on your own microgame, it's very important that the name you enter here matches the *exact* name and Capitalization that your microgame is given on the Discord server. If you get it wrong, you'll have to redo this step.
 
-## 2. Scene template and traits
+We'll also keep **"One Scene Per Difficulty"** selected. More on this in a bit.
 
-The first thing to add is the microgame scene file. Create a new folder in _ReimuDodge_ called "Scenes":
+Once you hit `Oh! Create!`, the script generates files in the `Assets` folder of the project, which we'll look at now.
 
-![](https://imgur.com/pZFslDw.png)
+## 2. Microgame "Traits" (Metadata)
 
-Unity games are composed of scene files. Each microgame is made via three separate scenes: one for easy, medium, and hard difficulties. NitorInc has a microgame scene template ready to use with a bunch of things already set up, so we'll copy that (as well as use it for every microgame you start).
+The first thing you'll want to look at is the new file called `ReimuDodge` that should have appeared in your `Assets > Resources > Microgames` folder:
 
-### 2a. Copy scenes
+![](https://i.imgur.com/RZ5jEJP.png)
 
-Navigate to `/Assets/Microgames/_Template/` and right click on the _Template_ file. Select _Show in Explorer_.
+This is a special kind of object in Unity called a [ScriptableObject](https://docs.unity3d.com/Manual/class-ScriptableObject.html), and is being used here to store high level information about your new Microgame.
 
-![](https://imgur.com/zXgZ2fO.png)
+_History lesson - This info used to be kept in files called "MyMicrogameTraits", and so we still call these "Traits"_
 
-_All files imported by a Unity project automatically generate .meta files which will be visible in your OS's file explorer. They're simple YAML text files that Unity uses to store information about assets. For the most part, they can be ignored. Do commit them however._
+Select this file and take a look it in the **inspector window**:
 
-Copy Template.unity_ (ignore the .meta file) to your new Scenes folder in _ReimuDodge_. You can do this in your file explorer, or from Unity by selecting the file, pressing the Ctr+D key to duplicate it, and then dragging the file to the folder you want.
+![](https://i.imgur.com/mxftTfG.png)
 
-Now rename the file to something more appropriate. Microgame scenes files should have the same name as the game itself, with a number on the end to indicate the difficulty level. So, we'll call this file _"ReimuDodge1"_ for difficulty level 1.
-
-_We're also going to need scenes for difficulty levels 2 and 3 but it's simpler to create those later after the first difficulty is complete._
-
-### 2b. Create traits
-
-In the _Templates folder you will have seen another file called Traits. Each microgame has at least one traits file which you can use to customise how the game works. We could copy this one, like we did with the scene template, but this is an opportunity to explain Unity's _scriptable objects_.
-
-Navigate back to the ReimuDodge folder and right click in empty space to get the context window. From here, select **Create > Microgame Traits**:
-
-![](https://imgur.com/W1x4hUx.png)
-
-_These **need** to be in the root "ReimuDodge" folder and not in any subfolders or the game will not work properly!_
-
-Your project should now look something like this:
-
-![](https://imgur.com/pFrD5DT.png)
-![](https://imgur.com/U8hxcBV.png)
-
-## 3. Microgame traits
-
-The _Traits_ objects contains meta-info about each stage of your microgame. Select _Traits_ and take a look at the **inspector window** to see all of the customizable settings:
-
-![](https://imgur.com/5NTEhmE.png)
-
-**Breakdown**:
+You'll want to adjust each of these settings, where appropriate, to match the specifics of your game. Lets take a look and see what each one does:
 
 * **Control Scheme** Determines whether the game is controlled by keyboard or mouse.
 * **Hide Cursor** Only applicable to mouse-controlled games. Will make the player's mouse cursor invisible.
 * **Cursor Lock State** Leave this at None.
 * **Duration** Microgames can either be short (8 music beats) or long (16 music beats).
 * **Command** The text that will appear at the start of the microgame to inform players of what to do. Since the game will be localized from a text file, this is mostly for debug purposes.
+* **Command Animator Override** This lets you overwrite the command's animation entirely but the vast majority of microgames won't need this and it's basically just for boss games.
+* **Command Rest Y** As of a recent game update, the microgame's command phrase appears on the center of the screen and instead of disappearing it shrinks and rests on the bottom of the screen with a funny little shake effect. Use this field if you want to change where it rests in your scene. As some general rules of thumb, it's best to keep it near the bottom, and it should be between -4.5 and 5.
 * **Default Victory** If checked, the game will be be won by default. Applicable for games such as this; where the player must avoid a failure.
 * **Victory Voice Delay / Failure Voice Delay** Delay (in seconds) before different voice clips are played. Used for sound-design purposes in case the game should wait for a sound effect to finish before a voice clip is played.
 * **Music Clip** The music for the microgame stage is placed here. We'll revisit this.
-* **Is Stage Ready** Ignore for now, checked when the microgame stage is at a game-ready level.
+* **Milestone** Ignore for now, checked when the microgame reaches certain levels of completeness.
+* **Character Stage** Not for collab use _(so, ignore)_, decides what story character this microgame belongs to in the full game.
+* **Credits** The text fields for who worked on this game, optional to fill out.
 
-### 3a. Customize stage settings
+### 2a. Set the traits
 
-For our microgame stage, we will change the following variables:
+For your microgame, **ReimuDodge**, we will set the following variables:
 
 * Set the **Control Scheme** to _Mouse_.
   * _The player character will be controlled by mouse movement._
@@ -107,21 +86,53 @@ For our microgame stage, we will change the following variables:
 
 There are still some things we could tweak, but this should be enough for now.
 
-_Some more complex microgames might have different settings depending on the difficulty level. In these cases, multiple Traits objects are used, one for each scene ("Traits1" "Traits2", etc). We don't need to worry about that for this game._
+## 3. Microgame Folder and Scenes
+
+Apart from the Microgame Traits file we just edited, all of the assets and code for a Microgame are kept inside the Microgame's folder in `Assets > Microgames`. The script we just ran created this folder for us. Go ahead and open up `ReimuDodge`:
+
+![](https://i.imgur.com/eZ7ttIW.png)
+
+You'll see a folder called `Scenes`. This, funnily enough, is where the scenes for your Microgame will live.
+
+What's a scene? I'm glad you asked. Scene files are the primary component of a game in Unity. You can learn more about them [from the docs](https://docs.unity3d.com/Manual/CreatingScenes.html), but for this tutorial you can think of your Scene as an encapsulation of a level of your Microgame.
+
+### 3a. Microgame Difficulty
+
+Remember that **"One Scene Per Difficulty"** option you selected at the start? Choosing that meant that we were expecting to have one scene for each of the "difficulty levels" of our Microgame. The file `ReimuDodge1` in your Scenes folder is named that way to correspond with the first difficulty level of your Microgame:
+
+![](https://i.imgur.com/NhWLPaK.png)
+
+While this is fine for this tutorial, lets break down each of the options and why they might or might not suit your Microgame:
+
+1. **One Scene Per Difficulty** (The one we're using for the tutorial)
+   * The game will expect scenes called MicrogameID}1, MicrogameID}2, {MicrogameID}3, for each respective difficulty, so plot your design accordingly
+   * This is good for microgames that more or less have a different environment or set of mechanics for each difficulty.
+
+2. **Single Scene**
+   * The game will expect one scene called {MicrogameID}.
+   * This is good for microgames with environments that don't particularly change per-difficulty but instead changes variables and such.
+   * The current difficulty can be accessed through MicrogameController.instance.difficulty (ranges from 1 to 3)
+   * Different difficulties can be debugged in the Microgame Controller's debug settings (Simulate Difficulty) or by using the N and M keys in gameplay.
+
+3. **Random Scene**
+   * You specify a list of scenes and their names, what range of difficulties they can appear in, and their relative probability of being selected.
+   * This is good when you want your game to load up a different environments chance instead of by difficulty (DatingSim is a good example).
+   * This is also good if you want a similar approach to One Scene Per Difficulty but you want certain difficulties to have different possible scenes, like if the hardest difficulty on your platformer microgame has 2 possible level layouts and you'd like it chosen randomly. Just set the Min and Max Difficulty fields accordingly.
+   * Note that there's still a hard-enforced naming convention that each microgame scene's name needs to contain its microgame's ID, as their are certain development tools in our project that rely on this.
 
 ## 4. Open the ReimuDodge1 scene
 
-Open up the _ReimuDodge1_ scene in Unity. This will bring up the scene view for the scene along with a view of the object hierarchy. You'll notice in the **hierarchy window** there are two objects already in the scene (from the template we're using): _Microgame Controller_ and _Main Camera_. In Unity speak, these are **GameObjects**.
+Now that we understand why it exists, open up the _ReimuDodge1_ scene in Unity. This will bring up the scene view for the scene along with a view of the object hierarchy. You'll notice in the **hierarchy window** there are two objects already in the scene: _Microgame Controller_ and _Main Camera_. In Unity speak, these are **GameObjects**.
 
-![](https://imgur.com/eNhTbWb.png)
+![](https://i.imgur.com/VAVmXCZ.png)
 
 We don't need to mess with those just yet. For now it's enough to know that they need to be in the scene in order for the scene to function as a microgame.
 
-## 5. Set the game aspect ratio to 4:3
+## 5. _(Optional)_ Set the game aspect ratio to 4:3
 
-Hit the play button at the top of the scene view or switch to the _Game_ tab. This is where you'll be able to test the game while developing it. However, the default aspect ratio, **Free Aspect**, is not correct. Make sure this is set to **4:3**, since this is what NitorInc is fixed at.
+Hit the play button at the top of the scene view or switch to the _Game_ tab. This is where you'll be able to test the game while developing it. In this view, you're able to change the aspect ratio of the game window. While the default "Free Aspect" should do fine, setting this to **4:3** will give you a better idea of how your game will look in its final form.
 
-![](https://imgur.com/MQeZq69.png)
+![](https://i.imgur.com/JZVPn4H.png)
 
 ****
 
