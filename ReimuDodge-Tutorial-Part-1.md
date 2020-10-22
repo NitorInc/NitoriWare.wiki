@@ -154,7 +154,7 @@ The warnings there are super important to keep our game's Github fresh and clean
 
 Assuming you're all good, your commit should look something like this:
 
-![](https://imgur.com/35yOAjn.png)
+![](https://i.imgur.com/jktWF0l.png)
 
 _Make your commit messages clear and concise. This one is just an example (you do not need to add "Part 1")._
 
