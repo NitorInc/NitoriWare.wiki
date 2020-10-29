@@ -28,11 +28,11 @@ We can import these into our project by simply dragging them into our new ReimuD
 
 We can very quickly create new scene objects from sprites. Drag the ReimuDodge_Bullet sprite directly into the **scene window** or **hierarchy window** of your scene.
 
-![](https://imgur.com/oOLydh9.png)
+![](https://i.imgur.com/QhALQ8H.png)
 
 This has created a new object in our scene with a **SpriteRenderer** component already attached. In the **inspector** for the bullet object, you'll see this component with its Sprite property set to render the bullet sprite we just imported.
 
-![](https://imgur.com/WwErlyG.png)
+![](https://i.imgur.com/QX5j3Mz.png)
 
 Rename this object to something a bit shorter, such as "Bullet".
 
@@ -52,7 +52,7 @@ Apart from that, there's not a lot of functional difference between a parent and
 
 We'll use this child object to store all of the animation components for the player. The name doesn't really matter, but we'll call it "Rig".
 
-![](https://imgur.com/9114xUF.png)
+![](https://i.imgur.com/MpFt2qE.png)
 
 ### 4b. Slice sprites
 
@@ -62,7 +62,7 @@ Select the ReimuDodge_Reimu image in the **project window**. In the **inspector 
 
 Change the **Sprite Mode** of the file to _Multiple_ to tell Unity that this image contains more than one sprite:
 
-![](https://imgur.com/clvNaq0.png)
+![](https://i.imgur.com/PN0tqt6.png)
 
 Make sure to hit _Apply_ in the bottom right corner to save your changes.
 
@@ -70,11 +70,11 @@ After that, click on _Sprite Editor_ to bring up the **sprite editor window**.
 
 Unity offers a few different ways to automatically slice up sprite sheets. For this sheet, we'll use **Grid By Cell Count** since this image is exactly two Reimu's in width. Select that option from the menu and then change the **C**, for column, value to 2 and hit _Slice_.
 
-![](https://imgur.com/6chrf1j.png)
+![](https://i.imgur.com/fI0Nmok.png)
 
 Now hit the _apply_ button and, in the project window, select the drop down arrow next to the ReimuDodge_Reimu image. You should see two separate sprites within the image:
 
-![](https://imgur.com/QwhqAUK.png)
+![](https://i.imgur.com/zn0cD58.png)
 
 ### 4c. Animations and controllers
 
@@ -82,13 +82,15 @@ Select both Reimu sprites with CTR or SHIFT click and drag them onto the Rig chi
 
 You should be prompted to save the animation somewhere on your file system. Make a new folder inside ReimuDodge called Animations and save the .anim file as "ReimuDodgeFloat", or similar.
 
-![](https://imgur.com/ZvX4bgP.png)
+![](https://i.imgur.com/criQf1o.png)
 
 Doing this will have created two new files in the new Animations folder. The first, ReimuDodgeFloat.anim, contains animation information. The other file is the AnimationController which is attached to the scene object's new Animator component:
 
-![](https://imgur.com/dLWKyZZ.png)
+![](https://i.imgur.com/fmaAzMZ.png)
 
 Go ahead and rename this file in the **project window** to **ReimuDodgeRig**. Doing so shouldn't affect the Rig component in the scene.
+
+![](https://i.imgur.com/vseny2k.png)
 
 _It's useful to prefix files with the name of the microgame it belongs to since Unity doesn't do a very good job of distinguishing files in one microgame folder from another._
 
@@ -96,13 +98,15 @@ Notice how the Rig object also has a SpriteRenderer. This is used by the animato
 
 If you like, you can set the default sprite for this component to your ReimuDodge_Reimu_0 sprite by dragging it from the **project window** into the Sprite property of the SpriteRenderer component. This wont make a difference to the animation in-game but it will make the Player object visible for us in the editor.
 
+![](https://i.imgur.com/w3PNVlc.png)
+
 Hitting play now should show you the animation in action. It's a little fast! So next we'll slow it down by modifying the controller.
 
 ### 4d. Editing the controller
 
 Open the **animator window** in Unity from the _Window_ menu or by double clicking ReimuDodgeRig.
 
-![](https://imgur.com/Fr2OnC7.png)
+![](https://i.imgur.com/YEwsVsv.png)
 
 _Windows in Unity can be dragged, separated and docked wherever you like. If you find the default arrangement clunky, go ahead and change it._
 
@@ -112,13 +116,13 @@ Here, you'll be able to edit transitions and create animation layers. You can se
 
 Select the ReimuDodgeFloat animation and then take a look at the inspector window to view its properties. Mess with the Speed value until you are happy with the speed of the animation.
 
-![](https://imgur.com/Jxcnf3z.png)
+![](https://i.imgur.com/eiJLb6L.png)
 
 ### 4e. Animations
 
 It's worth mentioning another useful tool, the **animation window** (not to be confused with the **animator window**), which allows you to fine tune the visuals of your animation or build new animations from scratch. Open this with `Window > Animation`.
 
-![](https://imgur.com/5w6fM7w.png)
+![](https://i.imgur.com/PmdFRUW.png)
 
 Selecting the Rig object while this window is open will let you look at the insides of animation and what it is doing, frame by frame.
 
