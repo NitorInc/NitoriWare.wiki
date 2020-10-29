@@ -36,9 +36,9 @@ Now that we understand how prefabs work, we can use them make the harder difficu
 
 ### 2a. Create extra scene files
 
-Save the ReimuDodge1 scene and open your Scenes folder in a file browser using _Show in Explorer_. Make two copies of the ReimuDodge1 scene file named "ReimuDodge2" and "ReimuDodge3".
+Save the ReimuDodge1 scene and, in your Scenes folder, make two copies of the ReimuDodge1 scene file named "ReimuDodge2" and "ReimuDodge3". You can use the **ctr+D** shortcut in Unity to duplicate files.
 
-If you open these up in Unity, they should be identical copies of your first scene.
+If you open these up in Unity, they should be identical copies of your first scene using the same shared Player and Bullet prefabs.
 
 ### 2b. Increase difficulty
 
