@@ -6,11 +6,11 @@ Now that we have our scene objects and graphics, the next step will be to make o
 
 To start things off, we'll use one of NitorInc's shared scripts. Navigate to `Assets > Scripts > Generic Microgame Behaviors` in the **project window** and find the _FollowCursor_ script. This contains a few lines of code that will cause whatever object it's placed on to follow the user's mouse pointer at all times.
 
-![](https://imgur.com/8NFxZlD.png)
+![](https://i.imgur.com/yfMqWEy.png)
 
 Drag this script directly onto the _Player_ object in the **scene hierarchy** or the Player object's **inspector window** to add it as a component.
 
-![](https://imgur.com/41QB9XJ.png)
+![](https://i.imgur.com/Uv5RgVW.png)
 
 Now hit play and see it in action. The Player object, along with its Rig object should now be following your mouse cursor like magic.
 
@@ -53,7 +53,7 @@ We're going to edit both of these methods to make our bullet fly towards the pla
 
 At this point, we can go back into Unity and drag the bullet script onto the Bullet object in the scene that we made earlier. It wont do anything yet, but while editing the script it's useful to be able to hit the play button and see if your changes are having the correct effect.
 
-![](https://imgur.com/MIQ8A3y.png)
+![](https://i.imgur.com/eBhL1ul.png)
 
 ### 2b. Targeting the player
 
@@ -91,13 +91,13 @@ _Note: the _private_ keyword is used to protect a variable from being accessed, 
 
 In the inspector, the bullet script should now look like this:
 
-![](https://imgur.com/qiju1lk.png)
+![](https://i.imgur.com/cpfAJaz.png)
 
 _Notice the text we put in the **[Header()]** line appears in the editor now._
 
 Drag the "Player" object from the **scene hierarchy** (dragging Reimu by her sprite wont work) into the empty slot we've created, like so:
 
-![](https://imgur.com/d9bQMjb.png)
+![](https://i.imgur.com/IrIYpVu.png)
 
 Voilà, your bullet object now has something to shoot at!
 
@@ -253,7 +253,7 @@ private float delay = 1f;
 
 As we've seen with the "target" variable, variables tagged with **[SerializeField]** (also "public" variables) will be visible in Unity inside the **inspector window** of the object the script is attached to. This lets you change them at any time and save the values with the scene. We're also setting default values of 1 (the 'f' at the end just specifies that we're using a floating-point number).
 
-![](https://imgur.com/wnXFrcM.png)
+![](https://i.imgur.com/ERIbemS.png)
 
 Note: While it's common in Unity to use **public** variables to edit in the inspector, it's generally preferable to use **private** variables and the **[SerializeField]** tag instead. This stops other classes from accessing them. This is called "encapsulation" and is an important aspect of Object Oriented Programming.
 
@@ -306,6 +306,6 @@ Now, if everything worked, you should be able to change the speed of the bullet 
 
 This is a good time to commit the contents of our new Scripts directory and our changes to the Bullet object.
 
-![](https://imgur.com/7JMmhXb.png)
+![](https://i.imgur.com/OehXMir.png)
 
 ## [[Part 4 >|ReimuDodge-Tutorial-Part-4]]
