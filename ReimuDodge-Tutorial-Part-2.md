@@ -8,7 +8,7 @@ A scene can be thought of as a hierarchy of **GameObjects** which contain all of
 
 In the scene **hierarchy window**, create a new GameObject with Right Click > Create Empty. This will be our player object. Give it a descriptive name so we don't get confused about its purpose later; "Player" should work fine.
 
-![](https://imgur.com/c9iS1Nd.png)
+![](https://i.imgur.com/ZHEetAc.png)
 
 It's invisible right now, because it doesn't have any visible components attached to it. However, the object should have been created somewhere roughly in the center of the scene.
 
