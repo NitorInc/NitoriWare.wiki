@@ -12,7 +12,7 @@ Make another folder in ReimuDodge called "Music" and drag in the music file, _Re
 
 ![](https://i.imgur.com/oUziSyE.png)
 
-You'll notice the music doesn't play when you start the game. To make this happen, find the **Microgame Controller** GameObject in the scene and, under the MicrogameController component's Debug Settings, select "Play Music" (We'll go over these options in the next section). Unfortunately, since the Microgame Controller prefab shouldn't be changed, you're going to have to check this box in every difficulty scene to hear it. It's solely for your convenience though, what these debug settings are set to in no way affects how the microgame plays from the base game.
+Leave the rest of the settings as they are. Also, you'll need to repeat this for the ReimuDodge2 and ReimuDodge3 scenes.
 
 ## 2. Final Testing
 
