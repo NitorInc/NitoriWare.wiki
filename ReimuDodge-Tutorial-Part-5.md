@@ -8,7 +8,7 @@ A very important aspect of Unity development that we've glossed over until now i
 
 First, create a "Prefabs" folder in ReimuDodge. Then, in your scene, drag the Bullet object directly into this prefabs folder in the **project window**. This creates a prefab. Do this for the Player object as well.
 
-![](https://imgur.com/aByDJ6E.png)
+![](https://i.imgur.com/L40vwSf.png)
 
 ### 1b. Editing prefabs
 
@@ -44,7 +44,7 @@ If you open these up in Unity, they should be identical copies of your first sce
 
 Start with ReimuDodge2 and increase the difficulty by drag more bullet prefabs into the scene. Modify each of them to have a slightly different delay so that they don't all fire at the same time.
 
-![](https://imgur.com/jh8qFjA.png)
+![](https://i.imgur.com/KqZMwiC.png)
 
 _Remember that we kept the value of the "target" variable blank? Now that your bullet instances are within the scene, you can drag the Player object **(the _instance_ of the Player prefab in our scene, not the Player prefab itself)** into the that slot and they should target the player properly. Do this for every bullet and check that the targetting still works._
 
@@ -71,6 +71,6 @@ Before we go on, we should briefly understand why prefabs are especially helpful
 
 Commit your prefabs and scene changes; we wont need to edit them any more.
 
-![](https://imgur.com/eS4vyvd.png)
+![](https://i.imgur.com/pIAARM4.png)
 
 ## [[Part 6 >|ReimuDodge-Tutorial-Part-6]]
