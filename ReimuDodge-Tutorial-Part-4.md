@@ -9,11 +9,11 @@ Ok, enough messing with code. It's time to add **colliders** to our objects and 
 
 ### 1a. Bullet collider
 
-Start by selecting the bullet and right-clicking in the **inspector** to add a new component to the object. Find the _Physics2D_ sub-menu and select _Circle Collider 2D_.
+Start by selecting the bullet and, in the **inspector**, hit the "Add Component" button. Find the _Physics2D_ sub-menu and select _Circle Collider 2D_.
 
 The new collider should now be visible on the bullet as a circle:
 
-![](https://imgur.com/CVQxXmO.png)
+![](https://i.imgur.com/z6N9XRD.png)
 
 Feel free to edit the size of the collider to better match the bullet sprite. There's so need to be super exact; what matters is that it roughly fills the visible portion of the bullet. If it's too big, it might be too difficult to dodge. But, maybe that's what you want.
 
@@ -23,13 +23,13 @@ Next, do the same thing for the player object. This time feel free to try out a 
 
 For this example, we'll stick with the Touhou classic circular hitbox with a radius of 0.6:
 
-![](https://imgur.com/99hJKVR.png)
+![](https://i.imgur.com/kSFj7Ni.png)
 
 We need this collider to act as a **trigger**, so that something happens in a script when the collider gets hit. Add a _RigidBody_ component from `Components > Physics 2D > RigidBody 2D`. Set the **Body Type** to _Kinematic_.
 
 Finally, check the **Is Trigger** checkbox on the **CircleCollider2D**.
 
-![](https://imgur.com/X1eWxoW.png)
+![](https://i.imgur.com/LKbXtfQ.png)
 
 _Note:_ When you use Unity's default physics, checking isTrigger on a collider will result in that object no longer being solid and everything going right through it. This feature is for when you want a collider whose only function is to call a script when touched, as in our case here.
 
@@ -71,7 +71,7 @@ This will print a message to the **console window** in Unity, so we can see if i
 
 _Another way to debug scripts is to use Visual Studio's build in debugging capability. Double clicking the start of a line will put a red dot there:_
 
-![](.png)
+![](https://i.imgur.com/ay71LrP.png)
 
 _Then, after hitting the _Attach to Unity_ button and running the game in Unity, any time that line of code is run it will stop the game and let you step through the code within Visual Studio._
 
@@ -198,7 +198,7 @@ After this we can add some further effects to make the death more visceral!
 
 Go back to the ZIP folder containing demo assets and find _ReimuDodge_Death.ogg_ in the _Sounds_ folder. Import this into a new folder in ReimuDodge, also called "Sounds".
 
-![](https://imgur.com/jRZX0sl.png)
+![](https://i.imgur.com/71MW1a5.png)
 
 To make the sound play on death, we're going to add an editor variable containing an **AudioClip**.
 
@@ -209,7 +209,7 @@ private AudioClip deathSound;
 
 Once you've added this to your script, go ahead and drag the file from the **project window** into the **Death Sound** property of your _ReimuDodgePlayer_ script component:
 
-![](https://imgur.com/xnnCHW5.png)
+![](https://i.imgur.com/ZOcHslv.png)
 
 Then, in the script, play it on death using this shortcut method from the NitorInc MicrogameController instance, like so:
 
@@ -230,17 +230,17 @@ Now lets add some **particle effects**.
 
 Right click the Player object in the scene and create a new child object, alongside Rig. Call it something like "Death Explosion".
 
-![](https://imgur.com/H1lIuEC.png)
+![](https://i.imgur.com/NbOTKfW.png)
 
 In the object's **inspector**, add a new Particle System component from `Effects > Particle System`. It should be visible straight away:
 
-![](https://imgur.com/jHaDOsP.png)
+![](https://i.imgur.com/kIBaR4x.png)
 
 There are a LOT of settings to mess with here. And, I encourage you to do so. For now, though, just scroll down to the _Renderer_ downdown and press the dotted circle next to _Material_. This will let you choose a new material to apply to each individual particle.
 
 We could make our own material, but to save time we will just select the _BWStar_ material (from the PaperThief boss stage) to make our particles look like stars.
 
-![](https://imgur.com/3KeNurV.png)
+![](https://i.imgur.com/5pzAYcI.png)
 
 Now, to make it work as a death explosion, here are some essential settings:
 
@@ -269,7 +269,7 @@ For example:
 * Move the Bullet object off-screen so that it's not sitting awkwardly next to the player.
 * If you want a nicer color for the background, select the **Main Camera** object in the scene and change the background color to something else:
 
-![](https://imgur.com/V60GYAF.png)
+![](https://i.imgur.com/2oVYbTx.png)
 
 Remember, game development is iterative!
 
@@ -309,6 +309,6 @@ _Note:_ From MicrogameController.instance, you can also call "GetVictory()" to c
 
 It's been a while since our last commit, so now is a good time to commit the sound effect, player script and scene changes.
 
-![](https://imgur.com/nflvg85.png)
+![](https://i.imgur.com/oxRmMkE.png)
 
 ## [[Part 5 >|ReimuDodge-Tutorial-Part-5]]
