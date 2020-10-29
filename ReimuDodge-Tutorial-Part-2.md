@@ -22,7 +22,7 @@ Make a new folder inside ReimuDodge called "Sprites". Now, find the ZIP file you
 
 We can import these into our project by simply dragging them into our new ReimuDodge Sprites folder whilst the **project window** is open. Alternatively, you can copy files into the correct folder using conventional means. It makes no difference.
 
-![](https://imgur.com/k1nYnSc.png)
+![](https://i.imgur.com/8YebPMl.png)
 
 ## 3. Make a bullet
 
