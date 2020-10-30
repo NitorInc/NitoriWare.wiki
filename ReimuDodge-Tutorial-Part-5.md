@@ -18,7 +18,7 @@ Another way to edit your prefab is to open it. This can be done by hitting "Open
 
 ![](https://i.imgur.com/kyKHYeZ.png)
 
-This will start prefab editing mode. **Any changes you make here will apply to all copies of this prefab in your scene.** This is very useful if you want to, for instance, change the speed value for all of your bullets.
+This will start prefab editing mode. Just like editing the prefab file directly, **any changes you make here will apply to all copies of this prefab in your scene.** This is very useful if you want to, for instance, change the speed value for all of your bullets.
 
 ![](https://i.imgur.com/Op2PBuK.png)
 
