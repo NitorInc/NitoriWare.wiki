@@ -12,7 +12,7 @@ First, create a "Prefabs" folder in ReimuDodge. Then, in your scene, drag the Bu
 
 ### 1b. Editing prefabs
 
-You'll notice that you can click on these prefab files and edit their attributes in the **inspector** just like you can in the scene. The objects in your scene are **instances** of these prefabs and so any changes to the master prefab will also affect the prefabs in your scene.
+You'll notice that you can click on these prefab files and edit their attributes in the **inspector** just like you can in the scene. The objects in your scene are **instances** of these prefabs and so **any changes to the master prefab will also affect the prefab's instances across all of your scenes.**
 
 Another way to edit your prefab is to open it. This can be done by hitting "Open Prefab" with the prefab file selected, or by finding an instance of the prefab in your scene and pressing "Open" in the **inspector**.
 
@@ -26,21 +26,33 @@ _Notice the "target" value of the bullet prefab is empty on this screen. **This 
 
 ### 1c. Editing prefab instances
 
-You can also change prefab instances in your scene, just like normal. Doing this will have no effect on other prefab instances until you hit the new **Apply** button in the top right of the inspector for that object, which will apply it to the master prefab.
+You can also change prefab instances in your scene, just like normal. Any changes you make to the prefab instance will be bolded, indicating that that field is no longer being controlled by the prefab. You can then then choose to **Apply** or **Revert** these changes:
 
-Any changes you make to the prefab instance will be bolded, indicating that that field is no longer being controlled by the prefab. If you want to change this and have the value determined by the prefab again, right click the field and select "Revert Value to Prefab". You can also hit **Revert** next to Apply to do this to every field and get undo all the changes in your prefab instance.
+![](https://i.imgur.com/RcLJtxn.png)
 
-Next to Apply and Revert, there's also **Select**. This is simply a quick way to bring you from editing the instance of the prefab to the prefab itself.
+Changing values of individual prefab instances can be useful if you want to create some small differences between your prefab objects, such as a Player object with a different sprite. But there are more advanced techniques we can use to get even fancier.
 
-You can utilise this to have different prefabs with different values. For instance, some bullets that are faster or have a longer delay.
+### 1d. Prefab Variants
 
-Don't worry if this takes some time to understand. Just practice using prefabs and you'll understand naturally soon enough.
+We can make special bullet types using Variants. Try dragging the Bullet prefab you made earlier from your scene back into the Prefabs folder, and select "Prefab Variant" when prompted:
 
-### 1d. Prefab variants and nested prefabs
+![](https://i.imgur.com/gPGe8gG.png)
 
-But wait, there's more! 
+Prefab Variants work like regular prefabs, except they also keep a connection to their "parent" prefab. This means you could, for example, make a bigger bullet type that moves the same speed as an ordinary bullet, or a bullet that kept its size the same but was faster than normal:
+
+![](https://i.imgur.com/zd2BgG6.png)
+
+And, remember, you can place as many of these as you like in your scene:
 
 ![](https://i.imgur.com/jolkSTH.png)
+
+_TIP - when dealing with lots of similar objects in a scene, it often helps to group them under a parent object to keep the scene from getting too hectic._
+
+[This video](https://www.youtube.com/watch?v=pv30sE_Vsis) gives a good overview of what Prefab Variants are all about.
+
+### 1e. Nested Variants
+
+Don't worry if this takes some time to understand. Just practice using prefabs and you'll understand naturally soon enough.
 
 ## 2. Difficulty Levels
 
