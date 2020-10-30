@@ -53,14 +53,14 @@ Lets explain each one in detail:
 * **Localize Text / Force Localization Language**
   * If the microgame's text has been localized, you can force a specific language with this _(not needed if the only text in the game is the **Command**; most microgames can ignore these)_
 * **Reset Through All Languages**
-  * Also only useful for games with localised text. With this option enabled, and "Localize Text" checked, the game will change its language every time you press R to restart the scene, useful for checking language compatibility.
+  * Also only useful for games with localised text. With this option enabled, and "Localize Text" checked, the game will change its language every time you press **R** to restart the scene, useful for checking language compatibility.
 * **Voice Set**
   * Change the voiced lines that are spoken (e.g. on win/loss)
 * **Speed**
   * Speed up the game to simulate fast modes
   * Alternative to the **F** shortcut
 * **Simulate Difficulty**
-  * This is for games where the scene isn't entirely dependent on the difficulty (e.g. a single-scene microgame), doesn't apply to this tutorial but in those types of games it's the only way to test higher difficulties without using the debug shortcuts.
+  * This is for games where the scene isn't entirely dependent on the difficulty (e.g. a single-scene microgame), doesn't apply to this tutorial, but in those types of games it's the only way to test higher difficulties without using the debug shortcuts.
 
 ## 3. **OPTIONAL:** Microgame practice
 
