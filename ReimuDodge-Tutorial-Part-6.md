@@ -88,16 +88,16 @@ When you're done, exit the scene (but remember not to save it and **don't commit
 
 # Commit
 
-Make one last commit adding your trait changes, your music and your changes to EditorBuildSettings.
+Make one last commit now that your scenes have music.
 
-![](https://imgur.com/fKGOjbf.png)
+![](https://i.imgur.com/XBg1Ldm.png)
 
 ****
 
 # Fin
 
-OK, you're done. That's it for the tutorial!
+OK, you're done! That's it for the tutorial! Yay.
 
-I hope you learned a few useful things along the way.
+And maybe you learned a few useful things along the way.
 
 Now that you've completed our little training course, all that's left is to submit your microgame to the main [[NitorInc repository using a Pull Request|Coder-Intro-Part-3:-Submitting-a-Pull-Request]].
