@@ -14,9 +14,15 @@ First, create a "Prefabs" folder in ReimuDodge. Then, in your scene, drag the Bu
 
 You'll notice that you can click on these prefab files and edit their attributes in the **inspector** just like you can in the scene. The objects in your scene are **instances** of these prefabs and so any changes to the master prefab will also affect the prefabs in your scene.
 
-Try it out by changing the **Speed** on the bullet prefab (remember: select the bullet in the project window, not in the scene hierarchy window).
+Another way to edit your prefab is to open it. This can be done by hitting "Open Prefab" with the prefab file selected, or by finding an instance of the prefab in your scene and pressing "Open" in the **inspector**.
 
-_Notice the "target" value of the bullet prefab is now empty. **This is because the target (the player) must be an object in a scene, and the bullet prefab itself doesn't belong to any scene.** In other words, it should be empty because it's a value that must be assigned within a scene._
+![](https://i.imgur.com/kyKHYeZ.png)
+
+This will start prefab editing mode. **Any changes you make here will apply to all copies of this prefab in your scene.** This is very useful if you want to, for instance, change the speed value for all of your bullets.
+
+![](https://i.imgur.com/Op2PBuK.png)
+
+_Notice the "target" value of the bullet prefab is empty on this screen. **This is because the target (the player) must be an object in a scene, and the bullet prefab itself doesn't belong to any scene.** In other words, it should be empty because it's a value that must be assigned within a scene._
 
 ### 1c. Editing prefab instances
 
@@ -29,6 +35,12 @@ Next to Apply and Revert, there's also **Select**. This is simply a quick way to
 You can utilise this to have different prefabs with different values. For instance, some bullets that are faster or have a longer delay.
 
 Don't worry if this takes some time to understand. Just practice using prefabs and you'll understand naturally soon enough.
+
+### 1d. Prefab variants and nested prefabs
+
+But wait, there's more! 
+
+![](https://i.imgur.com/jolkSTH.png)
 
 ## 2. Difficulty Levels
 
