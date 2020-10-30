@@ -62,7 +62,7 @@ Lets explain each one in detail:
 * **Simulate Difficulty**
   * This is for games where the scene isn't entirely dependent on the difficulty (e.g. a single-scene microgame), doesn't apply to this tutorial, but in those types of games it's the only way to test higher difficulties without using the debug shortcuts.
 
-## 3. **OPTIONAL:** Microgame practice
+## 3. **[OPTIONAL]** **[CURRENTLY BROKEN]** Microgame practice
 
 Using the microgame practice mode is a handy way to test microgames. You can access this mode using one of the scenes in the project called MicrogamePractice.unity
 
