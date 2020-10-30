@@ -31,7 +31,7 @@ Firstly, a big time-saver: play mode shortcuts. You can use the following handy 
 
 In the MicrogameController for each of your scenes is a section called Debug Settings, which contain a number of adjustable functions you can use to test your game:
 
-![](https://imgur.com/jcZBYtp.png)
+![](https://i.imgur.com/tESeyuc.png)
 
 These settings switch on certain functionality that will normally be enabled in the base game. This lets you easily test aspects of the game you might not have considered before. You can change these settings as much as you like since they will only have an effect on the play mode of the scene editor.
 
@@ -42,7 +42,7 @@ Lets explain each one in detail:
   * The music file must be in the **Music Clip** setting of the scene's traits prefab
 * **Display Command**
   * Shows the stages command instruction
-  * From the **Command** setting of the scene traits
+  * From the **Command** setting of the microgame traits
 * **Show Timer**
   * Shows the stage countdown timer at the bottom of the screen
 * **Timer Tick**
@@ -51,12 +51,16 @@ Lets explain each one in detail:
   * Simulate the small in-game delay before the stage "beats" begin
   * This is useful for testing music synchronisation if its relevant to your game
 * **Localize Text / Force Localization Language**
-  * If the microgame's text has been localized, you can force a specific language with this
+  * If the microgame's text has been localized, you can force a specific language with this _(not needed if the only text in the game is the **Command**; most microgames can ignore these)_
+* **Reset Through All Languages**
+  * Also only useful for games with localised text. With this option enabled, and "Localize Text" checked, the game will change its language every time you press R to restart the scene, useful for checking language compatibility.
 * **Voice Set**
   * Change the voiced lines that are spoken (e.g. on win/loss)
 * **Speed**
   * Speed up the game to simulate fast modes
   * Alternative to the **F** shortcut
+* **Simulate Difficulty**
+  * This is for games where the scene isn't entirely dependent on the difficulty (e.g. a single-scene microgame), doesn't apply to this tutorial but in those types of games it's the only way to test higher difficulties without using the debug shortcuts.
 
 ## 3. **OPTIONAL:** Microgame practice
 
