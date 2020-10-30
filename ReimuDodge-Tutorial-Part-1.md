@@ -63,7 +63,6 @@ You'll want to adjust each of these settings, where appropriate, to match the sp
 * **Command Rest Y** As of a recent game update, the microgame's command phrase appears on the center of the screen and instead of disappearing it shrinks and rests on the bottom of the screen with a funny little shake effect. Use this field if you want to change where it rests in your scene. As some general rules of thumb, it's best to keep it near the bottom, and it should be between -4.5 and 5.
 * **Default Victory** If checked, the game will be be won by default. Applicable for games such as this; where the player must avoid a failure.
 * **Victory Voice Delay / Failure Voice Delay** Delay (in seconds) before different voice clips are played. Used for sound-design purposes in case the game should wait for a sound effect to finish before a voice clip is played.
-* **Music Clip** The music for the microgame stage is placed here. We'll revisit this.
 * **Milestone** Ignore for now, checked when the microgame reaches certain levels of completeness.
 * **Character Stage** Not for collab use _(so, ignore)_, decides what story character this microgame belongs to in the full game.
 * **Credits** The text fields for who worked on this game, optional to fill out.
