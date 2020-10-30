@@ -52,11 +52,9 @@ _TIP - when dealing with lots of similar objects in a scene, it often helps to g
 
 ### 1e. Nested Prefabs
 
-But wait, there's more! Nested prefabs are exactly what they sound like; prefabs inside prefabs. This can obviously be quite powerful, giving you nearly limitless ability to mix-and-match bits of functionality throughout your game.
+But wait, there's more! Nested prefabs are exactly what they sound like; prefabs inside prefabs. This can obviously be quite powerful, giving you nearly limitless ability to mix-and-match bits of functionality throughout your game. As a quick example, you could use nesting to create a mega-bullet, orbited by several other bullets which shared their attributes.
 
-As a quick example, you could use nesting to create a mega-bullet, orbited by several other bullets which shared their attributes.
-
-Check out [this video](https://www.youtube.com/watch?v=4fkTbbxktpc) on Nested Prefabs and Prefab Variants for more ideas about what to do with these incredibly useful tools.
+Check out [this video on Nested Prefabs and Prefab Variants](https://www.youtube.com/watch?v=4fkTbbxktpc) for more ideas about what to do with these incredibly useful tools.
 
 Don't worry if this takes some time to understand. Just practice using Prefabs and you'll understand naturally soon enough.
 
