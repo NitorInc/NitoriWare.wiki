@@ -50,7 +50,7 @@ _History lesson - This info used to be kept in files called "MyMicrogameTraits",
 
 Select this file and take a look it in the **inspector window**:
 
-![](https://i.imgur.com/mxftTfG.png)
+![](https://i.imgur.com/iPTQPkA.png)
 
 You'll want to adjust each of these settings, where appropriate, to match the specifics of your game. Lets take a look and see what each one does:
 
