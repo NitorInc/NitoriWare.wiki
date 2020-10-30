@@ -68,11 +68,11 @@ Using the microgame practice mode is a handy way to test microgames. You can acc
 
 But first, in order to test your scenes in this mode you have to add them to the Unity build settings. You'll revert all of this afterwards since you don't want your pull request to contain any changes to files outside of your microgame folder. With that in mind, feel free to skip this section if you like.
 
-Go to `File > Build Settings` to open the **build settings window**. With the _ReimuDodge1_ scene open, click _Add Open Scenes_ to add it to the end of the scenes list:
+Go to `File > Build Settings` to open the **build settings window**. With the _ReimuDodge1_ scene open, click _Add Open Scenes_ to add it to the end of the scenes list.
 
-![](https://imgur.com/Ro24qgc.png)
+Repeat this for ReimuDodge2 and ReimuDodge3 and your build settings should look like this:
 
-Repeat this for ReimuDodge2 and ReimuDodge3.
+![](https://i.imgur.com/n8OiXyQ.png)
 
 Now go to `Assets > Stages > Nitori > Variations` in the **project window** and open the _MicrogamePractice_ scene.
 
